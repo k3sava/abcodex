@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-11-28 · 2 insights
+### Latest · 2026-11-29 · 2 insights
 
-**Small teams, big fights, and why AI spend compounds: two operators name what the numbers show.** Two cards, no new operators. Ethan Mollick's November 24 thread surfaces a pattern at large enterprises: 2-3 person AI-equipped teams doing the work of dozens, with management fights and no playbook to handle them. Tom Tunguz's November 24 essay quantifies the demand side of AI pricing: elasticity of 4.3-6.8x on the Ramp and OpenRouter panels means AI spend is compounding like copper, not deflating like lightbulbs.
+**The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work.** Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.
 
-[Read what landed →](insight-library/daily/2026-11-28.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-11-29.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1393** insight cards
+- **1395** insight cards
 - **574** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

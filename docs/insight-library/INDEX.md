@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-11-28. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-11-29. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1393 insight cards
+- 1395 insight cards
 - 574 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -377,7 +377,7 @@ _Generated 2026-11-28. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (934)
+### Tier B (936)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -998,6 +998,7 @@ _Generated 2026-11-28. Auto-built from frontmatter — do not edit by hand._
 - [`ins_shipper-agent-pro-tool-persistent-state`](insights/ins_shipper-agent-pro-tool-persistent-state.md) — A personal agent earns pro-tool status when it tracks its own open items and edits artifacts directly _(Dan Shipper)_
 - [`ins_shipper-agent-safety-environment-design`](insights/ins_shipper-agent-safety-environment-design.md) — AI agent safety is an environment design problem, not a model values problem _(Dan Shipper)_
 - [`ins_shipper-attention-ai-formula`](insights/ins_shipper-attention-ai-formula.md) — Human attention is now the scarce input in AI feedback loops, not model intelligence _(Dan Shipper)_
+- [`ins_shipper-capability-curves-miss-human-adaptation`](insights/ins_shipper-capability-curves-miss-human-adaptation.md) — Capability benchmark charts measure the model but freeze the people, tasks, and tools that move once adoption happens _(Dan Shipper)_
 - [`ins_shipper-correction-becomes-team-skill`](insights/ins_shipper-correction-becomes-team-skill.md) — Saving agent corrections as named team skills converts individual AI workarounds into shared institutional capability _(Dan Shipper)_
 - [`ins_shipper-front-brief-autonomous-run`](insights/ins_shipper-front-brief-autonomous-run.md) — Front-load the full brief and evaluate the finished artifact; interrupting an autonomous run resets the model's planning state _(Dan Shipper)_
 - [`ins_shipper-judgment-scarce-generation-cheap`](insights/ins_shipper-judgment-scarce-generation-cheap.md) — When AI makes generation cheap, ranking and judgment about what matters become the scarce resource _(Dan Shipper)_
@@ -1219,6 +1220,7 @@ _Generated 2026-11-28. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-blender-headless-agent-loop`](insights/ins_willison-blender-headless-agent-loop.md) — Giving a coding agent access to a professional visual tool with a Python API enables autonomous render-inspect-edit iteration without human direction between rounds _(Simon Willison)_
 - [`ins_willison-capability-unlocks-agents`](insights/ins_willison-capability-unlocks-agents.md) — Model capability crossing a threshold triggers agentic adoption sharply, not gradually _(Simon Willison)_
 - [`ins_willison-cloud-budget-caps-default`](insights/ins_willison-cloud-budget-caps-default.md) — AI coding agents remove the friction that kept cloud spending under control, requiring hard budget caps as the opt-out default _(Simon Willison)_
+- [`ins_willison-code-driven-images-beat-image-models`](insights/ins_willison-code-driven-images-beat-image-models.md) — For editable, non-photorealistic work, text-LLM-generated SVG and code now outperforms dedicated image model output _(Simon Willison)_
 - [`ins_willison-confirmation-fatigue-agent-approval`](insights/ins_willison-confirmation-fatigue-agent-approval.md) — Repetitive per-action approval causes humans to approve harmful agent commands at far higher rates than automated classifiers block them _(Simon Willison)_
 - [`ins_willison-cost-per-task-reasoning-metric`](insights/ins_willison-cost-per-task-reasoning-metric.md) — Cost-per-task is the correct unit for comparing AI reasoning models, not price-per-token _(Simon Willison)_
 - [`ins_willison-cross-model-review`](insights/ins_willison-cross-model-review.md) — Having a competing AI model review another model's work finds significant bugs that same-model or same-provider review misses _(Simon Willison)_
