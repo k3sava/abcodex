@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-28T01:49:47.495Z",
+  "generated_at": "2026-11-29T01:53:32.213Z",
   "latest_daily": {
-    "path": "daily/2026-11-28.md",
-    "date": "2026-11-28",
-    "title": "Small teams, big fights, and why AI spend compounds: two operators name what the numbers show",
-    "summary": "Two cards, no new operators. Ethan Mollick's November 24 thread surfaces a pattern at large enterprises: 2-3 person AI-equipped teams doing the work of dozens, with management fights and no playbook to handle them. Tom Tunguz's November 24 essay quantifies the demand side of AI pricing: elasticity of 4.3-6.8x on the Ramp and OpenRouter panels means AI spend is compounding like copper, not deflating like lightbulbs.",
+    "path": "daily/2026-11-29.md",
+    "date": "2026-11-29",
+    "title": "The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work",
+    "summary": "Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.",
     "sources": [
-      "https://x.com/emollick/status/2125267894644916669",
-      "https://tomtunguz.com/jevons-works-on-tokens-not-on-dollars/"
+      "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     ],
     "insights_added": [
-      "ins_mollick-small-teams-management-fights",
-      "ins_tunguz-tokens-compound-not-deflate"
+      "ins_shipper-capability-curves-miss-human-adaptation",
+      "ins_willison-code-driven-images-beat-image-models"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -19,6 +19,24 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-11-29.md",
+      "date": "2026-11-29",
+      "title": "The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work",
+      "summary": "Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.",
+      "sources": [
+        "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      ],
+      "insights_added": [
+        "ins_shipper-capability-curves-miss-human-adaptation",
+        "ins_willison-code-driven-images-beat-image-models"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-11-28.md",
       "date": "2026-11-28",
@@ -635,33 +653,6 @@
       ],
       "operators_added": [
         "cate-dombrowski"
-      ],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-10-30.md",
-      "date": "2026-10-30",
-      "title": "AI game design taste, answer-first AEO, clone defense, AI economics, and the hourly deploy loop",
-      "summary": "Five cards from five operators. Simon Willison calls October 2026 the inflection point for vibe coding games, now that models can produce fun gameplay rather than just working code. Mike Taylor runs 2,484-session experiments showing that agents cite answer-first headlines and ignore curiosity framing. Chris Zukowski documents the first AI clone overtaking an original game on Steam, and maps the three conditions that make it happen. Tom Tunguz measures AI application revenue catching up to infrastructure spend twice as fast as the web era did, with a circularity warning. Jacob Sansbury describes Spawn, a game studio where an hour without a production deploy is a SEV-0.",
-      "sources": [
-        "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
-        "https://every.to/also-true-for-humans/how-to-get-ai-agents-to-recommend-your-articles",
-        "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-indie-devs-cooked/",
-        "https://tomtunguz.com/how-large-is-the-ai-circle/",
-        "https://twitter.com/jsnnsa/status/2115623382721126826"
-      ],
-      "insights_added": [
-        "ins_willison-vibe-game-model-taste",
-        "ins_taylor-ai-agents-answer-framing",
-        "ins_zukowski-clone-risk-first-demo-wins",
-        "ins_tunguz-ai-circle-payback-web",
-        "ins_sansbury-spawn-hourly-deploy-agents"
-      ],
-      "operators_added": [
-        "mike-taylor",
-        "jacob-sansbury"
       ],
       "patterns_added": [],
       "playbooks_added": [],

@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-28T01:49:47.469Z",
+  "generated_at": "2026-11-29T01:53:32.183Z",
   "counts": {
-    "insights": 1393,
+    "insights": 1395,
     "operators": 574,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 181
+    "daily": 182
   },
   "latest_daily": {
-    "path": "daily/2026-11-28.md",
-    "date": "2026-11-28",
-    "title": "Small teams, big fights, and why AI spend compounds: two operators name what the numbers show",
-    "summary": "Two cards, no new operators. Ethan Mollick's November 24 thread surfaces a pattern at large enterprises: 2-3 person AI-equipped teams doing the work of dozens, with management fights and no playbook to handle them. Tom Tunguz's November 24 essay quantifies the demand side of AI pricing: elasticity of 4.3-6.8x on the Ramp and OpenRouter panels means AI spend is compounding like copper, not deflating like lightbulbs.",
+    "path": "daily/2026-11-29.md",
+    "date": "2026-11-29",
+    "title": "The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work",
+    "summary": "Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.",
     "sources": [
-      "https://x.com/emollick/status/2125267894644916669",
-      "https://tomtunguz.com/jevons-works-on-tokens-not-on-dollars/"
+      "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     ],
     "insights_added": [
-      "ins_mollick-small-teams-management-fights",
-      "ins_tunguz-tokens-compound-not-deflate"
+      "ins_shipper-capability-curves-miss-human-adaptation",
+      "ins_willison-code-driven-images-beat-image-models"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -27197,6 +27197,36 @@
       "title": "Teaching an AI your taste fails unless it creates value for you in the same exchange. The measure is how much the model learns per unit of your attention."
     },
     {
+      "path": "insights/ins_shipper-capability-curves-miss-human-adaptation.md",
+      "id": "ins_shipper-capability-curves-miss-human-adaptation",
+      "operator": "Dan Shipper",
+      "operator_role": "CEO and co-founder, Every",
+      "co_operators": [],
+      "source_url": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+      "source_type": "essay",
+      "source_title": "We Raised $17.5 Million to Make You and Your Team AI-Native",
+      "source_date": "2026-11-25",
+      "captured_date": "2026-11-29",
+      "domain": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "strategy"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_shipper-judgment-scarce-generation-cheap",
+        "ins_shipper-attention-per-learning-unit"
+      ],
+      "raw_ref": "",
+      "title": "Capability benchmark charts measure the model but freeze the people, tasks, and tools that move once adoption happens"
+    },
+    {
       "path": "insights/ins_shipper-correction-becomes-team-skill.md",
       "id": "ins_shipper-correction-becomes-team-skill",
       "operator": "Dan Shipper",
@@ -36426,6 +36456,34 @@
       ],
       "raw_ref": "",
       "title": "AI coding agents remove the friction that kept cloud spending under control, requiring hard budget caps as the opt-out default"
+    },
+    {
+      "path": "insights/ins_willison-code-driven-images-beat-image-models.md",
+      "id": "ins_willison-code-driven-images-beat-image-models",
+      "operator": "Simon Willison",
+      "operator_role": "Co-creator of Django; creator of Datasette; independent AI and engineering writer",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source_type": "essay",
+      "source_title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "source_date": "2026-11-28",
+      "captured_date": "2026-11-29",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_willison-fable-class-proactive-tools"
+      ],
+      "raw_ref": "",
+      "title": "For editable, non-photorealistic work, text-LLM-generated SVG and code now outperforms dedicated image model output"
     },
     {
       "path": "insights/ins_willison-confirmation-fatigue-agent-approval.md",
@@ -56020,6 +56078,24 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-11-29.md",
+      "date": "2026-11-29",
+      "title": "The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work",
+      "summary": "Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.",
+      "sources": [
+        "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      ],
+      "insights_added": [
+        "ins_shipper-capability-curves-miss-human-adaptation",
+        "ins_willison-code-driven-images-beat-image-models"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-11-28.md",
       "date": "2026-11-28",
