@@ -1,26 +1,24 @@
 {
-  "generated_at": "2026-11-29T01:53:32.183Z",
+  "generated_at": "2026-11-30T01:44:58.332Z",
   "counts": {
-    "insights": 1395,
+    "insights": 1396,
     "operators": 574,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 182
+    "daily": 183
   },
   "latest_daily": {
-    "path": "daily/2026-11-29.md",
-    "date": "2026-11-29",
-    "title": "The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work",
-    "summary": "Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.",
+    "path": "daily/2026-11-30.md",
+    "date": "2026-11-30",
+    "title": "One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint",
+    "summary": "One card, no new operators. The November 23-30 scan window was thin. Most qualifying mechanism-bearing content from the period had already been captured by the November 25-29 runs (Willison, Shipper). One new claim cleared the bar: Georgi Gerganov's llama.cpp v1.1.0 adds budget-aware per-tensor quantization that optimizes quality within a user-specified size or bits-per-weight target.",
     "sources": [
-      "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
-      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"
     ],
     "insights_added": [
-      "ins_shipper-capability-curves-miss-human-adaptation",
-      "ins_willison-code-driven-images-beat-image-models"
+      "ins_gerganov-budget-quantization"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -10372,6 +10370,34 @@
       "related": [],
       "raw_ref": "",
       "title": "The emerging high-value role is teaching AI to do your work and continuously raising the bar"
+    },
+    {
+      "path": "insights/ins_gerganov-budget-quantization.md",
+      "id": "ins_gerganov-budget-quantization",
+      "operator": "Georgi Gerganov",
+      "operator_role": "Creator of llama.cpp, ggml, and the GGUF format; founder of ggml.ai",
+      "co_operators": [],
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
+      "source_type": "essay",
+      "source_title": "llama.cpp v1.1.0 release notes",
+      "source_date": "2026-11-26",
+      "captured_date": "2026-11-30",
+      "domain": [
+        "on-device-ai",
+        "engineering-ai-eng"
+      ],
+      "lifecycle": [
+        "ai-workflow-tooling"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_gerganov-llama-stable-api-ecosystem"
+      ],
+      "raw_ref": "",
+      "title": "Specifying a file-size or quality budget produces better quantized models than picking a fixed quantization type manually"
     },
     {
       "path": "insights/ins_gerganov-decision-models-llamacpp.md",
@@ -56078,6 +56104,22 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-11-30.md",
+      "date": "2026-11-30",
+      "title": "One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint",
+      "summary": "One card, no new operators. The November 23-30 scan window was thin. Most qualifying mechanism-bearing content from the period had already been captured by the November 25-29 runs (Willison, Shipper). One new claim cleared the bar: Georgi Gerganov's llama.cpp v1.1.0 adds budget-aware per-tensor quantization that optimizes quality within a user-specified size or bits-per-weight target.",
+      "sources": [
+        "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"
+      ],
+      "insights_added": [
+        "ins_gerganov-budget-quantization"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-11-29.md",
       "date": "2026-11-29",

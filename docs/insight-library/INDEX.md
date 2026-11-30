@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-11-29. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-11-30. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1395 insight cards
+- 1396 insight cards
 - 574 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -377,7 +377,7 @@ _Generated 2026-11-29. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (936)
+### Tier B (937)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -630,6 +630,7 @@ _Generated 2026-11-29. Auto-built from frontmatter — do not edit by hand._
 - [`ins_g2-ai-reshaping-marketing-playbook`](insights/ins_g2-ai-reshaping-marketing-playbook.md) — AI search is now a software marketplace, demand gen must adapt or vanish _(G2)_
 - [`ins_gary-yin-first-pmm-hiring-philosophy`](insights/ins_gary-yin-first-pmm-hiring-philosophy.md) — First PMM hire at an AI startup must be product-obsessed, voracious bug finder, and great writer _(Gary Yin)_
 - [`ins_gaurav-sharma-vibe-marketer-ai-first`](insights/ins_gaurav-sharma-vibe-marketer-ai-first.md) — Most B2B marketing is stuck in 2010; hire a vibe marketer to build an AI-first, almost-autonomous marketing engine. _(Gaurav Sharma)_
+- [`ins_gerganov-budget-quantization`](insights/ins_gerganov-budget-quantization.md) — Specifying a file-size or quality budget produces better quantized models than picking a fixed quantization type manually _(Georgi Gerganov)_
 - [`ins_gerganov-decision-models-llamacpp`](insights/ins_gerganov-decision-models-llamacpp.md) — Decision models score supplied options in a single forward pass and return probabilities, not generated text _(Georgi Gerganov)_
 - [`ins_gerganov-llama-stable-api-ecosystem`](insights/ins_gerganov-llama-stable-api-ecosystem.md) — Adopting semantic versioning moves llama.cpp from a fast-moving experiment to infrastructure downstream developers can build products on _(Georgi Gerganov)_
 - [`ins_gerhardt-ctv-narrative-compound`](insights/ins_gerhardt-ctv-narrative-compound.md) — CTV gives B2B brands 15 to 30 seconds of uninterrupted narrative that compounds downstream channel performance _(Dave Gerhardt)_

@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-11-29 · 2 insights
+### Latest · 2026-11-30 · 1 insight
 
-**The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work.** Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.
+**One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint.** One card, no new operators. The November 23-30 scan window was thin. Most qualifying mechanism-bearing content from the period had already been captured by the November 25-29 runs (Willison, Shipper). One new claim cleared the bar: Georgi Gerganov's llama.cpp v1.1.0 adds budget-aware per-tensor quantization that optimizes quality within a user-specified size or bits-per-weight target.
 
-[Read what landed →](insight-library/daily/2026-11-29.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-11-30.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1395** insight cards
+- **1396** insight cards
 - **574** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

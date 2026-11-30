@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:53:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:45:02 GMT</lastBuildDate>
+    <item>
+      <title>One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint</title>
+      <link>https://abcodex.iamkesava.com/today/2026-11-30/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>One card, no new operators. The November 23-30 scan window was thin. Most qualifying mechanism-bearing content from the period had already been captured by the November 25-29 runs (Willison, Shipper). One new claim cleared the bar: Georgi Gerganov&apos;s llama.cpp v1.1.0 adds budget-aware per-tensor quantization that optimizes quality within a user-specified size or bits-per-weight target.</description>
+    </item>
     <item>
       <title>The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work</title>
       <link>https://abcodex.iamkesava.com/today/2026-11-29/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-01/</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
       <description>Five cards from two operators. Thorsten Ball published a 15-point guide to working with coding agents on October 25; four cards pull the most distinct mechanisms. Gary King and Steven Worthington published a Harvard controlled study on October 28 showing Claude Opus 4.8 outperformed paid human expert reviewers on every measured review dimension across 124 papers.</description>
-    </item>
-    <item>
-      <title>Context distraction, AI-vs-Google behavioral divergence, and the branding channel reframe</title>
-      <link>https://abcodex.iamkesava.com/today/2026-10-31/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-10-31/</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Four cards from three operators. Drew Breunig names a fifth context failure mode: contradictory examples in chat history override explicit instructions, backed by a 13-model experiment. Cate Dombrowski at iPullRank matches 16,310 users across Google and AI panels and finds 96% of AI prompts have no Google counterpart in the same session. Mike King argues that judging AI search by referral traffic is a category error because AI answers are earned media composed by machines, not click competitors.</description>
     </item>
   </channel>
 </rss>
