@@ -4,7 +4,7 @@
 
 The codex is a structured corpus of cross-domain operator wisdom across product, PMM, GTM, AI-native, design, engineering, leadership, sales, growth, research, and founder craft. Every claim traces back to its primary source. Insights carry mechanism, conditions, evidence, signals, counter-evidence, and cross-references.
 
-Counts: 1395 insights · 574 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 363 tier-A claims.
+Counts: 1396 insights · 574 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 363 tier-A claims.
 
 ## Index
 
@@ -45,7 +45,7 @@ Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged wit
 - [future-of-work](https://abcodex.iamkesava.com/d/future-of-work/) — 53 insights
 - [sales](https://abcodex.iamkesava.com/d/sales/) — 45 insights
 - [hiring](https://abcodex.iamkesava.com/d/hiring/) — 40 insights
-- [engineering-ai-eng](https://abcodex.iamkesava.com/d/engineering-ai-eng/) — 38 insights
+- [engineering-ai-eng](https://abcodex.iamkesava.com/d/engineering-ai-eng/) — 39 insights
 - [sales-cs](https://abcodex.iamkesava.com/d/sales-cs/) — 38 insights
 - [design](https://abcodex.iamkesava.com/d/design/) — 36 insights
 - [research-discovery](https://abcodex.iamkesava.com/d/research-discovery/) — 29 insights
@@ -66,13 +66,13 @@ Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged wit
 - [strategy-bets](https://abcodex.iamkesava.com/d/strategy-bets/) — 5 insights
 - [ai-engineering](https://abcodex.iamkesava.com/d/ai-engineering/) — 4 insights
 - [ai-product](https://abcodex.iamkesava.com/d/ai-product/) — 4 insights
+- [on-device-ai](https://abcodex.iamkesava.com/d/on-device-ai/) — 4 insights
 - [leadership-and-org](https://abcodex.iamkesava.com/d/leadership-and-org/) — 4 insights
 - [pricing](https://abcodex.iamkesava.com/d/pricing/) — 4 insights
 - [ios](https://abcodex.iamkesava.com/d/ios/) — 4 insights
 - [ai-tools](https://abcodex.iamkesava.com/d/ai-tools/) — 3 insights
 - [security](https://abcodex.iamkesava.com/d/security/) — 3 insights
 - [product-management](https://abcodex.iamkesava.com/d/product-management/) — 3 insights
-- [on-device-ai](https://abcodex.iamkesava.com/d/on-device-ai/) — 3 insights
 - [game-building](https://abcodex.iamkesava.com/d/game-building/) — 3 insights
 - [community](https://abcodex.iamkesava.com/d/community/) — 2 insights
 - [ios-app-craft](https://abcodex.iamkesava.com/d/ios-app-craft/) — 2 insights
@@ -159,4 +159,4 @@ Every page emits Schema.org @graph: Article + BreadcrumbList + FAQPage + Speakab
 
 - [GitHub repository](https://github.com/k3sava/abcodex): MIT licensed. Insights are open source; raw sources retain original copyright.
 
-Last updated: 2026-11-29.
+Last updated: 2026-11-30.
