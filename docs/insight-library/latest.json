@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-11-30T01:44:58.365Z",
+  "generated_at": "2026-12-01T01:41:04.642Z",
   "latest_daily": {
-    "path": "daily/2026-11-30.md",
-    "date": "2026-11-30",
-    "title": "One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint",
-    "summary": "One card, no new operators. The November 23-30 scan window was thin. Most qualifying mechanism-bearing content from the period had already been captured by the November 25-29 runs (Willison, Shipper). One new claim cleared the bar: Georgi Gerganov's llama.cpp v1.1.0 adds budget-aware per-tensor quantization that optimizes quality within a user-specified size or bits-per-weight target.",
+    "path": "daily/2026-12-01.md",
+    "date": "2026-12-01",
+    "title": "Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point",
+    "summary": "Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz's year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.",
     "sources": [
-      "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"
+      "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "https://tomtunguz.com/scoring-2026-predictions/"
     ],
     "insights_added": [
-      "ins_gerganov-budget-quantization"
+      "ins_mollick-automation-expansion-asymmetry",
+      "ins_mollick-ai-moat-same-outputs",
+      "ins_mollick-ai-team-social-blindness",
+      "ins_tunguz-agents-web-traffic-tipping"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -17,6 +21,26 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-01.md",
+      "date": "2026-12-01",
+      "title": "Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point",
+      "summary": "Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz's year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.",
+      "sources": [
+        "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "https://tomtunguz.com/scoring-2026-predictions/"
+      ],
+      "insights_added": [
+        "ins_mollick-automation-expansion-asymmetry",
+        "ins_mollick-ai-moat-same-outputs",
+        "ins_mollick-ai-team-social-blindness",
+        "ins_tunguz-agents-web-traffic-tipping"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-11-30.md",
       "date": "2026-11-30",
@@ -621,30 +645,6 @@
         "ins_tunguz-legacy-funding-capex-race"
       ],
       "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-01.md",
-      "date": "2026-11-01",
-      "title": "Agent workflow discipline and AI peer review outperforming human experts",
-      "summary": "Five cards from two operators. Thorsten Ball published a 15-point guide to working with coding agents on October 25; four cards pull the most distinct mechanisms. Gary King and Steven Worthington published a Harvard controlled study on October 28 showing Claude Opus 4.8 outperformed paid human expert reviewers on every measured review dimension across 124 papers.",
-      "sources": [
-        "https://x.com/thorstenball/status/2114386050638336082",
-        "https://ampcode.com/docs/using-amp/thorsten",
-        "https://gking.harvard.edu/peerless"
-      ],
-      "insights_added": [
-        "ins_ball-irrefutable-proof-protocol",
-        "ins_ball-agent-knowledge-empirical-test",
-        "ins_ball-thread-commit-decision-link",
-        "ins_ball-iteration-tooling-over-chat",
-        "ins_king-ai-review-beats-experts"
-      ],
-      "operators_added": [
-        "gary-king"
-      ],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

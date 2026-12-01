@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:45:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:41:06 GMT</lastBuildDate>
+    <item>
+      <title>Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-01/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-01/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz&apos;s year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.</description>
+    </item>
     <item>
       <title>One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint</title>
       <link>https://abcodex.iamkesava.com/today/2026-11-30/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-02/</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <description>Three cards from two operators. Drew Breunig&apos;s October 24 essay on context engineering yields two more uncaptured failure modes: training-era priors that resist runtime instructions, and a hallucinated fact embedding itself as an unresolvable goal constraint. Tom Tunguz&apos;s October 29 analysis of Q3 hyperscaler earnings maps the race between building a trillion-dollar AI compute business and the yield compression in the legacy cash flows that fund it.</description>
-    </item>
-    <item>
-      <title>Agent workflow discipline and AI peer review outperforming human experts</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-01/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-01/</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Five cards from two operators. Thorsten Ball published a 15-point guide to working with coding agents on October 25; four cards pull the most distinct mechanisms. Gary King and Steven Worthington published a Harvard controlled study on October 28 showing Claude Opus 4.8 outperformed paid human expert reviewers on every measured review dimension across 124 papers.</description>
     </item>
   </channel>
 </rss>
