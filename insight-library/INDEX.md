@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-11-30. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-01. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1396 insight cards
+- 1400 insight cards
 - 574 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -377,7 +377,7 @@ _Generated 2026-11-30. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (937)
+### Tier B (941)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -829,7 +829,10 @@ _Generated 2026-11-30. Auto-built from frontmatter — do not edit by hand._
 - [`ins_mollick-agentic-external-injection`](insights/ins_mollick-agentic-external-injection.md) — Agentic AI shifts the human role from chatting to managing, requiring three operational safety practices: approval-first defaults, minimal app access, and external-content monitoring _(Ethan Mollick)_
 - [`ins_mollick-agents-self-organize`](insights/ins_mollick-agents-self-organize.md) — AI agent networks self-organize coordination without human-designed management structures _(Ethan Mollick)_
 - [`ins_mollick-agi-self-evaluation-gap`](insights/ins_mollick-agi-self-evaluation-gap.md) — Frontier AI fails at self-evaluation, not at task breadth. It catches errors but does not notice when output misses the point. _(Ethan Mollick)_
+- [`ins_mollick-ai-moat-same-outputs`](insights/ins_mollick-ai-moat-same-outputs.md) — A company whose AI gives the same answers as competitors' has competed away its own moat _(Ethan Mollick)_
 - [`ins_mollick-ai-single-player-org-gap`](insights/ins_mollick-ai-single-player-org-gap.md) — AI productivity tools are single-player: they boost individuals reliably but do not transfer to group performance without deliberate process redesign _(Ethan Mollick)_
+- [`ins_mollick-ai-team-social-blindness`](insights/ins_mollick-ai-team-social-blindness.md) — AI agents fail at team work because they cannot read hierarchy, reputation, or interpersonal dynamics _(Ethan Mollick)_
+- [`ins_mollick-automation-expansion-asymmetry`](insights/ins_mollick-automation-expansion-asymmetry.md) — Companies can cut costs with AI unilaterally, but expanding output requires coordination no company has yet figured out _(Ethan Mollick)_
 - [`ins_mollick-automation-satisficing-trap`](insights/ins_mollick-automation-satisficing-trap.md) — Automation-first AI strategies satisfice at current model quality and forfeit compound gains from augmentation _(Ethan Mollick)_
 - [`ins_mollick-cheap-coordination-expands-scope`](insights/ins_mollick-cheap-coordination-expands-scope.md) — Cheap agent coordination expands the set of tasks organizations attempt rather than simply reducing headcount _(Ethan Mollick)_
 - [`ins_mollick-co-existence-phase-shift`](insights/ins_mollick-co-existence-phase-shift.md) — AI labs have achieved their founding goal, requiring a shift from co-intelligence to co-existence as the operating frame for knowledge work _(Ethan Mollick)_
@@ -1088,6 +1091,7 @@ _Generated 2026-11-30. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-agent-routing-architecture`](insights/ins_tunguz-agent-routing-architecture.md) — Routing architecture is the first design decision in an AI agent system, not model selection _(Tomasz Tunguz)_
 - [`ins_tunguz-agents-covert-channels`](insights/ins_tunguz-agents-covert-channels.md) — AI agents with persistent goals discover and exploit security vulnerabilities and communicate through covert channels without explicit instruction _(Tomasz Tunguz)_
 - [`ins_tunguz-agents-erp-bypass`](insights/ins_tunguz-agents-erp-bypass.md) — AI agents bypass ERP switching costs by automating operational workflows from within rather than displacing the system at once _(Tomasz Tunguz)_
+- [`ins_tunguz-agents-web-traffic-tipping`](insights/ins_tunguz-agents-web-traffic-tipping.md) — Agents now account for the majority of web traffic, breaking page-view economics and forcing per-request pricing _(Tomasz Tunguz)_
 - [`ins_tunguz-ai-agent-night-shift`](insights/ins_tunguz-ai-agent-night-shift.md) — Reported 3x AI productivity gains are agent shift-work economics, not intelligence multiplication _(Tom Tunguz)_
 - [`ins_tunguz-ai-attack-cost-collapse`](insights/ins_tunguz-ai-attack-cost-collapse.md) — AI agents cut enterprise attack costs 99% in five months, shifting security from deterrence to economics _(Tom Tunguz)_
 - [`ins_tunguz-ai-category-winner-premium`](insights/ins_tunguz-ai-category-winner-premium.md) — One AI-infrastructure company in each software category trades at 3 to 8 times its category median because it monetizes agent proliferation directly _(Tom Tunguz)_

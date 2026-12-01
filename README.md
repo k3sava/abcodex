@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-11-30 · 1 insight
+### Latest · 2026-12-01 · 4 insights
 
-**One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint.** One card, no new operators. The November 23-30 scan window was thin. Most qualifying mechanism-bearing content from the period had already been captured by the November 25-29 runs (Willison, Shipper). One new claim cleared the bar: Georgi Gerganov's llama.cpp v1.1.0 adds budget-aware per-tensor quantization that optimizes quality within a user-specified size or bits-per-weight target.
+**Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point.** Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz's year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.
 
-[Read what landed →](insight-library/daily/2026-11-30.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-01.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1396** insight cards
+- **1400** insight cards
 - **574** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
