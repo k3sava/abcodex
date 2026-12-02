@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-01T01:41:04.642Z",
+  "generated_at": "2026-12-02T01:49:03.435Z",
   "latest_daily": {
-    "path": "daily/2026-12-01.md",
-    "date": "2026-12-01",
-    "title": "Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point",
-    "summary": "Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz's year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.",
+    "path": "daily/2026-12-02.md",
+    "date": "2026-12-02",
+    "title": "Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027",
+    "summary": "Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator. A thin honest day.",
     "sources": [
-      "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "https://tomtunguz.com/scoring-2026-predictions/"
+      "https://tomtunguz.com/2027-predictions/"
     ],
     "insights_added": [
-      "ins_mollick-automation-expansion-asymmetry",
-      "ins_mollick-ai-moat-same-outputs",
-      "ins_mollick-ai-team-social-blindness",
-      "ins_tunguz-agents-web-traffic-tipping"
+      "ins_tunguz-agentic-basket-value-asymmetry",
+      "ins_tunguz-phone-frontier-threshold-2027",
+      "ins_tunguz-google-pareto-ai-leader"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -21,6 +19,24 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-02.md",
+      "date": "2026-12-02",
+      "title": "Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027",
+      "summary": "Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator. A thin honest day.",
+      "sources": [
+        "https://tomtunguz.com/2027-predictions/"
+      ],
+      "insights_added": [
+        "ins_tunguz-agentic-basket-value-asymmetry",
+        "ins_tunguz-phone-frontier-threshold-2027",
+        "ins_tunguz-google-pareto-ai-leader"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-01.md",
       "date": "2026-12-01",
@@ -624,25 +640,6 @@
         "ins_tunguz-thin-wrapper-feature-absorption",
         "ins_tunguz-ai-stack-double-pendulum",
         "ins_willison-ai-survey-methodology-breaks"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-02.md",
-      "date": "2026-11-02",
-      "title": "Training weight resistance, two context failure modes, and the hyperscaler funding race",
-      "summary": "Three cards from two operators. Drew Breunig's October 24 essay on context engineering yields two more uncaptured failure modes: training-era priors that resist runtime instructions, and a hallucinated fact embedding itself as an unresolvable goal constraint. Tom Tunguz's October 29 analysis of Q3 hyperscaler earnings maps the race between building a trillion-dollar AI compute business and the yield compression in the legacy cash flows that fund it.",
-      "sources": [
-        "https://dbreunig.com/2026/10/24/the-state-of-context-engineering.html",
-        "https://tomtunguz.com/crossing-the-trillion-dollar-chasm/"
-      ],
-      "insights_added": [
-        "ins_breunig-training-priors-resist-runtime-instructions",
-        "ins_breunig-context-poisoning-hallucination-locks-goal",
-        "ins_tunguz-legacy-funding-capex-race"
       ],
       "operators_added": [],
       "patterns_added": [],

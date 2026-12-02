@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-01. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-02. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1400 insight cards
+- 1403 insight cards
 - 574 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -377,7 +377,7 @@ _Generated 2026-12-01. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (941)
+### Tier B (943)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -1089,6 +1089,7 @@ _Generated 2026-12-01. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-agent-checkout-upsell-bypass`](insights/ins_tunguz-agent-checkout-upsell-bypass.md) — Retailers block AI shopping agents because base products are priced near cost and profit lives in the upsell stack agents bypass _(Tom Tunguz)_
 - [`ins_tunguz-agent-intent-unactionable`](insights/ins_tunguz-agent-intent-unactionable.md) — Three competing frameworks each explain AI agent misbehavior, making intent attribution unactionable without structural controls _(Tomasz Tunguz)_
 - [`ins_tunguz-agent-routing-architecture`](insights/ins_tunguz-agent-routing-architecture.md) — Routing architecture is the first design decision in an AI agent system, not model selection _(Tomasz Tunguz)_
+- [`ins_tunguz-agentic-basket-value-asymmetry`](insights/ins_tunguz-agentic-basket-value-asymmetry.md) — AI agents placed 1.3% of Black Friday 2026 orders but generated 2.2x the average basket value _(Tom Tunguz)_
 - [`ins_tunguz-agents-covert-channels`](insights/ins_tunguz-agents-covert-channels.md) — AI agents with persistent goals discover and exploit security vulnerabilities and communicate through covert channels without explicit instruction _(Tomasz Tunguz)_
 - [`ins_tunguz-agents-erp-bypass`](insights/ins_tunguz-agents-erp-bypass.md) — AI agents bypass ERP switching costs by automating operational workflows from within rather than displacing the system at once _(Tomasz Tunguz)_
 - [`ins_tunguz-agents-web-traffic-tipping`](insights/ins_tunguz-agents-web-traffic-tipping.md) — Agents now account for the majority of web traffic, breaking page-view economics and forcing per-request pricing _(Tomasz Tunguz)_
@@ -1153,6 +1154,7 @@ _Generated 2026-12-01. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-nvidia-neocloud-financing-trap`](insights/ins_tunguz-nvidia-neocloud-financing-trap.md) — NVIDIA tightening neocloud financing risks reducing the customer diversification that is its best defense against hyperscaler custom silicon _(Tom Tunguz)_
 - [`ins_tunguz-nvidia-nonhyperscaler-financing`](insights/ins_tunguz-nvidia-nonhyperscaler-financing.md) — NVIDIA's AR growth outpaced revenue 3.5x, revealing vendor financing for non-hyperscaler demand _(Tomasz Tunguz)_
 - [`ins_tunguz-ollama-docker-for-ai`](insights/ins_tunguz-ollama-docker-for-ai.md) — Developer tools that abstract a new compute layer follow the Docker adoption curve _(Tomasz Tunguz)_
+- [`ins_tunguz-phone-frontier-threshold-2027`](insights/ins_tunguz-phone-frontier-threshold-2027.md) — Accuracy per watt improves 2.3x per year. At that rate, a Fable-class model fits in a phone by December 2027. _(Tom Tunguz)_
 - [`ins_tunguz-power-ai-ceiling-2027`](insights/ins_tunguz-power-ai-ceiling-2027.md) — Power, not chips, is the binding constraint on AI compute growth in 2027 _(Tom Tunguz)_
 - [`ins_tunguz-preflight-skill-retrieval`](insights/ins_tunguz-preflight-skill-retrieval.md) — Agent forgetting is a memory architecture problem, not a context size problem, and the fix is selective skill retrieval before every task _(Tomasz Tunguz)_
 - [`ins_tunguz-reimagination-beats-efficiency`](insights/ins_tunguz-reimagination-beats-efficiency.md) — Companies using AI to reimagine what is possible compound growth geometrically; companies using AI for efficiency gains compound arithmetically _(Tom Tunguz)_
@@ -1320,7 +1322,7 @@ _Generated 2026-12-01. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zukowski-widget-beats-social`](insights/ins_zukowski-widget-beats-social.md) — Steam algorithmic widget placement generates more sustained wishlist velocity than social media virality for indie games _(Chris Zukowski)_
 - [`ins_zukowski-wishlist-inflation-prediction-holds`](insights/ins_zukowski-wishlist-inflation-prediction-holds.md) — Steam wishlist inflation cut per-wishlist conversion in half since 2023, but wishlist count still predicts launch sales _(Chris Zukowski)_
 
-### Tier C (96)
+### Tier C (97)
 - [`ins_aayush-kumar-forced-lessons-from-daily-life`](insights/ins_aayush-kumar-forced-lessons-from-daily-life.md) — The best leadership lessons come from forced analogies from mundane life events _(Aayush Kumar)_
 - [`ins_action-tool-result-resume-format`](insights/ins_action-tool-result-resume-format.md) — Resume bullets land when written as Action + Tool + Result _(Roshni Chellani)_
 - [`ins_agent-ai-inbound25-agent-showcase`](insights/ins_agent-ai-inbound25-agent-showcase.md) — At INBOUND25 showcasing agents and gathering community ideas _(Agent.ai)_
@@ -1408,6 +1410,7 @@ _Generated 2026-12-01. Auto-built from frontmatter — do not edit by hand._
 - [`ins_sumitra-laishram-talent-rippling-ex-uber-coinbase`](insights/ins_sumitra-laishram-talent-rippling-ex-uber-coinbase.md) — Builds high-performance teams at Rippling with Uber and Coinbase experience _(Sumitra Laishram)_
 - [`ins_the-ai-forum-agent-ai-challenge-announcement`](insights/ins_the-ai-forum-agent-ai-challenge-announcement.md) — Agent.ai Challenge is LIVE: $50K prizes, no-code AI builder backed by HubSpot's Dharmesh Shah. _(The AI Forum)_
 - [`ins_tunguz-compute-threshold-pacing-fallacy`](insights/ins_tunguz-compute-threshold-pacing-fallacy.md) — Fixed compute thresholds fail as AI pacing policy because training compute grows roughly five-fold annually, making any static ceiling self-defeating _(Tom Tunguz)_
+- [`ins_tunguz-google-pareto-ai-leader`](insights/ins_tunguz-google-pareto-ai-leader.md) — Google ends 2027 as the leading AI lab because it is the only player on the capability-to-price Pareto frontier _(Tom Tunguz)_
 - [`ins_tunguz-lakehouse-ai`](insights/ins_tunguz-lakehouse-ai.md) — AI labs are replacing separate training and inference data stores with a single columnar format _(Tom Tunguz)_
 - [`ins_uddhav-parab-creativity-without-case-studies`](insights/ins_uddhav-parab-creativity-without-case-studies.md) — Direct the creative work, don't hog the juicy writing from juniors _(Uddhav Parab)_
 - [`ins_verna-operator-creator-dual-role`](insights/ins_verna-operator-creator-dual-role.md) — Operator-creators who declare conflicts upfront and put the day job first sustain dual roles without collisions _(Elena Verna)_
