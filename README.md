@@ -5,7 +5,7 @@
 <!-- LATEST:START -->
 ### Latest · 2026-12-02 · 3 insights
 
-**Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027.** Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator — a thin honest day.
+**Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027.** Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator. A thin honest day.
 
 [Read what landed →](insight-library/daily/2026-12-02.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->

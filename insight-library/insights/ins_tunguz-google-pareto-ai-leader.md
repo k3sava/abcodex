@@ -21,7 +21,7 @@ raw_ref: ""
 # Google ends 2027 as the leading AI lab because it is the only player on the capability-to-price Pareto frontier
 
 ## Claim
-Google occupies a position none of its AI competitors can easily replicate: simultaneously at the frontier on capability (Gemini Ultra) and at the bottom of the cost curve at scale (Flash, TPU infrastructure). Being Pareto-optimal across the two dimensions buyers care about most — quality and cost — is a durable competitive position. Tunguz predicts Google ends 2027 as the leading AI lab.
+Google occupies a position none of its AI competitors can easily replicate: simultaneously at the frontier on capability (Gemini Ultra) and at the bottom of the cost curve at scale (Flash, TPU infrastructure). Being Pareto-optimal across the two dimensions buyers care about most, quality and cost, is a durable competitive position. Tunguz predicts Google ends 2027 as the leading AI lab.
 
 ## Mechanism
 When buyers rank vendors on multiple dimensions, the Pareto-optimal options are those where no competitor is better on every dimension simultaneously. A lab that leads on capability but costs more than Google is dominated on price. A lab that undercuts on price but lags on capability is dominated on quality. The only escape from this dynamic is to either exceed Google on both dimensions at once, or to hold a defensible position on a third dimension buyers prioritize (e.g., privacy, latency, domain specialization).
