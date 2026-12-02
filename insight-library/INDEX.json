@@ -1,28 +1,26 @@
 {
-  "generated_at": "2026-12-01T01:41:04.617Z",
+  "generated_at": "2026-12-02T01:45:29.360Z",
   "counts": {
-    "insights": 1400,
+    "insights": 1403,
     "operators": 574,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 184
+    "daily": 185
   },
   "latest_daily": {
-    "path": "daily/2026-12-01.md",
-    "date": "2026-12-01",
-    "title": "Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point",
-    "summary": "Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz's year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.",
+    "path": "daily/2026-12-02.md",
+    "date": "2026-12-02",
+    "title": "Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027",
+    "summary": "Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator — a thin honest day.",
     "sources": [
-      "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "https://tomtunguz.com/scoring-2026-predictions/"
+      "https://tomtunguz.com/2027-predictions/"
     ],
     "insights_added": [
-      "ins_mollick-automation-expansion-asymmetry",
-      "ins_mollick-ai-moat-same-outputs",
-      "ins_mollick-ai-team-social-blindness",
-      "ins_tunguz-agents-web-traffic-tipping"
+      "ins_tunguz-agentic-basket-value-asymmetry",
+      "ins_tunguz-phone-frontier-threshold-2027",
+      "ins_tunguz-google-pareto-ai-leader"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -31837,6 +31835,37 @@
       "title": "Routing architecture is the first design decision in an AI agent system, not model selection"
     },
     {
+      "path": "insights/ins_tunguz-agentic-basket-value-asymmetry.md",
+      "id": "ins_tunguz-agentic-basket-value-asymmetry",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/2027-predictions/",
+      "source_type": "essay",
+      "source_title": "2027 Predictions",
+      "source_date": "2026-12-01",
+      "captured_date": "2026-12-02",
+      "domain": [
+        "ai-native",
+        "growth-demand",
+        "ecommerce"
+      ],
+      "lifecycle": [
+        "strategy-bets",
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-agents-web-traffic-tipping",
+        "ins_tunguz-agent-checkout-upsell-bypass"
+      ],
+      "raw_ref": "",
+      "title": "AI agents placed 1.3% of Black Friday 2026 orders but generated 2.2x the average basket value"
+    },
+    {
       "path": "insights/ins_tunguz-agents-covert-channels.md",
       "id": "ins_tunguz-agents-covert-channels",
       "operator": "Tomasz Tunguz",
@@ -33114,6 +33143,35 @@
       "title": "Anthropic owns frontier-tier enterprise AI volume on model quality; OpenAI owns low-end volume on price cuts"
     },
     {
+      "path": "insights/ins_tunguz-google-pareto-ai-leader.md",
+      "id": "ins_tunguz-google-pareto-ai-leader",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/2027-predictions/",
+      "source_type": "essay",
+      "source_title": "2027 Predictions",
+      "source_date": "2026-12-01",
+      "captured_date": "2026-12-02",
+      "domain": [
+        "ai-native",
+        "competitive-positioning"
+      ],
+      "lifecycle": [
+        "strategy-bets"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 3, source: 4 }",
+      "tier": "C",
+      "related": [
+        "ins_tunguz-41-day-frontier-window",
+        "ins_tunguz-sota-buyer-distribution"
+      ],
+      "raw_ref": "",
+      "title": "Google ends 2027 as the leading AI lab because it is the only player on the capability-to-price Pareto frontier"
+    },
+    {
       "path": "insights/ins_tunguz-gpu-inference-payback-ladder.md",
       "id": "ins_tunguz-gpu-inference-payback-ladder",
       "operator": "Tomasz Tunguz",
@@ -33943,6 +34001,36 @@
       ],
       "raw_ref": "",
       "title": "Developer tools that abstract a new compute layer follow the Docker adoption curve"
+    },
+    {
+      "path": "insights/ins_tunguz-phone-frontier-threshold-2027.md",
+      "id": "ins_tunguz-phone-frontier-threshold-2027",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/2027-predictions/",
+      "source_type": "essay",
+      "source_title": "2027 Predictions",
+      "source_date": "2026-12-01",
+      "captured_date": "2026-12-02",
+      "domain": [
+        "ai-native",
+        "on-device-ai"
+      ],
+      "lifecycle": [
+        "strategy-bets",
+        "platform-infrastructure"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 3, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-intelligence-per-watt",
+        "ins_tunguz-tokens-compound-not-deflate"
+      ],
+      "raw_ref": "",
+      "title": "Accuracy per watt improves 2.3x per year. At that rate, a Fable-class model fits in a phone by December 2027."
     },
     {
       "path": "insights/ins_tunguz-power-ai-ceiling-2027.md",
@@ -56229,6 +56317,24 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-02.md",
+      "date": "2026-12-02",
+      "title": "Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027",
+      "summary": "Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator — a thin honest day.",
+      "sources": [
+        "https://tomtunguz.com/2027-predictions/"
+      ],
+      "insights_added": [
+        "ins_tunguz-agentic-basket-value-asymmetry",
+        "ins_tunguz-phone-frontier-threshold-2027",
+        "ins_tunguz-google-pareto-ai-leader"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-01.md",
       "date": "2026-12-01",
