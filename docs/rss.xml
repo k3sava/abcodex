@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:49:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:42:57 GMT</lastBuildDate>
+    <item>
+      <title>No new cards: the Dec 1-2 runs cleared the qualifying window</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-03/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-03/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zero new cards, no new operators. The scan covered 20+ operators across GTM, AI-native company building, agentic coding, AEO/SEO, game publishing, and future-of-work lanes. No new mechanism-bearing, operator-attributed content from November 26 to December 3 cleared the bar. The Dec 1 and Dec 2 runs had already ingested everything qualifying from the window: Mollick&apos;s Nov 30 multiplayer-gap essay, Tunguz&apos;s Nov 30 prediction scorecard and his Dec 1 2027 forecasts.</description>
+    </item>
     <item>
       <title>Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-02/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-04/</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards from four operators. Tom Tunguz&apos;s November 3 essay on Anthropic&apos;s S-1 yields one card on the GPU duration mismatch that will define AI lab margins in 2027. Kevin Indig&apos;s November 2 Growth Memo yields one card on email as a floor channel when organic search falls. Ethan Mollick&apos;s November Wharton piece yields one card on the verification-cost trap in Conjurer-mode delegation. Kyle Kingsbury&apos;s October 31 Jepsen analysis yields one card on LLM-generated docs eroding documentation as a trust signal.</description>
-    </item>
-    <item>
-      <title>AI stack economics from four angles, and a broken measurement baseline</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-03/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-03/</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards from two operators. Tom Tunguz&apos;s November 2 essay on the four questions of AI yields three cards on stack economics: harness-layer margin mechanics, thin-wrapper mortality, and the double-pendulum coupling across all four layers. Simon Willison&apos;s November 2 post on the Census Bureau&apos;s survey wording changes yields one card on how the headline AI adoption data broke.</description>
     </item>
   </channel>
 </rss>

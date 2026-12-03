@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-02 · 3 insights
+### Latest · 2026-12-03 · no new entries
 
-**Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027.** Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator. A thin honest day.
+**No new cards: the Dec 1-2 runs cleared the qualifying window.** Zero new cards, no new operators. The scan covered 20+ operators across GTM, AI-native company building, agentic coding, AEO/SEO, game publishing, and future-of-work lanes. No new mechanism-bearing, operator-attributed content from November 26 to December 3 cleared the bar. The Dec 1 and Dec 2 runs had already ingested everything qualifying from the window: Mollick's Nov 30 multiplayer-gap essay, Tunguz's Nov 30 prediction scorecard and his Dec 1 2027 forecasts.
 
-[Read what landed →](insight-library/daily/2026-12-02.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-03.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.

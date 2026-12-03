@@ -1,6 +1,6 @@
 # Codex Index
 
-_Generated 2026-12-02. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-03. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
 - 1403 insight cards
