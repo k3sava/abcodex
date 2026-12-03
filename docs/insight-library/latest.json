@@ -1,24 +1,30 @@
 {
-  "generated_at": "2026-12-02T01:49:03.435Z",
+  "generated_at": "2026-12-03T01:42:53.770Z",
   "latest_daily": {
-    "path": "daily/2026-12-02.md",
-    "date": "2026-12-02",
-    "title": "Three cards from one operator: Tunguz maps agentic commerce, on-device inference, and lab leadership for 2027",
-    "summary": "Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator. A thin honest day.",
-    "sources": [
-      "https://tomtunguz.com/2027-predictions/"
-    ],
-    "insights_added": [
-      "ins_tunguz-agentic-basket-value-asymmetry",
-      "ins_tunguz-phone-frontier-threshold-2027",
-      "ins_tunguz-google-pareto-ai-leader"
-    ],
+    "path": "daily/2026-12-03.md",
+    "date": "2026-12-03",
+    "title": "No new cards: the Dec 1-2 runs cleared the qualifying window",
+    "summary": "Zero new cards, no new operators. The scan covered 20+ operators across GTM, AI-native company building, agentic coding, AEO/SEO, game publishing, and future-of-work lanes. No new mechanism-bearing, operator-attributed content from November 26 to December 3 cleared the bar. The Dec 1 and Dec 2 runs had already ingested everything qualifying from the window: Mollick's Nov 30 multiplayer-gap essay, Tunguz's Nov 30 prediction scorecard and his Dec 1 2027 forecasts.",
+    "sources": [],
+    "insights_added": [],
     "operators_added": [],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-03.md",
+      "date": "2026-12-03",
+      "title": "No new cards: the Dec 1-2 runs cleared the qualifying window",
+      "summary": "Zero new cards, no new operators. The scan covered 20+ operators across GTM, AI-native company building, agentic coding, AEO/SEO, game publishing, and future-of-work lanes. No new mechanism-bearing, operator-attributed content from November 26 to December 3 cleared the bar. The Dec 1 and Dec 2 runs had already ingested everything qualifying from the window: Mollick's Nov 30 multiplayer-gap essay, Tunguz's Nov 30 prediction scorecard and his Dec 1 2027 forecasts.",
+      "sources": [],
+      "insights_added": [],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-02.md",
       "date": "2026-12-02",
@@ -622,26 +628,6 @@
       "operators_added": [
         "kyle-kingsbury"
       ],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-03.md",
-      "date": "2026-11-03",
-      "title": "AI stack economics from four angles, and a broken measurement baseline",
-      "summary": "Four cards from two operators. Tom Tunguz's November 2 essay on the four questions of AI yields three cards on stack economics: harness-layer margin mechanics, thin-wrapper mortality, and the double-pendulum coupling across all four layers. Simon Willison's November 2 post on the Census Bureau's survey wording changes yields one card on how the headline AI adoption data broke.",
-      "sources": [
-        "https://tomtunguz.com/the-four-questions-of-ai/",
-        "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/"
-      ],
-      "insights_added": [
-        "ins_tunguz-harness-layer-margin-engine",
-        "ins_tunguz-thin-wrapper-feature-absorption",
-        "ins_tunguz-ai-stack-double-pendulum",
-        "ins_willison-ai-survey-methodology-breaks"
-      ],
-      "operators_added": [],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []
