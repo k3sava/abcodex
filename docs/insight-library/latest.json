@@ -1,18 +1,50 @@
 {
-  "generated_at": "2026-12-03T01:42:53.770Z",
+  "generated_at": "2026-12-04T01:49:10.351Z",
   "latest_daily": {
-    "path": "daily/2026-12-03.md",
-    "date": "2026-12-03",
-    "title": "No new cards: the Dec 1-2 runs cleared the qualifying window",
-    "summary": "Zero new cards, no new operators. The scan covered 20+ operators across GTM, AI-native company building, agentic coding, AEO/SEO, game publishing, and future-of-work lanes. No new mechanism-bearing, operator-attributed content from November 26 to December 3 cleared the bar. The Dec 1 and Dec 2 runs had already ingested everything qualifying from the window: Mollick's Nov 30 multiplayer-gap essay, Tunguz's Nov 30 prediction scorecard and his Dec 1 2027 forecasts.",
-    "sources": [],
-    "insights_added": [],
-    "operators_added": [],
+    "path": "daily/2026-12-04.md",
+    "date": "2026-12-04",
+    "title": "Software factory operating limits and AI training bot effects on citations",
+    "summary": "Four new cards from two operators. Dan Shiebler (Co-Founder and CTO, Artemis Security) on what breaks when a team of under 25 engineers merges 220+ pull requests per engineer per week. Kevin Indig on why blocking AI training crawlers cuts citation rates by 30% while leaving brand mentions near parity for large sites.",
+    "sources": [
+      "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training"
+    ],
+    "insights_added": [
+      "ins_shiebler-spec-not-throughput",
+      "ins_shiebler-prd-refusal",
+      "ins_shiebler-build-to-learn",
+      "ins_indig-training-block-citations"
+    ],
+    "operators_added": [
+      "dan-shiebler"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-04.md",
+      "date": "2026-12-04",
+      "title": "Software factory operating limits and AI training bot effects on citations",
+      "summary": "Four new cards from two operators. Dan Shiebler (Co-Founder and CTO, Artemis Security) on what breaks when a team of under 25 engineers merges 220+ pull requests per engineer per week. Kevin Indig on why blocking AI training crawlers cuts citation rates by 30% while leaving brand mentions near parity for large sites.",
+      "sources": [
+        "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+        "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training"
+      ],
+      "insights_added": [
+        "ins_shiebler-spec-not-throughput",
+        "ins_shiebler-prd-refusal",
+        "ins_shiebler-build-to-learn",
+        "ins_indig-training-block-citations"
+      ],
+      "operators_added": [
+        "dan-shiebler"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-03.md",
       "date": "2026-12-03",
@@ -604,30 +636,6 @@
         "ins_ball-weak-model-false-economy"
       ],
       "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-04.md",
-      "date": "2026-11-04",
-      "title": "AI lab margin mechanics, channel portfolio under search decline, and trust signal erosion",
-      "summary": "Four cards from four operators. Tom Tunguz's November 3 essay on Anthropic's S-1 yields one card on the GPU duration mismatch that will define AI lab margins in 2027. Kevin Indig's November 2 Growth Memo yields one card on email as a floor channel when organic search falls. Ethan Mollick's November Wharton piece yields one card on the verification-cost trap in Conjurer-mode delegation. Kyle Kingsbury's October 31 Jepsen analysis yields one card on LLM-generated docs eroding documentation as a trust signal.",
-      "sources": [
-        "https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/",
-        "https://www.growth-memo.com/p/what-channels-grow-when-organic-search",
-        "https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/11/three-ways-to-work-with-ai/",
-        "https://jepsen.io/analyses/particledb-1.1.4"
-      ],
-      "insights_added": [
-        "ins_tunguz-ai-lab-compute-duration-mismatch",
-        "ins_indig-email-owned-channel-floor",
-        "ins_mollick-conjurer-verification-trap",
-        "ins_kingsbury-llm-docs-trust-erosion"
-      ],
-      "operators_added": [
-        "kyle-kingsbury"
-      ],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

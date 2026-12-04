@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-03. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-04. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1403 insight cards
-- 574 operator profiles
+- 1407 insight cards
+- 575 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -377,7 +377,7 @@ _Generated 2026-12-03. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (943)
+### Tier B (947)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -722,6 +722,7 @@ _Generated 2026-12-03. Auto-built from frontmatter — do not edit by hand._
 - [`ins_indig-seo-aio-decoupling`](insights/ins_indig-seo-aio-decoupling.md) — Google's organic SEO and AI Overview citations now move in opposite directions, requiring separate strategies _(Kevin Indig)_
 - [`ins_indig-slop-antibodies-distribution-gate`](insights/ins_indig-slop-antibodies-distribution-gate.md) — Platform anti-slop detection shifts content scarcity from production to distribution reach _(Kevin Indig)_
 - [`ins_indig-substitutability-not-format`](insights/ins_indig-substitutability-not-format.md) — Google demotes substitutable content, not the listicle format itself _(Kevin Indig)_
+- [`ins_indig-training-block-citations`](insights/ins_indig-training-block-citations.md) — Blocking AI training crawlers cuts citation rates by roughly 30% but leaves brand mentions near parity for large sites, because they draw from different sources _(Kevin Indig)_
 - [`ins_indig-triangulation-metric-set`](insights/ins_indig-triangulation-metric-set.md) — Three metrics with non-overlapping blind spots, triangulated together, produce a more reliable channel-contribution estimate than any attribution model. _(Kevin Indig)_
 - [`ins_indig-ugc-citation-dominance`](insights/ins_indig-ugc-citation-dominance.md) — UGC platforms hold 4x more AI-cited domains than publishers; community signals are AI search's largest unoptimized variable _(Kevin Indig)_
 - [`ins_indig-ugc-community-ai-citations`](insights/ins_indig-ugc-community-ai-citations.md) — UGC platforms are the most consistent AI citation source, holding a floor share across every buying stage _(Kevin Indig)_
@@ -998,6 +999,9 @@ _Generated 2026-12-03. Auto-built from frontmatter — do not edit by hand._
 - [`ins_shaambhav-shankar-b2b-marketing-is-stuck-in-2010`](insights/ins_shaambhav-shankar-b2b-marketing-is-stuck-in-2010.md) — Most B2B marketing is still functioning like it's 2010, following a boring playbook that causes stagnation. _(Shaambhav Shankar)_
 - [`ins_shahali-ai-sales-quota-amplification`](insights/ins_shahali-ai-sales-quota-amplification.md) — AI-era sales reps carry multiples-higher quotas, forcing quarterly comp resets _(Bardia Shahali)_
 - [`ins_sharing-publicly-same-reason-shared`](insights/ins_sharing-publicly-same-reason-shared.md) — We're sharing V2 publicly for the same reason we shared V1: every company needs a frame _(Wade Foster)_
+- [`ins_shiebler-build-to-learn`](insights/ins_shiebler-build-to-learn.md) — When implementation cost collapses, building a rough prototype beats upfront technical design _(Dan Shiebler)_
+- [`ins_shiebler-prd-refusal`](insights/ins_shiebler-prd-refusal.md) — When agents can build anything quickly, the PRD's primary function shifts from specifying what to build to deciding what not to build _(Dan Shiebler)_
+- [`ins_shiebler-spec-not-throughput`](insights/ins_shiebler-spec-not-throughput.md) — At 220+ PRs per engineer per week, the bottleneck shifts from coding to product specification _(Dan Shiebler)_
 - [`ins_ship-fast-charge-day-one`](insights/ins_ship-fast-charge-day-one.md) — Ship fast, charge from day one, use boring technology, never hire, every idea is a cheap experiment _(Pieter Levels)_
 - [`ins_shipper-agent-pro-tool-persistent-state`](insights/ins_shipper-agent-pro-tool-persistent-state.md) — A personal agent earns pro-tool status when it tracks its own open items and edits artifacts directly _(Dan Shipper)_
 - [`ins_shipper-agent-safety-environment-design`](insights/ins_shipper-agent-safety-environment-design.md) — AI agent safety is an environment design problem, not a model values problem _(Dan Shipper)_
@@ -1567,6 +1571,7 @@ _Generated 2026-12-03. Auto-built from frontmatter — do not edit by hand._
 - [Dan Darnell](operators/dan-darnell/README.md)
 - [Dan Murphy](operators/dan-murphy/README.md)
 - [Dan Rosenthal](operators/dan-rosenthal/README.md)
+- [Dan Shiebler](operators/dan-shiebler/README.md)
 - [Dan Shipper](operators/dan-shipper/README.md)
 - [Dani Romain](operators/dani-romain/README.md)
 - [Daniel Cmejla](operators/daniel-cmejla/README.md)

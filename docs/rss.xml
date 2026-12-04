@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:42:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:49:13 GMT</lastBuildDate>
+    <item>
+      <title>Software factory operating limits and AI training bot effects on citations</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-04/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four new cards from two operators. Dan Shiebler (Co-Founder and CTO, Artemis Security) on what breaks when a team of under 25 engineers merges 220+ pull requests per engineer per week. Kevin Indig on why blocking AI training crawlers cuts citation rates by 30% while leaving brand mentions near parity for large sites.</description>
+    </item>
     <item>
       <title>No new cards: the Dec 1-2 runs cleared the qualifying window</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-03/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-05/</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards, three operators. Eric Seufert&apos;s analysis of Reddit&apos;s Q3 2026 earnings and Apple&apos;s App Store slowdown yields two cards on how AI search displacement changes platform monetization strategy. Simon Willison&apos;s llm 0.37 release notes yield one card on absorbing AI-assisted PR floods in open source. Thorsten Ball&apos;s October 25 essay yields one card on the false economy of cheaper models when error rate requires universal verification.</description>
-    </item>
-    <item>
-      <title>AI lab margin mechanics, channel portfolio under search decline, and trust signal erosion</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-04/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-04/</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards from four operators. Tom Tunguz&apos;s November 3 essay on Anthropic&apos;s S-1 yields one card on the GPU duration mismatch that will define AI lab margins in 2027. Kevin Indig&apos;s November 2 Growth Memo yields one card on email as a floor channel when organic search falls. Ethan Mollick&apos;s November Wharton piece yields one card on the verification-cost trap in Conjurer-mode delegation. Kyle Kingsbury&apos;s October 31 Jepsen analysis yields one card on LLM-generated docs eroding documentation as a trust signal.</description>
     </item>
   </channel>
 </rss>
