@@ -1,22 +1,32 @@
 {
-  "generated_at": "2026-12-03T01:42:53.740Z",
+  "generated_at": "2026-12-04T01:49:10.316Z",
   "counts": {
-    "insights": 1403,
-    "operators": 574,
+    "insights": 1407,
+    "operators": 575,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 186
+    "daily": 187
   },
   "latest_daily": {
-    "path": "daily/2026-12-03.md",
-    "date": "2026-12-03",
-    "title": "No new cards: the Dec 1-2 runs cleared the qualifying window",
-    "summary": "Zero new cards, no new operators. The scan covered 20+ operators across GTM, AI-native company building, agentic coding, AEO/SEO, game publishing, and future-of-work lanes. No new mechanism-bearing, operator-attributed content from November 26 to December 3 cleared the bar. The Dec 1 and Dec 2 runs had already ingested everything qualifying from the window: Mollick's Nov 30 multiplayer-gap essay, Tunguz's Nov 30 prediction scorecard and his Dec 1 2027 forecasts.",
-    "sources": [],
-    "insights_added": [],
-    "operators_added": [],
+    "path": "daily/2026-12-04.md",
+    "date": "2026-12-04",
+    "title": "Software factory operating limits and AI training bot effects on citations",
+    "summary": "Four new cards from two operators. Dan Shiebler (Co-Founder and CTO, Artemis Security) on what breaks when a team of under 25 engineers merges 220+ pull requests per engineer per week. Kevin Indig on why blocking AI training crawlers cuts citation rates by 30% while leaving brand mentions near parity for large sites.",
+    "sources": [
+      "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training"
+    ],
+    "insights_added": [
+      "ins_shiebler-spec-not-throughput",
+      "ins_shiebler-prd-refusal",
+      "ins_shiebler-build-to-learn",
+      "ins_indig-training-block-citations"
+    ],
+    "operators_added": [
+      "dan-shiebler"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
@@ -14282,6 +14292,36 @@
       "title": "Google demotes substitutable content, not the listicle format itself"
     },
     {
+      "path": "insights/ins_indig-training-block-citations.md",
+      "id": "ins_indig-training-block-citations",
+      "operator": "Kevin Indig",
+      "operator_role": "Founder, Growth Memo; growth advisor and AI search researcher",
+      "co_operators": [],
+      "source_url": "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training",
+      "source_type": "research",
+      "source_title": "The impact of blocking AI training bots",
+      "source_date": "2026-11-30",
+      "captured_date": "2026-12-04",
+      "domain": [
+        "aeo",
+        "seo"
+      ],
+      "lifecycle": [
+        "aeo",
+        "positioning"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-citation-vs-mention-depth-breadth",
+        "ins_indig-ai-search-category-ownership"
+      ],
+      "raw_ref": "",
+      "title": "Blocking AI training crawlers cuts citation rates by roughly 30% but leaves brand mentions near parity for large sites, because they draw from different sources"
+    },
+    {
       "path": "insights/ins_indig-triangulation-metric-set.md",
       "id": "ins_indig-triangulation-metric-set",
       "operator": "Kevin Indig",
@@ -27159,6 +27199,96 @@
       "related": [],
       "raw_ref": "raw/linkedin/reactions/linkedin-reactions-2026-04-10.md",
       "title": "We're sharing V2 publicly for the same reason we shared V1: every company needs a frame"
+    },
+    {
+      "path": "insights/ins_shiebler-build-to-learn.md",
+      "id": "ins_shiebler-build-to-learn",
+      "operator": "Dan Shiebler",
+      "operator_role": "Co-Founder and CTO, Artemis Security",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "source_type": "recap",
+      "source_title": "How to Build a Software Factory",
+      "source_date": "2026-12-03",
+      "captured_date": "2026-12-04",
+      "domain": [
+        "engineering-ai-eng",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_shiebler-spec-not-throughput",
+        "ins_shiebler-prd-refusal"
+      ],
+      "raw_ref": "",
+      "title": "When implementation cost collapses, building a rough prototype beats upfront technical design"
+    },
+    {
+      "path": "insights/ins_shiebler-prd-refusal.md",
+      "id": "ins_shiebler-prd-refusal",
+      "operator": "Dan Shiebler",
+      "operator_role": "Co-Founder and CTO, Artemis Security",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "source_type": "recap",
+      "source_title": "How to Build a Software Factory",
+      "source_date": "2026-12-03",
+      "captured_date": "2026-12-04",
+      "domain": [
+        "engineering-ai-eng",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 5, specificity: 4, evidence: 3, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_shiebler-spec-not-throughput"
+      ],
+      "raw_ref": "",
+      "title": "When agents can build anything quickly, the PRD's primary function shifts from specifying what to build to deciding what not to build"
+    },
+    {
+      "path": "insights/ins_shiebler-spec-not-throughput.md",
+      "id": "ins_shiebler-spec-not-throughput",
+      "operator": "Dan Shiebler",
+      "operator_role": "Co-Founder and CTO, Artemis Security",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "source_type": "recap",
+      "source_title": "How to Build a Software Factory",
+      "source_date": "2026-12-03",
+      "captured_date": "2026-12-04",
+      "domain": [
+        "engineering-ai-eng",
+        "agentic-coding",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_lloyd-software-factory-pipeline",
+        "ins_tunguz-systems-over-code"
+      ],
+      "raw_ref": "",
+      "title": "At 220+ PRs per engineer per week, the bottleneck shifts from coding to product specification"
     },
     {
       "path": "insights/ins_ship-fast-charge-day-one.md",
@@ -42524,6 +42654,22 @@
       "title": "Dan Rosenthal"
     },
     {
+      "path": "operators/dan-shiebler/README.md",
+      "name": "Dan Shiebler",
+      "slug": "dan-shiebler",
+      "roles": [
+        "Co-Founder and CTO, Artemis Security"
+      ],
+      "domains_active": [
+        "engineering-ai-eng",
+        "agentic-coding",
+        "ai-native"
+      ],
+      "captured_first": "2026-12-04",
+      "external": "{}",
+      "title": "Dan Shiebler"
+    },
+    {
       "path": "operators/dan-shipper/README.md",
       "name": "Dan Shipper",
       "slug": "dan-shipper",
@@ -56311,6 +56457,28 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-04.md",
+      "date": "2026-12-04",
+      "title": "Software factory operating limits and AI training bot effects on citations",
+      "summary": "Four new cards from two operators. Dan Shiebler (Co-Founder and CTO, Artemis Security) on what breaks when a team of under 25 engineers merges 220+ pull requests per engineer per week. Kevin Indig on why blocking AI training crawlers cuts citation rates by 30% while leaving brand mentions near parity for large sites.",
+      "sources": [
+        "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+        "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training"
+      ],
+      "insights_added": [
+        "ins_shiebler-spec-not-throughput",
+        "ins_shiebler-prd-refusal",
+        "ins_shiebler-build-to-learn",
+        "ins_indig-training-block-citations"
+      ],
+      "operators_added": [
+        "dan-shiebler"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-03.md",
       "date": "2026-12-03",
