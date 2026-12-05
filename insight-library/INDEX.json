@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:49:10.316Z",
+  "generated_at": "2026-12-05T01:44:00.233Z",
   "counts": {
     "insights": 1407,
     "operators": 575,
@@ -7,26 +7,16 @@
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 187
+    "daily": 188
   },
   "latest_daily": {
-    "path": "daily/2026-12-04.md",
-    "date": "2026-12-04",
-    "title": "Software factory operating limits and AI training bot effects on citations",
-    "summary": "Four new cards from two operators. Dan Shiebler (Co-Founder and CTO, Artemis Security) on what breaks when a team of under 25 engineers merges 220+ pull requests per engineer per week. Kevin Indig on why blocking AI training crawlers cuts citation rates by 30% while leaving brand mentions near parity for large sites.",
-    "sources": [
-      "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
-      "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training"
-    ],
-    "insights_added": [
-      "ins_shiebler-spec-not-throughput",
-      "ins_shiebler-prd-refusal",
-      "ins_shiebler-build-to-learn",
-      "ins_indig-training-block-citations"
-    ],
-    "operators_added": [
-      "dan-shiebler"
-    ],
+    "path": "daily/2026-12-05.md",
+    "date": "2026-12-05",
+    "title": "No new cards: prior runs exhausted the qualifying Nov 28-Dec 5 window",
+    "summary": "Zero new cards, no new operators. Broad scan across 29 operators in iOS craft, music/audio, game building, agentic coding, AEO/SEO, PMM, outbound sales, on-device AI, and AI-native company building lanes. The Dec 1 through Dec 4 daily runs already captured all qualifying mechanism-bearing content from the November 28 to December 5 window. Dec 3 scanned 23 operators and found nothing new. Dec 4 captured Dan Shiebler and Kevin Indig.",
+    "sources": [],
+    "insights_added": [],
+    "operators_added": [],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
@@ -56457,6 +56447,18 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-05.md",
+      "date": "2026-12-05",
+      "title": "No new cards: prior runs exhausted the qualifying Nov 28-Dec 5 window",
+      "summary": "Zero new cards, no new operators. Broad scan across 29 operators in iOS craft, music/audio, game building, agentic coding, AEO/SEO, PMM, outbound sales, on-device AI, and AI-native company building lanes. The Dec 1 through Dec 4 daily runs already captured all qualifying mechanism-bearing content from the November 28 to December 5 window. Dec 3 scanned 23 operators and found nothing new. Dec 4 captured Dan Shiebler and Kevin Indig.",
+      "sources": [],
+      "insights_added": [],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-04.md",
       "date": "2026-12-04",
