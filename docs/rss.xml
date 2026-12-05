@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:49:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:42:49 GMT</lastBuildDate>
+    <item>
+      <title>No new cards: prior runs exhausted the qualifying Nov 28-Dec 5 window</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-05/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-05/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zero new cards, no new operators. Broad scan across 29 operators in iOS craft, music/audio, game building, agentic coding, AEO/SEO, PMM, outbound sales, on-device AI, and AI-native company building lanes. The Dec 1 through Dec 4 daily runs already captured all qualifying mechanism-bearing content from the November 28 to December 5 window. Dec 3 performed a comprehensive zero-card scan across 23 operators. Dec 4 captured Dan Shiebler and Kevin Indig.</description>
+    </item>
     <item>
       <title>Software factory operating limits and AI training bot effects on citations</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-04/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-06/</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards, two new operators. Bart Butler&apos;s Proton engineering manifesto yields one card on the engineer&apos;s role shift from code writer to AI team leader. Simon Willison&apos;s November 3 experiment yields one card on local 27B models interpreting neural network weights. Sean Goedecke yields two cards: one on engagement metrics driving away thoughtful readers, one on noticing as the scarce AI delegation skill.</description>
-    </item>
-    <item>
-      <title>AI search displacement forces platform pivots, and verification economics govern model choice</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-05/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-05/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards, three operators. Eric Seufert&apos;s analysis of Reddit&apos;s Q3 2026 earnings and Apple&apos;s App Store slowdown yields two cards on how AI search displacement changes platform monetization strategy. Simon Willison&apos;s llm 0.37 release notes yield one card on absorbing AI-assisted PR floods in open source. Thorsten Ball&apos;s October 25 essay yields one card on the false economy of cheaper models when error rate requires universal verification.</description>
     </item>
   </channel>
 </rss>
