@@ -5,7 +5,7 @@
 <!-- LATEST:START -->
 ### Latest · 2026-12-05 · no new entries
 
-**No new cards: prior runs exhausted the qualifying Nov 28-Dec 5 window.** Zero new cards, no new operators. Broad scan across 29 operators in iOS craft, music/audio, game building, agentic coding, AEO/SEO, PMM, outbound sales, on-device AI, and AI-native company building lanes. The Dec 1 through Dec 4 daily runs already captured all qualifying mechanism-bearing content from the November 28 to December 5 window. Dec 3 performed a comprehensive zero-card scan across 23 operators. Dec 4 captured Dan Shiebler and Kevin Indig.
+**No new cards: prior runs exhausted the qualifying Nov 28-Dec 5 window.** Zero new cards, no new operators. Broad scan across 29 operators in iOS craft, music/audio, game building, agentic coding, AEO/SEO, PMM, outbound sales, on-device AI, and AI-native company building lanes. The Dec 1 through Dec 4 daily runs already captured all qualifying mechanism-bearing content from the November 28 to December 5 window. Dec 3 scanned 23 operators and found nothing new. Dec 4 captured Dan Shiebler and Kevin Indig.
 
 [Read what landed →](insight-library/daily/2026-12-05.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
