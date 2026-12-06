@@ -18,7 +18,7 @@ related: [ins_fishkin-chatgpt-16x-intent-gap, ins_fishkin-brand-invisible-chatgp
 raw_ref: ""
 ---
 
-# AEO campaigns earn more buyer-journey reach from Google AI Overviews than from ChatGPT citations
+# AEO campaigns earn more buyer-intent reach from Google AI Overviews than from ChatGPT citations
 
 ## Claim
 Because Google carries roughly 16 times more purchase-intent queries than ChatGPT, teams with limited AEO bandwidth should concentrate AI-visibility effort on Google AI Overviews and AI Mode before optimizing for ChatGPT citations.
