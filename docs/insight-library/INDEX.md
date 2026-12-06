@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-05. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-06. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1407 insight cards
+- 1410 insight cards
 - 575 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -377,7 +377,7 @@ _Generated 2026-12-05. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (947)
+### Tier B (950)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -616,7 +616,10 @@ _Generated 2026-12-05. Auto-built from frontmatter — do not edit by hand._
 - [`ins_fear-setting`](insights/ins_fear-setting.md) — What we fear doing most is usually what we most need to do, fear-set, don't goal-set _(Tim Ferriss)_
 - [`ins_felix-lee-designer-founders-rfs`](insights/ins_felix-lee-designer-founders-rfs.md) — YC's RFS for designer founders signals a shift in startup building _(Felix Lee)_
 - [`ins_first-one-going-rebuild-custom`](insights/ins_first-one-going-rebuild-custom.md) — My first one is going to be to rebuild my custom audio daily briefing that looks at my _(Sam Mallikarjunan)_
+- [`ins_fishkin-aeo-focus-google-ai-mode`](insights/ins_fishkin-aeo-focus-google-ai-mode.md) — AEO campaigns earn more buyer-journey reach from Google AI Overviews than from ChatGPT citations _(Rand Fishkin)_
 - [`ins_fishkin-ai-mention-direct-visit-lift`](insights/ins_fishkin-ai-mention-direct-visit-lift.md) — AI brand recommendations produce a 7 to 14 percent direct visit lift within seven days _(Rand Fishkin)_
+- [`ins_fishkin-brand-invisible-chatgpt`](insights/ins_fishkin-brand-invisible-chatgpt.md) — 87.9% of ChatGPT responses name no brand, so brand absence in AI answers is the default state _(Rand Fishkin)_
+- [`ins_fishkin-chatgpt-16x-intent-gap`](insights/ins_fishkin-chatgpt-16x-intent-gap.md) — ChatGPT captures buyer-intent queries at roughly one-sixteenth of Google's rate _(Rand Fishkin)_
 - [`ins_fishkin-natividad-measurement-reframe-not-clicks`](insights/ins_fishkin-natividad-measurement-reframe-not-clicks.md) — Web traffic fell 46% in three years; clicks were always the wrong proxy for attention, and the fix is a measurement reframe, not a content overhaul _(Rand Fishkin)_
 - [`ins_fishkin-platform-first-zero-click`](insights/ins_fishkin-platform-first-zero-click.md) — Web traffic is down 46 percent in three years: produce content made for platforms first, articles second _(Rand Fishkin)_
 - [`ins_fishkin-website-as-ai-source-accuracy`](insights/ins_fishkin-website-as-ai-source-accuracy.md) — A brand's website is now the training source AI tools use to form answers about it; a thin site produces AI misinformation _(Rand Fishkin)_

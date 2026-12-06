@@ -1,18 +1,42 @@
 {
-  "generated_at": "2026-12-05T01:44:00.261Z",
+  "generated_at": "2026-12-06T01:41:29.781Z",
   "latest_daily": {
-    "path": "daily/2026-12-05.md",
-    "date": "2026-12-05",
-    "title": "No new cards: prior runs exhausted the qualifying Nov 28-Dec 5 window",
-    "summary": "Zero new cards, no new operators. Broad scan across 29 operators in iOS craft, music/audio, game building, agentic coding, AEO/SEO, PMM, outbound sales, on-device AI, and AI-native company building lanes. The Dec 1 through Dec 4 daily runs already captured all qualifying mechanism-bearing content from the November 28 to December 5 window. Dec 3 scanned 23 operators and found nothing new. Dec 4 captured Dan Shiebler and Kevin Indig.",
-    "sources": [],
-    "insights_added": [],
+    "path": "daily/2026-12-06.md",
+    "date": "2026-12-06",
+    "title": "ChatGPT is a Bing-tier buyer-intent channel: Fishkin's 118k-prompt study lands in the library",
+    "summary": "Three cards from Rand Fishkin's Nov 17 SparkToro research on ChatGPT prompt intent. The Dec 5 run incorrectly reported no Fishkin posts after July 2026; this corrects that gap. Core finding: only 6.9% of ChatGPT conversations involve purchase research, putting its buyer-intent volume at roughly one-sixteenth of Google's.",
+    "sources": [
+      "https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/"
+    ],
+    "insights_added": [
+      "ins_fishkin-chatgpt-16x-intent-gap",
+      "ins_fishkin-brand-invisible-chatgpt",
+      "ins_fishkin-aeo-focus-google-ai-mode"
+    ],
     "operators_added": [],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-06.md",
+      "date": "2026-12-06",
+      "title": "ChatGPT is a Bing-tier buyer-intent channel: Fishkin's 118k-prompt study lands in the library",
+      "summary": "Three cards from Rand Fishkin's Nov 17 SparkToro research on ChatGPT prompt intent. The Dec 5 run incorrectly reported no Fishkin posts after July 2026; this corrects that gap. Core finding: only 6.9% of ChatGPT conversations involve purchase research, putting its buyer-intent volume at roughly one-sixteenth of Google's.",
+      "sources": [
+        "https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/"
+      ],
+      "insights_added": [
+        "ins_fishkin-chatgpt-16x-intent-gap",
+        "ins_fishkin-brand-invisible-chatgpt",
+        "ins_fishkin-aeo-focus-google-ai-mode"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-05.md",
       "date": "2026-12-05",
@@ -593,31 +617,6 @@
         "ins_goedecke-llm-alignment-impossible"
       ],
       "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-06.md",
-      "date": "2026-11-06",
-      "title": "Engineers become AI team leads, and proxy metrics capture the wrong audience",
-      "summary": "Four cards, two new operators. Bart Butler's Proton engineering manifesto yields one card on the engineer's role shift from code writer to AI team leader. Simon Willison's November 3 experiment yields one card on local 27B models interpreting neural network weights. Sean Goedecke yields two cards: one on engagement metrics driving away thoughtful readers, one on noticing as the scarce AI delegation skill.",
-      "sources": [
-        "https://proton.me/blog/ai-manifesto",
-        "https://seangoedecke.com/audience-capture/",
-        "https://seangoedecke.com/you-can-just-ask-ai-to-do-things/",
-        "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
-      ],
-      "insights_added": [
-        "ins_butler-engineer-as-ai-team-lead",
-        "ins_goedecke-engagement-metrics-wrong-audience",
-        "ins_goedecke-ai-agency-noticing",
-        "ins_willison-local-weight-interpretation"
-      ],
-      "operators_added": [
-        "bart-butler",
-        "sean-goedecke"
-      ],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-05 · no new entries
+### Latest · 2026-12-06 · 3 insights
 
-**No new cards: prior runs exhausted the qualifying Nov 28-Dec 5 window.** Zero new cards, no new operators. Broad scan across 29 operators in iOS craft, music/audio, game building, agentic coding, AEO/SEO, PMM, outbound sales, on-device AI, and AI-native company building lanes. The Dec 1 through Dec 4 daily runs already captured all qualifying mechanism-bearing content from the November 28 to December 5 window. Dec 3 scanned 23 operators and found nothing new. Dec 4 captured Dan Shiebler and Kevin Indig.
+**ChatGPT is a Bing-tier buyer-intent channel: Fishkin's 118k-prompt study lands in the library.** Three cards from Rand Fishkin's Nov 17 SparkToro research on ChatGPT prompt intent. The Dec 5 run incorrectly reported no Fishkin posts after July 2026; this corrects that gap. Core finding: only 6.9% of ChatGPT conversations involve purchase research, putting its buyer-intent volume at roughly one-sixteenth of Google's.
 
-[Read what landed →](insight-library/daily/2026-12-05.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-06.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1407** insight cards
+- **1410** insight cards
 - **575** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
