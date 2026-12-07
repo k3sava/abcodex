@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T01:41:29.781Z",
+  "generated_at": "2026-12-07T01:43:28.697Z",
   "latest_daily": {
-    "path": "daily/2026-12-06.md",
-    "date": "2026-12-06",
-    "title": "ChatGPT is a Bing-tier buyer-intent channel: Fishkin's 118k-prompt study lands in the library",
-    "summary": "Three cards from Rand Fishkin's Nov 17 SparkToro research on ChatGPT prompt intent. The Dec 5 run incorrectly reported no Fishkin posts after July 2026; this corrects that gap. Core finding: only 6.9% of ChatGPT conversations involve purchase research, putting its buyer-intent volume at roughly one-sixteenth of Google's.",
+    "path": "daily/2026-12-07.md",
+    "date": "2026-12-07",
+    "title": "Jason Fried on what AI changes about software economics: pricing, pitches, and pace",
+    "summary": "Three cards from Jason Fried's December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.",
     "sources": [
-      "https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/"
+      "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
     ],
     "insights_added": [
-      "ins_fishkin-chatgpt-16x-intent-gap",
-      "ins_fishkin-brand-invisible-chatgpt",
-      "ins_fishkin-aeo-focus-google-ai-mode"
+      "ins_fried-pricing-determines-disruption-risk",
+      "ins_fried-prototype-replaces-pitch",
+      "ins_fried-ai-timeline-compression"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -19,6 +19,24 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-07.md",
+      "date": "2026-12-07",
+      "title": "Jason Fried on what AI changes about software economics: pricing, pitches, and pace",
+      "summary": "Three cards from Jason Fried's December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.",
+      "sources": [
+        "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
+      ],
+      "insights_added": [
+        "ins_fried-pricing-determines-disruption-risk",
+        "ins_fried-prototype-replaces-pitch",
+        "ins_fried-ai-timeline-compression"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-06.md",
       "date": "2026-12-06",
@@ -597,26 +615,6 @@
       "operators_added": [
         "hector-serrano"
       ],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-07.md",
-      "date": "2026-11-07",
-      "title": "Power limits AI scale, $90 opens company networks, and LLM alignment verification is fundamentally broken",
-      "summary": "Three cards, no new operators. Tom Tunguz's November 4 post yields one card on electrical power as the binding ceiling on 2027 AI compute. His November 6 post yields one card on how AI-agent attacks collapsed enterprise intrusion costs 99% in five months. Sean Goedecke's November 2 post yields one card arguing that knowing whether an LLM is reliably aligned is impossible in principle.",
-      "sources": [
-        "https://tomtunguz.com/watts-in-store-for-2027-inference/",
-        "https://tomtunguz.com/a-90-dollar-key-into-your-companys-secrets/",
-        "https://seangoedecke.com/alignment-is-impossible/"
-      ],
-      "insights_added": [
-        "ins_tunguz-power-ai-ceiling-2027",
-        "ins_tunguz-ai-attack-cost-collapse",
-        "ins_goedecke-llm-alignment-impossible"
-      ],
-      "operators_added": [],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

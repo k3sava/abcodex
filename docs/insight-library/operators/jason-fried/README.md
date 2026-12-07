@@ -25,9 +25,12 @@ Jason Fried's system of thought is built on a contrarian premise in the software
 
 ## Cards
 - `ins_shape-up-appetite-not-estimate`, Don't ask 'how long will this take?', ask 'how much time do we want to spend on this?' [Tier A]
-
+- `ins_fried-pricing-determines-disruption-risk`, AI replacement risk in SaaS concentrates at high price points where customer build ROI turns positive [Tier B]
+- `ins_fried-prototype-replaces-pitch`, Working prototypes replace written pitches when exploration costs near zero [Tier B]
+- `ins_fried-ai-timeline-compression`, AI compresses timelines 10x, requiring revision of scoping disciplines like Shape Up [Tier B]
 
 ## Sources captured
 - 2026-04, `introduction-shape-up.md` (operator essay archive)
 - 2026-04, `my-interview-with-jason-fried-ceo-of-37signals-and-author-of-rework-practical-fo.md` (operator essay archive)
 - 2026-04, `jason-fried-doing-the-enough-thing-the-knowledge-project-ep-54.md` (operator essay archive)
+- 2026-12-04, The Every Podcast with Dan Shipper, "Why Jason Fried Isn't Buying the SaaSpocalypse" (podcast)

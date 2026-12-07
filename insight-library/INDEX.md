@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-06. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1410 insight cards
+- 1413 insight cards
 - 575 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -377,7 +377,7 @@ _Generated 2026-12-06. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (950)
+### Tier B (953)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -616,7 +616,7 @@ _Generated 2026-12-06. Auto-built from frontmatter — do not edit by hand._
 - [`ins_fear-setting`](insights/ins_fear-setting.md) — What we fear doing most is usually what we most need to do, fear-set, don't goal-set _(Tim Ferriss)_
 - [`ins_felix-lee-designer-founders-rfs`](insights/ins_felix-lee-designer-founders-rfs.md) — YC's RFS for designer founders signals a shift in startup building _(Felix Lee)_
 - [`ins_first-one-going-rebuild-custom`](insights/ins_first-one-going-rebuild-custom.md) — My first one is going to be to rebuild my custom audio daily briefing that looks at my _(Sam Mallikarjunan)_
-- [`ins_fishkin-aeo-focus-google-ai-mode`](insights/ins_fishkin-aeo-focus-google-ai-mode.md) — AEO campaigns earn more buyer-journey reach from Google AI Overviews than from ChatGPT citations _(Rand Fishkin)_
+- [`ins_fishkin-aeo-focus-google-ai-mode`](insights/ins_fishkin-aeo-focus-google-ai-mode.md) — AEO campaigns earn more buyer-intent reach from Google AI Overviews than from ChatGPT citations _(Rand Fishkin)_
 - [`ins_fishkin-ai-mention-direct-visit-lift`](insights/ins_fishkin-ai-mention-direct-visit-lift.md) — AI brand recommendations produce a 7 to 14 percent direct visit lift within seven days _(Rand Fishkin)_
 - [`ins_fishkin-brand-invisible-chatgpt`](insights/ins_fishkin-brand-invisible-chatgpt.md) — 87.9% of ChatGPT responses name no brand, so brand absence in AI answers is the default state _(Rand Fishkin)_
 - [`ins_fishkin-chatgpt-16x-intent-gap`](insights/ins_fishkin-chatgpt-16x-intent-gap.md) — ChatGPT captures buyer-intent queries at roughly one-sixteenth of Google's rate _(Rand Fishkin)_
@@ -629,6 +629,9 @@ _Generated 2026-12-06. Auto-built from frontmatter — do not edit by hand._
 - [`ins_focus-ultimate-competitive-advantage-today`](insights/ins_focus-ultimate-competitive-advantage-today.md) — If Focus is the ultimate competitive advantage, today we're doubling down on it _(Vengat Krishnaraj)_
 - [`ins_fortune-cookie-principle`](insights/ins_fortune-cookie-principle.md) — Product + Meaning = Brand. Product − Meaning = Commodity. _(Bernadette Jiwa)_
 - [`ins_four-bb-prioritization`](insights/ins_four-bb-prioritization.md) — Sort the roadmap into four buckets, Brilliant Basics, Bread-and-Butter, Big Bets, Breaking Bad _(Anuj Rathi)_
+- [`ins_fried-ai-timeline-compression`](insights/ins_fried-ai-timeline-compression.md) — AI compresses software timelines roughly 10x, requiring revision of scoping disciplines built for the old economics _(Jason Fried)_
+- [`ins_fried-pricing-determines-disruption-risk`](insights/ins_fried-pricing-determines-disruption-risk.md) — SaaS pricing determines AI replacement risk: high-price tools face customer build-or-buy tipping points that low-price tools do not _(Jason Fried)_
+- [`ins_fried-prototype-replaces-pitch`](insights/ins_fried-prototype-replaces-pitch.md) — When exploration costs near zero, working prototypes replace written pitches as the primary filter for product ideas _(Jason Fried)_
 - [`ins_frontier-program-tiered-rollout`](insights/ins_frontier-program-tiered-rollout.md) — Run a Frontier cohort, early-adopter access to bleeding-edge features, in parallel with normal rollout _(Aparna Chennapragada)_
 - [`ins_g2-ai-reshaping-marketing-playbook`](insights/ins_g2-ai-reshaping-marketing-playbook.md) — AI search is now a software marketplace, demand gen must adapt or vanish _(G2)_
 - [`ins_gary-yin-first-pmm-hiring-philosophy`](insights/ins_gary-yin-first-pmm-hiring-philosophy.md) — First PMM hire at an AI startup must be product-obsessed, voracious bug finder, and great writer _(Gary Yin)_
