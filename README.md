@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-06 · 3 insights
+### Latest · 2026-12-07 · 3 insights
 
-**ChatGPT is a Bing-tier buyer-intent channel: Fishkin's 118k-prompt study lands in the library.** Three cards from Rand Fishkin's Nov 17 SparkToro research on ChatGPT prompt intent. The Dec 5 run incorrectly reported no Fishkin posts after July 2026; this corrects that gap. Core finding: only 6.9% of ChatGPT conversations involve purchase research, putting its buyer-intent volume at roughly one-sixteenth of Google's.
+**Jason Fried on what AI changes about software economics: pricing, pitches, and pace.** Three cards from Jason Fried's December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.
 
-[Read what landed →](insight-library/daily/2026-12-06.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-07.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1410** insight cards
+- **1413** insight cards
 - **575** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
