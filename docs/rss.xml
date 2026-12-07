@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:41:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:43:31 GMT</lastBuildDate>
+    <item>
+      <title>Jason Fried on what AI changes about software economics: pricing, pitches, and pace</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-07/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-07/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Three cards from Jason Fried&apos;s December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.</description>
+    </item>
     <item>
       <title>ChatGPT is a Bing-tier buyer-intent channel: Fishkin&apos;s 118k-prompt study lands in the library</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-06/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-08/</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
       <description>Three cards, one new operator. Hector Serrano (Wispr Flow) on paying UGC creators a share of ad spend as a quality filter. Aleyda Solis on why only 28% of SEO teams implement 80%+ of their own recommendations. Rand Fishkin on conversion rates rising as traffic falls when platforms pre-qualify visitors.</description>
-    </item>
-    <item>
-      <title>Power limits AI scale, $90 opens company networks, and LLM alignment verification is fundamentally broken</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-07/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-07/</guid>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards, no new operators. Tom Tunguz&apos;s November 4 post yields one card on electrical power as the binding ceiling on 2027 AI compute. His November 6 post yields one card on how AI-agent attacks collapsed enterprise intrusion costs 99% in five months. Sean Goedecke&apos;s November 2 post yields one card arguing that knowing whether an LLM is reliably aligned is impossible in principle.</description>
     </item>
   </channel>
 </rss>

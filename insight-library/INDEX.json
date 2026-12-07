@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T01:41:29.744Z",
+  "generated_at": "2026-12-07T01:43:28.672Z",
   "counts": {
-    "insights": 1410,
+    "insights": 1413,
     "operators": 575,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 189
+    "daily": 190
   },
   "latest_daily": {
-    "path": "daily/2026-12-06.md",
-    "date": "2026-12-06",
-    "title": "ChatGPT is a Bing-tier buyer-intent channel: Fishkin's 118k-prompt study lands in the library",
-    "summary": "Three cards from Rand Fishkin's Nov 17 SparkToro research on ChatGPT prompt intent. The Dec 5 run incorrectly reported no Fishkin posts after July 2026; this corrects that gap. Core finding: only 6.9% of ChatGPT conversations involve purchase research, putting its buyer-intent volume at roughly one-sixteenth of Google's.",
+    "path": "daily/2026-12-07.md",
+    "date": "2026-12-07",
+    "title": "Jason Fried on what AI changes about software economics: pricing, pitches, and pace",
+    "summary": "Three cards from Jason Fried's December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.",
     "sources": [
-      "https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/"
+      "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
     ],
     "insights_added": [
-      "ins_fishkin-chatgpt-16x-intent-gap",
-      "ins_fishkin-brand-invisible-chatgpt",
-      "ins_fishkin-aeo-focus-google-ai-mode"
+      "ins_fried-pricing-determines-disruption-risk",
+      "ins_fried-prototype-replaces-pitch",
+      "ins_fried-ai-timeline-compression"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -9707,7 +9707,7 @@
         "ins_fishkin-ai-mention-direct-visit-lift"
       ],
       "raw_ref": "",
-      "title": "AEO campaigns earn more buyer-journey reach from Google AI Overviews than from ChatGPT citations"
+      "title": "AEO campaigns earn more buyer-intent reach from Google AI Overviews than from ChatGPT citations"
     },
     {
       "path": "insights/ins_fishkin-ai-mention-direct-visit-lift.md",
@@ -10266,6 +10266,98 @@
       ],
       "raw_ref": "raw/podcasts/amole-naik--anthropic-automating-growth--2026-04-27.md",
       "title": "Add friction when it helps users decide whether the product is for them"
+    },
+    {
+      "path": "insights/ins_fried-ai-timeline-compression.md",
+      "id": "ins_fried-ai-timeline-compression",
+      "operator": "Jason Fried",
+      "operator_role": "Co-founder and CEO, 37signals (Basecamp, HEY, ONCE)",
+      "co_operators": [],
+      "source_url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
+      "source_type": "podcast",
+      "source_title": "Why Jason Fried Isn't Buying the SaaSpocalypse",
+      "source_date": "2026-12-04",
+      "captured_date": "2026-12-07",
+      "domain": [
+        "ai-native",
+        "founder-operator",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 5, evidence: 4, transferability: 5, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_shape-up-appetite-not-estimate",
+        "ins_fried-prototype-replaces-pitch"
+      ],
+      "raw_ref": "",
+      "title": "AI compresses software timelines roughly 10x, requiring revision of scoping disciplines built for the old economics"
+    },
+    {
+      "path": "insights/ins_fried-pricing-determines-disruption-risk.md",
+      "id": "ins_fried-pricing-determines-disruption-risk",
+      "operator": "Jason Fried",
+      "operator_role": "Co-founder and CEO, 37signals (Basecamp, HEY, ONCE)",
+      "co_operators": [],
+      "source_url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
+      "source_type": "podcast",
+      "source_title": "Why Jason Fried Isn't Buying the SaaSpocalypse",
+      "source_date": "2026-12-04",
+      "captured_date": "2026-12-07",
+      "domain": [
+        "ai-native",
+        "founder-operator",
+        "product-gtm"
+      ],
+      "lifecycle": [
+        "pricing-packaging",
+        "strategy-bets"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_shape-up-appetite-not-estimate"
+      ],
+      "raw_ref": "",
+      "title": "SaaS pricing determines AI replacement risk: high-price tools face customer build-or-buy tipping points that low-price tools do not"
+    },
+    {
+      "path": "insights/ins_fried-prototype-replaces-pitch.md",
+      "id": "ins_fried-prototype-replaces-pitch",
+      "operator": "Jason Fried",
+      "operator_role": "Co-founder and CEO, 37signals (Basecamp, HEY, ONCE)",
+      "co_operators": [],
+      "source_url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
+      "source_type": "podcast",
+      "source_title": "Why Jason Fried Isn't Buying the SaaSpocalypse",
+      "source_date": "2026-12-04",
+      "captured_date": "2026-12-07",
+      "domain": [
+        "ai-native",
+        "founder-operator",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "playbook",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 5, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_shape-up-appetite-not-estimate",
+        "ins_fried-ai-timeline-compression"
+      ],
+      "raw_ref": "",
+      "title": "When exploration costs near zero, working prototypes replace written pitches as the primary filter for product ideas"
     },
     {
       "path": "insights/ins_frontier-program-tiered-rollout.md",
@@ -56548,6 +56640,24 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-07.md",
+      "date": "2026-12-07",
+      "title": "Jason Fried on what AI changes about software economics: pricing, pitches, and pace",
+      "summary": "Three cards from Jason Fried's December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.",
+      "sources": [
+        "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
+      ],
+      "insights_added": [
+        "ins_fried-pricing-determines-disruption-risk",
+        "ins_fried-prototype-replaces-pitch",
+        "ins_fried-ai-timeline-compression"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-06.md",
       "date": "2026-12-06",
