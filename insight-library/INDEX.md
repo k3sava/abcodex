@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-08. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1413 insight cards
-- 575 operator profiles
+- 1416 insight cards
+- 578 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -377,7 +377,7 @@ _Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (953)
+### Tier B (956)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -613,6 +613,7 @@ _Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 - [`ins_examples-constrain-frontier-models`](insights/ins_examples-constrain-frontier-models.md) — Frontier models are more creative when system prompt examples are removed, because examples constrain rather than calibrate at this capability tier _(Thariq Shihipar)_
 - [`ins_explore-and-exploit-channels`](insights/ins_explore-and-exploit-channels.md) — Content is a compounding asset, quality bar is binary: genuinely new OR measurably better _(Steph Smith)_
 - [`ins_fact-can-have-running-free`](insights/ins_fact-can-have-running-free.md) — The fact that you can have this running for free in 20 minutes, while last year you wou _(Pietro Montaldo)_
+- [`ins_fde-potential-energy-gap`](insights/ins_fde-potential-energy-gap.md) — FDE demand grew 400% because a potential energy gap opened between what AI can deliver and what enterprises can use _(Jack Gaul)_
 - [`ins_fear-setting`](insights/ins_fear-setting.md) — What we fear doing most is usually what we most need to do, fear-set, don't goal-set _(Tim Ferriss)_
 - [`ins_felix-lee-designer-founders-rfs`](insights/ins_felix-lee-designer-founders-rfs.md) — YC's RFS for designer founders signals a shift in startup building _(Felix Lee)_
 - [`ins_first-one-going-rebuild-custom`](insights/ins_first-one-going-rebuild-custom.md) — My first one is going to be to rebuild my custom audio daily briefing that looks at my _(Sam Mallikarjunan)_
@@ -783,6 +784,7 @@ _Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 - [`ins_linde-hasker-human-insight-over-ai`](insights/ins_linde-hasker-human-insight-over-ai.md) — Even OpenAI knows AI can't replace human strategic thinking for content strategy. _(Linde Hasker)_
 - [`ins_listening-mode-not-selling-mode`](insights/ins_listening-mode-not-selling-mode.md) — Switch from selling mode to listening mode when the market breaks _(Shruti Kapoor)_
 - [`ins_litt-understand-to-participate`](insights/ins_litt-understand-to-participate.md) — Developers need conceptual fluency with what an agent builds to remain active creative collaborators, not passive reviewers _(Geoffrey Litt)_
+- [`ins_llm-ui-tells-audit-prompt`](insights/ins_llm-ui-tells-audit-prompt.md) — LLM-generated UIs carry recognizable pattern tells, and an audit prompt can catch them before shipping _(Simon Willison)_
 - [`ins_llms-learn-from-the-world`](insights/ins_llms-learn-from-the-world.md) — LLMs learn about your brand from the world, not from your site _(Eli Schwartz)_
 - [`ins_lloyd-review-bottleneck`](insights/ins_lloyd-review-bottleneck.md) — When AI automates code generation at scale, human code review becomes the primary throughput constraint _(Zach Lloyd)_
 - [`ins_lloyd-software-factory-pipeline`](insights/ins_lloyd-software-factory-pipeline.md) — A software factory is a connected pipeline from idea intake to merged PR, not a standalone code-generation agent _(Zach Lloyd)_
@@ -930,6 +932,7 @@ _Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 - [`ins_product-as-organism`](insights/ins_product-as-organism.md) — Treat the product as a living organism with a metabolism, not a shipped artifact _(Asha Sharma)_
 - [`ins_product-marketing-managers-gtm-one`](insights/ins_product-marketing-managers-gtm-one.md) — As Product Marketing Managers, "GTM" is one of those words that follows us everywhere w _(Victoria Penker)_
 - [`ins_profit-first-allocation`](insights/ins_profit-first-allocation.md) — Flip the formula: Sales − Profit = Expenses. Take profit out first; live on the rest. _(Mike Michalowicz)_
+- [`ins_prompts-encode-domain-expertise`](insights/ins_prompts-encode-domain-expertise.md) — Prompts are where domain expertise becomes a product: an expert's vocabulary in the prompt determines whether AI output is usable in their workflow _(Bill Dettering)_
 - [`ins_psychology-based-creative-emotional-data`](insights/ins_psychology-based-creative-emotional-data.md) — Transactional data tells half the story, winning ads uncover the emotional context behind decisions _(Sarah Levinger)_
 - [`ins_ptacek-llm-phrase-prohibition`](insights/ins_ptacek-llm-phrase-prohibition.md) — Using any LLM-suggested phrase imports AI's stylistic fingerprint into otherwise-human writing _(Thomas Ptacek)_
 - [`ins_ptacek-llm-praise-trap`](insights/ins_ptacek-llm-praise-trap.md) — LLMs systematically praise weak drafts, blocking the critical signal writers need to revise _(Thomas Ptacek)_
@@ -1530,6 +1533,7 @@ _Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 - [Bernard Huang](operators/bernard-huang/README.md)
 - [Bharath Krishna Pai](operators/bharath-krishna-pai/README.md)
 - [Bhavin Turakhia](operators/bhavin-turakhia/README.md)
+- [Bill Dettering](operators/bill-dettering/README.md)
 - [Blair Enns](operators/blair-enns/README.md)
 - [Bob Moesta](operators/bob-moesta/README.md)
 - [Bogdan Tyskyy](operators/bogdan-tyskyy/README.md)
@@ -1683,6 +1687,7 @@ _Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 - [Ivan Wang](operators/ivan-wang/README.md)
 - [Ivan Zhao](operators/ivan-zhao/README.md)
 - [Jacco van der Kooij](operators/jacco-van-der-kooij/README.md)
+- [Jack Gaul](operators/jack-gaul/README.md)
 - [Jacki Schroder Brown](operators/jacki-schroder-brown/README.md)
 - [Jacob Sansbury](operators/jacob-sansbury/README.md)
 - [Jacob Warwick](operators/jacob-warwick/README.md)
@@ -1813,6 +1818,7 @@ _Generated 2026-12-07. Auto-built from frontmatter — do not edit by hand._
 - [Mike King](operators/mike-king/README.md)
 - [Mike Krieger](operators/mike-krieger/README.md)
 - [Mike Michalowicz](operators/mike-michalowicz/README.md)
+- [Mike Murphy](operators/mike-murphy/README.md)
 - [Mike Taylor](operators/mike-taylor/README.md)
 - [Mina ..](operators/mina/README.md)
 - [Mitchell Hashimoto](operators/mitchell-hashimoto/README.md)

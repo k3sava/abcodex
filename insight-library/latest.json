@@ -1,24 +1,54 @@
 {
-  "generated_at": "2026-12-07T01:43:28.697Z",
+  "generated_at": "2026-12-08T01:45:55.549Z",
   "latest_daily": {
-    "path": "daily/2026-12-07.md",
-    "date": "2026-12-07",
-    "title": "Jason Fried on what AI changes about software economics: pricing, pitches, and pace",
-    "summary": "Three cards from Jason Fried's December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.",
+    "path": "daily/2026-12-08.md",
+    "date": "2026-12-08",
+    "title": "Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression",
+    "summary": "Three cards, three new operators. Simon Willison documents how LLM-generated UIs carry recognizable pattern tells that an audit prompt can catch. Jack Gaul names the mechanism behind FDE demand growth: a potential energy gap between AI capability and enterprise deployment ability. Bill Dettering and Mike Murphy of Hoopsalytics show that prompts are where domain expertise becomes a product.",
     "sources": [
-      "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
+      "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
     ],
     "insights_added": [
-      "ins_fried-pricing-determines-disruption-risk",
-      "ins_fried-prototype-replaces-pitch",
-      "ins_fried-ai-timeline-compression"
+      "ins_llm-ui-tells-audit-prompt",
+      "ins_fde-potential-energy-gap",
+      "ins_prompts-encode-domain-expertise"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "jack-gaul",
+      "bill-dettering",
+      "mike-murphy"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-08.md",
+      "date": "2026-12-08",
+      "title": "Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression",
+      "summary": "Three cards, three new operators. Simon Willison documents how LLM-generated UIs carry recognizable pattern tells that an audit prompt can catch. Jack Gaul names the mechanism behind FDE demand growth: a potential energy gap between AI capability and enterprise deployment ability. Bill Dettering and Mike Murphy of Hoopsalytics show that prompts are where domain expertise becomes a product.",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+        "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+        "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
+      ],
+      "insights_added": [
+        "ins_llm-ui-tells-audit-prompt",
+        "ins_fde-potential-energy-gap",
+        "ins_prompts-encode-domain-expertise"
+      ],
+      "operators_added": [
+        "jack-gaul",
+        "bill-dettering",
+        "mike-murphy"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-07.md",
       "date": "2026-12-07",
@@ -593,28 +623,6 @@
         "ins_willison-specialized-parser-stdlib-bottleneck"
       ],
       "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-08.md",
-      "date": "2026-11-08",
-      "title": "Performance-based creator pay, the SEO execution gap, and zero-click visitor pre-qualification",
-      "summary": "Three cards, one new operator. Hector Serrano (Wispr Flow) on paying UGC creators a share of ad spend as a quality filter. Aleyda Solis on why only 28% of SEO teams implement 80%+ of their own recommendations. Rand Fishkin on conversion rates rising as traffic falls when platforms pre-qualify visitors.",
-      "sources": [
-        "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
-        "https://speakerdeck.com/aleyda/copy-of-the-seofomo-state-of-technical-seo-in-the-ai-search-era-in-2026-to-share-4",
-        "https://sparktoro.com/blog/20-zero-click-marketing-questions-everyones-asking/"
-      ],
-      "insights_added": [
-        "ins_serrano-performance-ugc-creator-alignment",
-        "ins_solis-tech-seo-execution-gap",
-        "ins_fishkin-zero-click-visitor-qualification"
-      ],
-      "operators_added": [
-        "hector-serrano"
-      ],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []
