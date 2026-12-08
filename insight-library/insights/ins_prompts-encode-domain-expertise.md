@@ -21,7 +21,7 @@ raw_ref: ""
 # Prompts are where domain expertise becomes a product: an expert's vocabulary in the prompt determines whether AI output is usable in their workflow
 
 ## Claim
-Domain experts unlock AI value by encoding their tacit knowledge into prompts, so the AI output uses the expert's own decision vocabulary and reasoning rather than generic language.
+Domain experts build AI value by encoding their tacit knowledge into prompts, so the AI output uses the expert's own decision vocabulary and reasoning rather than generic language.
 
 ## Mechanism
 Generic AI assistants fail domain experts not because the model lacks capability, but because the output uses generalist language calibrated to no one's actual workflow. When a domain expert writes the prompt, they encode their criteria, terminology, and judgment structure into the instruction. The model then produces output in that framework. The AI becomes usable not because it is smarter, but because its output speaks the language the practitioner actually uses when making decisions. Expertise compression into prompts is the work product; the AI is the execution layer.
