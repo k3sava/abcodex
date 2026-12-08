@@ -1,28 +1,34 @@
 {
-  "generated_at": "2026-12-07T01:43:28.672Z",
+  "generated_at": "2026-12-08T01:45:55.526Z",
   "counts": {
-    "insights": 1413,
-    "operators": 575,
+    "insights": 1416,
+    "operators": 578,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 190
+    "daily": 191
   },
   "latest_daily": {
-    "path": "daily/2026-12-07.md",
-    "date": "2026-12-07",
-    "title": "Jason Fried on what AI changes about software economics: pricing, pitches, and pace",
-    "summary": "Three cards from Jason Fried's December 4, 2026 conversation with Dan Shipper on The Every Podcast. Fried argues that AI disruption risk in SaaS concentrates at high price points, that working prototypes have replaced written pitches for evaluating product ideas, and that AI-compressed timelines require revising the scoping disciplines (specifically Shape Up) that were calibrated for the old economics.",
+    "path": "daily/2026-12-08.md",
+    "date": "2026-12-08",
+    "title": "Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression",
+    "summary": "Three cards, three new operators. Simon Willison documents how LLM-generated UIs carry recognizable pattern tells that an audit prompt can catch. Jack Gaul names the mechanism behind FDE demand growth: a potential energy gap between AI capability and enterprise deployment ability. Bill Dettering and Mike Murphy of Hoopsalytics show that prompts are where domain expertise becomes a product.",
     "sources": [
-      "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
+      "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
     ],
     "insights_added": [
-      "ins_fried-pricing-determines-disruption-risk",
-      "ins_fried-prototype-replaces-pitch",
-      "ins_fried-ai-timeline-compression"
+      "ins_llm-ui-tells-audit-prompt",
+      "ins_fde-potential-energy-gap",
+      "ins_prompts-encode-domain-expertise"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "jack-gaul",
+      "bill-dettering",
+      "mike-murphy"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
@@ -9575,6 +9581,36 @@
       "title": "The fact that you can have this running for free in 20 minutes, while last year you wou"
     },
     {
+      "path": "insights/ins_fde-potential-energy-gap.md",
+      "id": "ins_fde-potential-energy-gap",
+      "operator": "Jack Gaul",
+      "operator_role": "Lead Deployed Software Engineer, Serval (early employee, built the FDE org)",
+      "co_operators": [],
+      "source_url": "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "source_type": "podcast",
+      "source_title": "Inside tech's fastest-growing role: Why everyone is hiring forward deployed engineers",
+      "source_date": "2026-12-06",
+      "captured_date": "2026-12-08",
+      "domain": [
+        "ai-native",
+        "founder-operator",
+        "future-of-work"
+      ],
+      "lifecycle": [
+        "hiring-team-design",
+        "strategy-bets"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-fde-deployment-moat"
+      ],
+      "raw_ref": "",
+      "title": "FDE demand grew 400% because a potential energy gap opened between what AI can deliver and what enterprises can use"
+    },
+    {
       "path": "insights/ins_fear-setting.md",
       "id": "ins_fear-setting",
       "operator": "Tim Ferriss",
@@ -17250,6 +17286,33 @@
       "title": "Build LLM-as-judge as binary true/false, one judge per pesky failure mode, and validate against human labels"
     },
     {
+      "path": "insights/ins_llm-ui-tells-audit-prompt.md",
+      "id": "ins_llm-ui-tells-audit-prompt",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; author of simonwillison.net weblog",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "source_type": "post",
+      "source_title": "LLM UI Smells & How to Avoid Them",
+      "source_date": "2026-12-07",
+      "captured_date": "2026-12-08",
+      "domain": [
+        "agentic-coding",
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "LLM-generated UIs carry recognizable pattern tells, and an audit prompt can catch them before shipping"
+    },
+    {
       "path": "insights/ins_llm-wiki-pattern.md",
       "id": "ins_llm-wiki-pattern",
       "operator": "Andrej Karpathy",
@@ -23970,6 +24033,35 @@
       ],
       "raw_ref": "raw/podcasts/claire-vo--openclaw-agents-as-team--2026-04-28.md",
       "title": "Onboard agents the way you onboard an EA: progressive trust, named tiers"
+    },
+    {
+      "path": "insights/ins_prompts-encode-domain-expertise.md",
+      "id": "ins_prompts-encode-domain-expertise",
+      "operator": "Bill Dettering",
+      "operator_role": "Co-founder, Hoopsalytics",
+      "co_operators": [
+        "Mike Murphy"
+      ],
+      "source_url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "source_type": "essay",
+      "source_title": "How two basketball coaches built an AI assistant coach with Claude Code",
+      "source_date": "2026-12-07",
+      "captured_date": "2026-12-08",
+      "domain": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 3, specificity: 4, evidence: 4, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Prompts are where domain expertise becomes a product: an expert's vocabulary in the prompt determines whether AI output is usable in their workflow"
     },
     {
       "path": "insights/ins_psychology-based-creative-emotional-data.md",
@@ -41937,6 +42029,21 @@
       "title": "Bhavin Turakhia"
     },
     {
+      "path": "operators/bill-dettering/README.md",
+      "name": "Bill Dettering",
+      "slug": "bill-dettering",
+      "roles": [
+        "Co-founder, Hoopsalytics"
+      ],
+      "domains_active": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "captured_first": "2026-12-08",
+      "external": "{}",
+      "title": "Bill Dettering"
+    },
+    {
       "path": "operators/blair-enns/README.md",
       "name": "Blair Enns",
       "slug": "blair-enns",
@@ -44758,6 +44865,24 @@
       "title": "Jacco van der Kooij"
     },
     {
+      "path": "operators/jack-gaul/README.md",
+      "name": "Jack Gaul",
+      "slug": "jack-gaul",
+      "roles": [
+        "Lead Deployed Software Engineer, Serval"
+      ],
+      "domains_active": [
+        "ai-native",
+        "future-of-work",
+        "founder-operator"
+      ],
+      "captured_first": "2026-12-08",
+      "external": {
+        "twitter": "https://twitter.com/tone_it_downn"
+      },
+      "title": "Jack Gaul"
+    },
+    {
       "path": "operators/jacki-schroder-brown/README.md",
       "name": "Jacki Schroder Brown",
       "slug": "jacki-schroder-brown",
@@ -47103,6 +47228,21 @@
         "website": "https://mikemichalowicz.com/"
       },
       "title": "Mike Michalowicz"
+    },
+    {
+      "path": "operators/mike-murphy/README.md",
+      "name": "Mike Murphy",
+      "slug": "mike-murphy",
+      "roles": [
+        "Co-founder, Hoopsalytics"
+      ],
+      "domains_active": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "captured_first": "2026-12-08",
+      "external": "{}",
+      "title": "Mike Murphy"
     },
     {
       "path": "operators/mike-taylor/README.md",
@@ -56640,6 +56780,30 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-08.md",
+      "date": "2026-12-08",
+      "title": "Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression",
+      "summary": "Three cards, three new operators. Simon Willison documents how LLM-generated UIs carry recognizable pattern tells that an audit prompt can catch. Jack Gaul names the mechanism behind FDE demand growth: a potential energy gap between AI capability and enterprise deployment ability. Bill Dettering and Mike Murphy of Hoopsalytics show that prompts are where domain expertise becomes a product.",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+        "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+        "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
+      ],
+      "insights_added": [
+        "ins_llm-ui-tells-audit-prompt",
+        "ins_fde-potential-energy-gap",
+        "ins_prompts-encode-domain-expertise"
+      ],
+      "operators_added": [
+        "jack-gaul",
+        "bill-dettering",
+        "mike-murphy"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-07.md",
       "date": "2026-12-07",

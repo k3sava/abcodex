@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:43:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:45:58 GMT</lastBuildDate>
+    <item>
+      <title>Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-08/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-08/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Three cards, three new operators. Simon Willison documents how LLM-generated UIs carry recognizable pattern tells that an audit prompt can catch. Jack Gaul names the mechanism behind FDE demand growth: a potential energy gap between AI capability and enterprise deployment ability. Bill Dettering and Mike Murphy of Hoopsalytics show that prompts are where domain expertise becomes a product.</description>
+    </item>
     <item>
       <title>Jason Fried on what AI changes about software economics: pricing, pitches, and pace</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-07/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-09/</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
       <description>Two cards. Ann Handley (Exit Five Podcast #409, Oct 29) on the marketing shift from speed to judgment when AI makes output cheap. Simon Willison (Nov 8) on how a narrow hand-tuned parser outperforms a standard library function regardless of language.</description>
-    </item>
-    <item>
-      <title>Performance-based creator pay, the SEO execution gap, and zero-click visitor pre-qualification</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-08/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-08/</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards, one new operator. Hector Serrano (Wispr Flow) on paying UGC creators a share of ad spend as a quality filter. Aleyda Solis on why only 28% of SEO teams implement 80%+ of their own recommendations. Rand Fishkin on conversion rates rising as traffic falls when platforms pre-qualify visitors.</description>
     </item>
   </channel>
 </rss>
