@@ -1,30 +1,50 @@
 {
-  "generated_at": "2026-12-08T01:45:55.549Z",
+  "generated_at": "2026-12-09T01:43:25.830Z",
   "latest_daily": {
-    "path": "daily/2026-12-08.md",
-    "date": "2026-12-08",
-    "title": "Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression",
-    "summary": "Three cards, three new operators. Simon Willison documents how LLM-generated UIs carry recognizable pattern tells that an audit prompt can catch. Jack Gaul names the mechanism behind FDE demand growth: a potential energy gap between AI capability and enterprise deployment ability. Bill Dettering and Mike Murphy of Hoopsalytics show that prompts are where domain expertise becomes a product.",
+    "path": "daily/2026-12-09.md",
+    "date": "2026-12-09",
+    "title": "Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery",
+    "summary": "Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google's new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify's AI-attributed Q3 purchases came from outside the top 100 product categories.",
     "sources": [
-      "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-      "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-      "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
+      "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+      "https://every.to/context-window/your-agent-should-learn-on-the-job",
+      "https://www.growth-memo.com/p/special-episode-shopifys-vp-product"
     ],
     "insights_added": [
-      "ins_llm-ui-tells-audit-prompt",
-      "ins_fde-potential-energy-gap",
-      "ins_prompts-encode-domain-expertise"
+      "ins_ai-clicks-impressions-gap",
+      "ins_agent-skill-from-work-not-plan",
+      "ins_ai-discovery-long-tail-intent"
     ],
     "operators_added": [
-      "jack-gaul",
-      "bill-dettering",
-      "mike-murphy"
+      "brandon-gell"
     ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-09.md",
+      "date": "2026-12-09",
+      "title": "Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery",
+      "summary": "Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google's new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify's AI-attributed Q3 purchases came from outside the top 100 product categories.",
+      "sources": [
+        "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+        "https://every.to/context-window/your-agent-should-learn-on-the-job",
+        "https://www.growth-memo.com/p/special-episode-shopifys-vp-product"
+      ],
+      "insights_added": [
+        "ins_ai-clicks-impressions-gap",
+        "ins_agent-skill-from-work-not-plan",
+        "ins_ai-discovery-long-tail-intent"
+      ],
+      "operators_added": [
+        "brandon-gell"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-08.md",
       "date": "2026-12-08",
@@ -603,24 +623,6 @@
         "ins_willison-sensory-channel-coding-agent",
         "ins_mollick-jagged-agi-self-eval-gap",
         "ins_ball-agent-full-sdlc-db-boundary"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-09.md",
-      "date": "2026-11-09",
-      "title": "Judgment as scarce resource, and the library function as bottleneck",
-      "summary": "Two cards. Ann Handley (Exit Five Podcast #409, Oct 29) on the marketing shift from speed to judgment when AI makes output cheap. Simon Willison (Nov 8) on how a narrow hand-tuned parser outperforms a standard library function regardless of language.",
-      "sources": [
-        "https://www.exitfive.com/podcast/why-you-should-slow-down-and-market-intentionally-to-make-an-impact-with-ann-handley/",
-        "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/"
-      ],
-      "insights_added": [
-        "ins_handley-judgment-scarce-ai-speed-abundant",
-        "ins_willison-specialized-parser-stdlib-bottleneck"
       ],
       "operators_added": [],
       "patterns_added": [],

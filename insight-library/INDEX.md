@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-08. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1416 insight cards
-- 578 operator profiles
+- 1419 insight cards
+- 579 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -377,7 +377,7 @@ _Generated 2026-12-08. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (956)
+### Tier B (959)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -397,6 +397,7 @@ _Generated 2026-12-08. Auto-built from frontmatter — do not edit by hand._
 - [`ins_agency-chaos-is-leadership`](insights/ins_agency-chaos-is-leadership.md) — Most agency problems are leadership problems disguised as operational ones _(Karl Sakas)_
 - [`ins_agent-approval-gate`](insights/ins_agent-approval-gate.md) — Keep agents on ask-for-approval until you know their failure modes _(Ethan Mollick)_
 - [`ins_agent-computer-to-use`](insights/ins_agent-computer-to-use.md) — Agents differ from chatbots because they give the AI a computer to use _(Ethan Mollick)_
+- [`ins_agent-skill-from-work-not-plan`](insights/ins_agent-skill-from-work-not-plan.md) — Agent skills built from actual execution encode real failure modes; skills designed from plans are over-engineered _(Brandon Gell)_
 - [`ins_agent-washing-as-buyer-confusion-surface`](insights/ins_agent-washing-as-buyer-confusion-surface.md) — Agent-washing is the buyer-confusion surface PMM should attack _(Gartner)_
 - [`ins_agentic-gtm-event-last-week`](insights/ins_agentic-gtm-event-last-week.md) — At our Agentic GTM event last week, Alina shared how Chili Piper cut their marketing te _(Gil Allouche)_
 - [`ins_agents-authorize-agents-security-scale`](insights/ins_agents-authorize-agents-security-scale.md) — At agent scale, security governance must shift from humans approving humans to automated agent-identity and policy systems _(Jonathan Jaffe)_
@@ -404,7 +405,9 @@ _Generated 2026-12-08. Auto-built from frontmatter — do not edit by hand._
 - [`ins_agents-self-organize-no-mgmt-overhead`](insights/ins_agents-self-organize-no-mgmt-overhead.md) — AI agent swarms self-organize without management overhead because they lack the organizational pathologies management was built to solve. _(Ethan Mollick)_
 - [`ins_ai-adoption-asymmetric-information-gap`](insights/ins_ai-adoption-asymmetric-information-gap.md) — AI adoption creates an asymmetric information problem where wins are public and costs are private, requiring deliberate feedback loop design _(Charity Majors)_
 - [`ins_ai-as-copilot-not-autopilot`](insights/ins_ai-as-copilot-not-autopilot.md) — AI is the co-pilot, not the autopilot, automate the 80% you understand, hold the 20% that needs taste _(Ben Tossell)_
+- [`ins_ai-clicks-impressions-gap`](insights/ins_ai-clicks-impressions-gap.md) — Google AI features expand impressions faster than clicks, leaving net publisher traffic lower _(Kevin Indig)_
 - [`ins_ai-cold-call-compliance-follows-prospect-residence`](insights/ins_ai-cold-call-compliance-follows-prospect-residence.md) — AI cold-call compliance follows the prospect's residence, not the seller's HQ _(Gartner)_
+- [`ins_ai-discovery-long-tail-intent`](insights/ins_ai-discovery-long-tail-intent.md) — AI shopping agents expand product discovery into the long tail because they optimize for intent, not popularity _(Archie Abrams)_
 - [`ins_ai-exposes-execution-only-pmms`](insights/ins_ai-exposes-execution-only-pmms.md) — AI replaces PMMs whose job was launch emails, recap docs, and slide tweaks _(Sachin Jha)_
 - [`ins_ai-forces-scaleups-back-to-startup`](insights/ins_ai-forces-scaleups-back-to-startup.md) — The number one enemy of innovation is efficiency, AI is collapsing the moats specialization built _(Leah Tharin)_
 - [`ins_ai-judgment-and-taste-emerging`](insights/ins_ai-judgment-and-taste-emerging.md) — AI has crossed the threshold to something indistinguishable from judgment and taste, winners will know what to build, not how _(Matt Shumer)_
@@ -1538,6 +1541,7 @@ _Generated 2026-12-08. Auto-built from frontmatter — do not edit by hand._
 - [Bob Moesta](operators/bob-moesta/README.md)
 - [Bogdan Tyskyy](operators/bogdan-tyskyy/README.md)
 - [Boris Cherny](operators/boris-cherny/README.md)
+- [Brandon Gell](operators/brandon-gell/README.md)
 - [Brendan Hufford](operators/brendan-hufford/README.md)
 - [Bret Taylor](operators/bret-taylor/README.md)
 - [Brian Balfour](operators/brian-balfour/README.md)

@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:45:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:43:29 GMT</lastBuildDate>
+    <item>
+      <title>Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-09/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google&apos;s new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify&apos;s AI-attributed Q3 purchases came from outside the top 100 product categories.</description>
+    </item>
     <item>
       <title>Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-08/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-10/</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards. Simon Willison (Nov 9) on keeping human editorial judgment visible in AI-generated PR descriptions. Simon Willison (Nov 9) on giving coding agents a sensory channel through browser APIs. Ethan Mollick (Nov 9) on self-evaluation as the new jagged frontier gap. Thorsten Ball (Nov 8) on the SDLC boundary agents can own up to but not past.</description>
-    </item>
-    <item>
-      <title>Judgment as scarce resource, and the library function as bottleneck</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-09/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-09/</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Two cards. Ann Handley (Exit Five Podcast #409, Oct 29) on the marketing shift from speed to judgment when AI makes output cheap. Simon Willison (Nov 8) on how a narrow hand-tuned parser outperforms a standard library function regardless of language.</description>
     </item>
   </channel>
 </rss>
