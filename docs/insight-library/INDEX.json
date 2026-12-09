@@ -1,33 +1,31 @@
 {
-  "generated_at": "2026-12-08T01:45:55.526Z",
+  "generated_at": "2026-12-09T01:43:25.801Z",
   "counts": {
-    "insights": 1416,
-    "operators": 578,
+    "insights": 1419,
+    "operators": 579,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 191
+    "daily": 192
   },
   "latest_daily": {
-    "path": "daily/2026-12-08.md",
-    "date": "2026-12-08",
-    "title": "Three lanes, three mechanisms: LLM UI tells, the FDE potential energy gap, and prompts as expertise compression",
-    "summary": "Three cards, three new operators. Simon Willison documents how LLM-generated UIs carry recognizable pattern tells that an audit prompt can catch. Jack Gaul names the mechanism behind FDE demand growth: a potential energy gap between AI capability and enterprise deployment ability. Bill Dettering and Mike Murphy of Hoopsalytics show that prompts are where domain expertise becomes a product.",
+    "path": "daily/2026-12-09.md",
+    "date": "2026-12-09",
+    "title": "Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery",
+    "summary": "Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google's new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify's AI-attributed Q3 purchases came from outside the top 100 product categories.",
     "sources": [
-      "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-      "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-      "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
+      "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+      "https://every.to/context-window/your-agent-should-learn-on-the-job",
+      "https://www.growth-memo.com/p/special-episode-shopifys-vp-product"
     ],
     "insights_added": [
-      "ins_llm-ui-tells-audit-prompt",
-      "ins_fde-potential-energy-gap",
-      "ins_prompts-encode-domain-expertise"
+      "ins_ai-clicks-impressions-gap",
+      "ins_agent-skill-from-work-not-plan",
+      "ins_ai-discovery-long-tail-intent"
     ],
     "operators_added": [
-      "jack-gaul",
-      "bill-dettering",
-      "mike-murphy"
+      "brandon-gell"
     ],
     "patterns_added": [],
     "playbooks_added": [],
@@ -822,6 +820,35 @@
       "title": "Run agent-first GTM as a three-stage flywheel with one named agent per job"
     },
     {
+      "path": "insights/ins_agent-skill-from-work-not-plan.md",
+      "id": "ins_agent-skill-from-work-not-plan",
+      "operator": "Brandon Gell",
+      "operator_role": "COO, Every",
+      "co_operators": [],
+      "source_url": "https://every.to/context-window/your-agent-should-learn-on-the-job",
+      "source_type": "essay",
+      "source_title": "How to Turn Any Job Into an AI Agent Skill",
+      "source_date": "2026-12-06",
+      "captured_date": "2026-12-09",
+      "domain": [
+        "ai-native",
+        "agentic-coding"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "applied",
+      "artifact_class": "workflow",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 5, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_prompts-encode-domain-expertise"
+      ],
+      "raw_ref": "",
+      "title": "Agent skills built from actual execution encode real failure modes; skills designed from plans are over-engineered"
+    },
+    {
       "path": "insights/ins_agent-washing-as-buyer-confusion-surface.md",
       "id": "ins_agent-washing-as-buyer-confusion-surface",
       "operator": "Gartner",
@@ -1147,6 +1174,35 @@
       "title": "A 7-step AI prompt chain beats one-shot resume rewrites for job search"
     },
     {
+      "path": "insights/ins_ai-clicks-impressions-gap.md",
+      "id": "ins_ai-clicks-impressions-gap",
+      "operator": "Kevin Indig",
+      "operator_role": "Founder of Growth Memo; growth advisor and SEO researcher; former VP SEO at Shopify",
+      "co_operators": [],
+      "source_url": "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+      "source_type": "essay",
+      "source_title": "Everything we ever wanted to know about AI Clicks on Google",
+      "source_date": "2026-12-07",
+      "captured_date": "2026-12-09",
+      "domain": [
+        "aeo-llm-search",
+        "seo"
+      ],
+      "lifecycle": [
+        "attribution-measurement"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 3, specificity: 5, evidence: 4, transferability: 4, source: 5 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-ai-search-attribution-gap",
+        "ins_ai-search-attribution-triangulation"
+      ],
+      "raw_ref": "",
+      "title": "Google AI features expand impressions faster than clicks, leaving net publisher traffic lower"
+    },
+    {
       "path": "insights/ins_ai-cold-call-compliance-follows-prospect-residence.md",
       "id": "ins_ai-cold-call-compliance-follows-prospect-residence",
       "operator": "Gartner",
@@ -1174,6 +1230,33 @@
       ],
       "raw_ref": "raw/research/gartner--ensure-ai-sdr-cold-calling-compliance--2026-04.md",
       "title": "AI cold-call compliance follows the prospect's residence, not the seller's HQ"
+    },
+    {
+      "path": "insights/ins_ai-discovery-long-tail-intent.md",
+      "id": "ins_ai-discovery-long-tail-intent",
+      "operator": "Archie Abrams",
+      "operator_role": "VP Product and Head of Growth, Shopify",
+      "co_operators": [],
+      "source_url": "https://www.growth-memo.com/p/special-episode-shopifys-vp-product",
+      "source_type": "podcast",
+      "source_title": "Special episode: Shopify's VP Product on how AI agents change e-commerce",
+      "source_date": "2026-12-04",
+      "captured_date": "2026-12-09",
+      "domain": [
+        "ai-native",
+        "growth-demand"
+      ],
+      "lifecycle": [
+        "growth-loops",
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 3, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "AI shopping agents expand product discovery into the long tail because they optimize for intent, not popularity"
     },
     {
       "path": "insights/ins_ai-exposes-execution-only-pmms.md",
@@ -42127,6 +42210,21 @@
       "title": "Boris Cherny"
     },
     {
+      "path": "operators/brandon-gell/README.md",
+      "name": "Brandon Gell",
+      "slug": "brandon-gell",
+      "roles": [
+        "COO, Every"
+      ],
+      "domains_active": [
+        "ai-native",
+        "agentic-coding"
+      ],
+      "captured_first": "2026-12-09",
+      "external": "{}",
+      "title": "Brandon Gell"
+    },
+    {
       "path": "operators/brendan-hufford/README.md",
       "name": "Brendan Hufford",
       "slug": "brendan-hufford",
@@ -56780,6 +56878,28 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-09.md",
+      "date": "2026-12-09",
+      "title": "Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery",
+      "summary": "Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google's new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify's AI-attributed Q3 purchases came from outside the top 100 product categories.",
+      "sources": [
+        "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+        "https://every.to/context-window/your-agent-should-learn-on-the-job",
+        "https://www.growth-memo.com/p/special-episode-shopifys-vp-product"
+      ],
+      "insights_added": [
+        "ins_ai-clicks-impressions-gap",
+        "ins_agent-skill-from-work-not-plan",
+        "ins_ai-discovery-long-tail-intent"
+      ],
+      "operators_added": [
+        "brandon-gell"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-08.md",
       "date": "2026-12-08",
