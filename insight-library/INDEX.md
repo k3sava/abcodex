@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-10. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1419 insight cards
+- 1424 insight cards
 - 579 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -377,7 +377,7 @@ _Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (959)
+### Tier B (964)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -397,6 +397,7 @@ _Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
 - [`ins_agency-chaos-is-leadership`](insights/ins_agency-chaos-is-leadership.md) — Most agency problems are leadership problems disguised as operational ones _(Karl Sakas)_
 - [`ins_agent-approval-gate`](insights/ins_agent-approval-gate.md) — Keep agents on ask-for-approval until you know their failure modes _(Ethan Mollick)_
 - [`ins_agent-computer-to-use`](insights/ins_agent-computer-to-use.md) — Agents differ from chatbots because they give the AI a computer to use _(Ethan Mollick)_
+- [`ins_agent-pricing-usage-based`](insights/ins_agent-pricing-usage-based.md) — Flat subscription pricing collapses when users graduate from chat to agentic workflows because agent loops consume roughly 1,000 times more tokens than chat _(Tom Tunguz)_
 - [`ins_agent-skill-from-work-not-plan`](insights/ins_agent-skill-from-work-not-plan.md) — Agent skills built from actual execution encode real failure modes; skills designed from plans are over-engineered _(Brandon Gell)_
 - [`ins_agent-washing-as-buyer-confusion-surface`](insights/ins_agent-washing-as-buyer-confusion-surface.md) — Agent-washing is the buyer-confusion surface PMM should attack _(Gartner)_
 - [`ins_agentic-gtm-event-last-week`](insights/ins_agentic-gtm-event-last-week.md) — At our Agentic GTM event last week, Alina shared how Chili Piper cut their marketing te _(Gil Allouche)_
@@ -629,6 +630,7 @@ _Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
 - [`ins_fishkin-website-as-ai-source-accuracy`](insights/ins_fishkin-website-as-ai-source-accuracy.md) — A brand's website is now the training source AI tools use to form answers about it; a thin site produces AI misinformation _(Rand Fishkin)_
 - [`ins_fishkin-zero-click-walled-garden`](insights/ins_fishkin-zero-click-walled-garden.md) — Zero-click Google search has crossed 68% and will not reverse because Google's financial incentives now align with keeping users on-platform _(Rand Fishkin)_
 - [`ins_five-disagreements-cmo-cro-pmm`](insights/ins_five-disagreements-cmo-cro-pmm.md) — Five things CEO, CMO, CRO, and PMM will never agree on _(Anna Tankel)_
+- [`ins_five-layer-local-harness`](insights/ins_five-layer-local-harness.md) — Moving 70 percent of AI agent calls to a local device requires a five-layer harness, not just a better model _(Tom Tunguz)_
 - [`ins_florin-tatulea-mcp-outbound-staging-rule`](insights/ins_florin-tatulea-mcp-outbound-staging-rule.md) — Connect one MCP tool and validate one workflow before building a full outbound stack; complexity compounds error before it delivers value _(Florin Tatulea)_
 - [`ins_focus-ultimate-competitive-advantage-today`](insights/ins_focus-ultimate-competitive-advantage-today.md) — If Focus is the ultimate competitive advantage, today we're doubling down on it _(Vengat Krishnaraj)_
 - [`ins_fortune-cookie-principle`](insights/ins_fortune-cookie-principle.md) — Product + Meaning = Brand. Product − Meaning = Commodity. _(Bernadette Jiwa)_
@@ -787,6 +789,7 @@ _Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
 - [`ins_linde-hasker-human-insight-over-ai`](insights/ins_linde-hasker-human-insight-over-ai.md) — Even OpenAI knows AI can't replace human strategic thinking for content strategy. _(Linde Hasker)_
 - [`ins_listening-mode-not-selling-mode`](insights/ins_listening-mode-not-selling-mode.md) — Switch from selling mode to listening mode when the market breaks _(Shruti Kapoor)_
 - [`ins_litt-understand-to-participate`](insights/ins_litt-understand-to-participate.md) — Developers need conceptual fluency with what an agent builds to remain active creative collaborators, not passive reviewers _(Geoffrey Litt)_
+- [`ins_llm-ui-pattern-signatures`](insights/ins_llm-ui-pattern-signatures.md) — LLM-generated user interfaces carry recognizable stylistic signatures that an automated audit prompt can catch before human review _(Simon Willison)_
 - [`ins_llm-ui-tells-audit-prompt`](insights/ins_llm-ui-tells-audit-prompt.md) — LLM-generated UIs carry recognizable pattern tells, and an audit prompt can catch them before shipping _(Simon Willison)_
 - [`ins_llms-learn-from-the-world`](insights/ins_llms-learn-from-the-world.md) — LLMs learn about your brand from the world, not from your site _(Eli Schwartz)_
 - [`ins_lloyd-review-bottleneck`](insights/ins_lloyd-review-bottleneck.md) — When AI automates code generation at scale, human code review becomes the primary throughput constraint _(Zach Lloyd)_
@@ -1061,6 +1064,7 @@ _Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
 - [`ins_solis-third-party-citation-prioritization`](insights/ins_solis-third-party-citation-prioritization.md) — Six criteria for deciding which third-party platforms are worth investing in for AI search citations _(Aleyda Solis)_
 - [`ins_sourav-mohanty-branch-in-new-chat-pmm-workflow`](insights/ins_sourav-mohanty-branch-in-new-chat-pmm-workflow.md) — Branch-in-new-chat enables PMMs to scale strategy to assets without chaos _(Sourav Mohanty)_
 - [`ins_source-type-fit-beats-authority`](insights/ins_source-type-fit-beats-authority.md) — Google's May 2026 Core Update rewarded source type fit over authority alone, concentrating visibility around canonical destinations for each query's dominant intent _(Aleyda Solis)_
+- [`ins_spec-is-the-bottleneck`](insights/ins_spec-is-the-bottleneck.md) — When AI agents handle code throughput, product specification becomes the scarce resource that determines team output _(Dan Shiebler)_
 - [`ins_specificity-becomes-profitable`](insights/ins_specificity-becomes-profitable.md) — AI makes specificity profitable; the Pareto distribution flattens at the long tail _(Eric Seufert)_
 - [`ins_stall-budget-external-to-model`](insights/ins_stall-budget-external-to-model.md) — Revealing a token budget to an agent model changes its reasoning behavior; enforce budgets externally _(Harrison Stall)_
 - [`ins_start-with-support-fastest-ai-roi`](insights/ins_start-with-support-fastest-ai-roi.md) — Start your AI-in-GTM build with customer support, fastest path to defensible value _(Yamini Rangan)_
@@ -1093,6 +1097,7 @@ _Generated 2026-12-09. Auto-built from frontmatter — do not edit by hand._
 - [`ins_three-class-agent-taxonomy`](insights/ins_three-class-agent-taxonomy.md) — Agents come in three classes, tag each loop or under-resource it _(Hamza Farooq)_
 - [`ins_three-levels-financial-success`](insights/ins_three-levels-financial-success.md) — Three levels of agency financial success: Efficient Firm, Value-Curious Firm, Entrepreneur _(Blair Enns)_
 - [`ins_three-months-senior-pmm-tech`](insights/ins_three-months-senior-pmm-tech.md) — Three months in as a Senior PMM in tech. Here are some of my reflections especially for _(Hira Saeed)_
+- [`ins_three-tier-ai-harness`](insights/ins_three-tier-ai-harness.md) — Every AI agent harness needs three tiers: a frontier architect for judgment, a mid-range worker for execution, and a small decision model for routing _(Tom Tunguz)_
 - [`ins_torvalds-ai-debugging-persistence`](insights/ins_torvalds-ai-debugging-persistence.md) — AI systems declare hard debugging problems impossible; human persistence overrides that defeatism _(Linus Torvalds)_
 - [`ins_training-targets-decision-friction`](insights/ins_training-targets-decision-friction.md) — Training works when it targets the exact decision friction blocking deals _(Rohit Shah)_
 - [`ins_translate-pmm-activities-to-exec-speak`](insights/ins_translate-pmm-activities-to-exec-speak.md) — PMMs lose influence when they report activities; translate every activity into a business outcome _(Yi Lin Pei)_
