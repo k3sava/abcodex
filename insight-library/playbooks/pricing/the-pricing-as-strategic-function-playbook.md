@@ -83,7 +83,7 @@ The three price points anchor three psychological boundaries: the reference pric
 
 ### 5. Price before you build, not after.
 
-The root cause of innovation failure is postponing the price decision until after development. Simon-Kucher data: 72% of innovations fail to meet financial targets or fail outright `ins_price-before-product`. Willingness to pay has to drive product design, not follow it.
+The root cause of new-product failure is postponing the price decision until after development. Simon-Kucher data: 72% of new products fail to meet financial targets or fail outright `ins_price-before-product`. Willingness to pay has to drive product design, not follow it.
 
 > "72% of innovations fail because companies design first and price later; willingness to pay must drive product design, not follow it."
 > · Madhavan Ramanujam, Monetizing Innovation, 2026-03-03
@@ -119,7 +119,7 @@ Most teams pull only the price lever, which barely moves perceived value. The ga
 - **Mid tier.** A solid value equation at an accessible price. Done-with-you delivery.
 - **Entry tier.** Do-it-yourself delivery, low effort for the seller, low price for the buyer who would otherwise walk.
 
-A premium price is sustained by continuous innovation, brand investment, and discipline, not by raising the number `ins_simon-premium-price-champion`. Three forces work to close the value gap: competitors copy, buyers normalise the premium, and the seller's own messaging ages. Each needs a counter-investment. Without it the premium erodes and the seller resorts to discounting, which accelerates the erosion permanently.
+A premium price is sustained by ongoing product investment, brand investment, and discipline, not by raising the number `ins_simon-premium-price-champion`. Three forces work to close the value gap: competitors copy, buyers normalise the premium, and the seller's own messaging ages. Each needs a counter-investment. Without it the premium erodes and the seller resorts to discounting, which accelerates the erosion permanently.
 
 Price also acts as a filter, not just a revenue lever `ins_premium-pricing-virtuous-cycle`. Higher prices select for more committed buyers who produce stronger outcomes that become case studies that justify the next increase. The cycle compounds only if delivery keeps pace.
 
