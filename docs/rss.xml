@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:43:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:43:44 GMT</lastBuildDate>
+    <item>
+      <title>Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-10/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.</description>
+    </item>
     <item>
       <title>Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-09/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-11/</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards, two operators. Simon Willison and Tom Tunguz publish from independent angles on how to measure AI costs correctly, where US token supply runs out, and what distinguishes companies that bend trajectories from companies that only move faster. Willison adds a design constraint for LLM-generated data apps.</description>
-    </item>
-    <item>
-      <title>Agents expanding their reach, and the judgment gap they still cannot close</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-10/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-10/</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards. Simon Willison (Nov 9) on keeping human editorial judgment visible in AI-generated PR descriptions. Simon Willison (Nov 9) on giving coding agents a sensory channel through browser APIs. Ethan Mollick (Nov 9) on self-evaluation as the new jagged frontier gap. Thorsten Ball (Nov 8) on the SDLC boundary agents can own up to but not past.</description>
     </item>
   </channel>
 </rss>

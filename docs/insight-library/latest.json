@@ -1,28 +1,54 @@
 {
-  "generated_at": "2026-12-09T01:43:25.830Z",
+  "generated_at": "2026-12-10T01:43:41.748Z",
   "latest_daily": {
-    "path": "daily/2026-12-09.md",
-    "date": "2026-12-09",
-    "title": "Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery",
-    "summary": "Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google's new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify's AI-attributed Q3 purchases came from outside the top 100 product categories.",
+    "path": "daily/2026-12-10.md",
+    "date": "2026-12-10",
+    "title": "Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators",
+    "summary": "Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.",
     "sources": [
-      "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
-      "https://every.to/context-window/your-agent-should-learn-on-the-job",
-      "https://www.growth-memo.com/p/special-episode-shopifys-vp-product"
+      "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+      "https://tomtunguz.com/ninety-days-of-failed-experiments/",
+      "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+      "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
     ],
     "insights_added": [
-      "ins_ai-clicks-impressions-gap",
-      "ins_agent-skill-from-work-not-plan",
-      "ins_ai-discovery-long-tail-intent"
+      "ins_spec-is-the-bottleneck",
+      "ins_three-tier-ai-harness",
+      "ins_five-layer-local-harness",
+      "ins_agent-pricing-usage-based",
+      "ins_llm-ui-pattern-signatures"
     ],
-    "operators_added": [
-      "brandon-gell"
-    ],
+    "operators_added": [],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-10.md",
+      "date": "2026-12-10",
+      "title": "Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators",
+      "summary": "Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.",
+      "sources": [
+        "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+        "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+        "https://tomtunguz.com/ninety-days-of-failed-experiments/",
+        "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+        "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+      ],
+      "insights_added": [
+        "ins_spec-is-the-bottleneck",
+        "ins_three-tier-ai-harness",
+        "ins_five-layer-local-harness",
+        "ins_agent-pricing-usage-based",
+        "ins_llm-ui-pattern-signatures"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-09.md",
       "date": "2026-12-09",
@@ -601,28 +627,6 @@
         "ins_tunguz-token-import-threshold",
         "ins_tunguz-reimagination-beats-efficiency",
         "ins_willison-llm-app-least-privilege"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-10.md",
-      "date": "2026-11-10",
-      "title": "Agents expanding their reach, and the judgment gap they still cannot close",
-      "summary": "Four cards. Simon Willison (Nov 9) on keeping human editorial judgment visible in AI-generated PR descriptions. Simon Willison (Nov 9) on giving coding agents a sensory channel through browser APIs. Ethan Mollick (Nov 9) on self-evaluation as the new jagged frontier gap. Thorsten Ball (Nov 8) on the SDLC boundary agents can own up to but not past.",
-      "sources": [
-        "https://simonwillison.net/2026/Nov/9/details-summary/",
-        "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-        "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-        "https://registerspill.thorstenball.com/p/joy-and-curiosity-105"
-      ],
-      "insights_added": [
-        "ins_willison-pr-human-opener-ai-collapsed",
-        "ins_willison-sensory-channel-coding-agent",
-        "ins_mollick-jagged-agi-self-eval-gap",
-        "ins_ball-agent-full-sdlc-db-boundary"
       ],
       "operators_added": [],
       "patterns_added": [],

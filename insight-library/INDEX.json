@@ -1,32 +1,34 @@
 {
-  "generated_at": "2026-12-09T01:43:25.801Z",
+  "generated_at": "2026-12-10T01:43:41.723Z",
   "counts": {
-    "insights": 1419,
+    "insights": 1424,
     "operators": 579,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 192
+    "daily": 193
   },
   "latest_daily": {
-    "path": "daily/2026-12-09.md",
-    "date": "2026-12-09",
-    "title": "Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery",
-    "summary": "Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google's new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify's AI-attributed Q3 purchases came from outside the top 100 product categories.",
+    "path": "daily/2026-12-10.md",
+    "date": "2026-12-10",
+    "title": "Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators",
+    "summary": "Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.",
     "sources": [
-      "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
-      "https://every.to/context-window/your-agent-should-learn-on-the-job",
-      "https://www.growth-memo.com/p/special-episode-shopifys-vp-product"
+      "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+      "https://tomtunguz.com/ninety-days-of-failed-experiments/",
+      "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+      "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
     ],
     "insights_added": [
-      "ins_ai-clicks-impressions-gap",
-      "ins_agent-skill-from-work-not-plan",
-      "ins_ai-discovery-long-tail-intent"
+      "ins_spec-is-the-bottleneck",
+      "ins_three-tier-ai-harness",
+      "ins_five-layer-local-harness",
+      "ins_agent-pricing-usage-based",
+      "ins_llm-ui-pattern-signatures"
     ],
-    "operators_added": [
-      "brandon-gell"
-    ],
+    "operators_added": [],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
@@ -818,6 +820,36 @@
       ],
       "raw_ref": "raw/essays/yamini-rangan--agent-first-gtm-hubspot--2026-04.md",
       "title": "Run agent-first GTM as a three-stage flywheel with one named agent per job"
+    },
+    {
+      "path": "insights/ins_agent-pricing-usage-based.md",
+      "id": "ins_agent-pricing-usage-based",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+      "source_type": "essay",
+      "source_title": "How Prices Change with User Sophistication in AI",
+      "source_date": "2026-12-07",
+      "captured_date": "2026-12-10",
+      "domain": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "pricing-packaging",
+        "strategy"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 4, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_three-tier-ai-harness",
+        "ins_five-layer-local-harness"
+      ],
+      "raw_ref": "",
+      "title": "Flat subscription pricing collapses when users graduate from chat to agentic workflows because agent loops consume roughly 1,000 times more tokens than chat"
     },
     {
       "path": "insights/ins_agent-skill-from-work-not-plan.md",
@@ -10167,6 +10199,36 @@
       "title": "Five things CEO, CMO, CRO, and PMM will never agree on"
     },
     {
+      "path": "insights/ins_five-layer-local-harness.md",
+      "id": "ins_five-layer-local-harness",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/ninety-days-of-failed-experiments/",
+      "source_type": "essay",
+      "source_title": "How to Build Your Own Local Agent",
+      "source_date": "2026-12-04",
+      "captured_date": "2026-12-10",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "playbook",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 3, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_three-tier-ai-harness",
+        "ins_agent-pricing-usage-based"
+      ],
+      "raw_ref": "",
+      "title": "Moving 70 percent of AI agent calls to a local device requires a five-layer harness, not just a better model"
+    },
+    {
       "path": "insights/ins_florin-tatulea-mcp-outbound-staging-rule.md",
       "id": "ins_florin-tatulea-mcp-outbound-staging-rule",
       "operator": "Florin Tatulea",
@@ -17367,6 +17429,32 @@
       ],
       "raw_ref": "raw/podcasts/hamel-husain-shreya-shankar--evals-error-analysis--2026-04-28.md",
       "title": "Build LLM-as-judge as binary true/false, one judge per pesky failure mode, and validate against human labels"
+    },
+    {
+      "path": "insights/ins_llm-ui-pattern-signatures.md",
+      "id": "ins_llm-ui-pattern-signatures",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; independent LLM and agentic engineering blogger",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source_type": "post",
+      "source_title": "LLM UI Smells and How to Avoid Them",
+      "source_date": "2026-12-07",
+      "captured_date": "2026-12-10",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "LLM-generated user interfaces carry recognizable stylistic signatures that an automated audit prompt can catch before human review"
     },
     {
       "path": "insights/ins_llm-ui-tells-audit-prompt.md",
@@ -29871,6 +29959,33 @@
       "title": "Google's May 2026 Core Update rewarded source type fit over authority alone, concentrating visibility around canonical destinations for each query's dominant intent"
     },
     {
+      "path": "insights/ins_spec-is-the-bottleneck.md",
+      "id": "ins_spec-is-the-bottleneck",
+      "operator": "Dan Shiebler",
+      "operator_role": "Co-Founder and CTO, Artemis Security",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "source_type": "essay",
+      "source_title": "How to Build a Software Factory",
+      "source_date": "2026-12-03",
+      "captured_date": "2026-12-10",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "When AI agents handle code throughput, product specification becomes the scarce resource that determines team output"
+    },
+    {
       "path": "insights/ins_specialization-creates-predictability.md",
       "id": "ins_specialization-creates-predictability",
       "operator": "Aaron Ross",
@@ -31726,6 +31841,35 @@
       "related": [],
       "raw_ref": "raw/linkedin/reactions/linkedin-reactions-2026-04-10.md",
       "title": "Three months in as a Senior PMM in tech. Here are some of my reflections especially for"
+    },
+    {
+      "path": "insights/ins_three-tier-ai-harness.md",
+      "id": "ins_three-tier-ai-harness",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+      "source_type": "essay",
+      "source_title": "The Neapolitan AI Harness: Three Flavors for Optimum Performance",
+      "source_date": "2026-12-08",
+      "captured_date": "2026-12-10",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_five-layer-local-harness",
+        "ins_agent-pricing-usage-based"
+      ],
+      "raw_ref": "",
+      "title": "Every AI agent harness needs three tiers: a frontier architect for judgment, a mid-range worker for execution, and a small decision model for routing"
     },
     {
       "path": "insights/ins_top-performers-benefit-disproportionately.md",
@@ -56878,6 +57022,30 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-10.md",
+      "date": "2026-12-10",
+      "title": "Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators",
+      "summary": "Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.",
+      "sources": [
+        "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+        "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+        "https://tomtunguz.com/ninety-days-of-failed-experiments/",
+        "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+        "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+      ],
+      "insights_added": [
+        "ins_spec-is-the-bottleneck",
+        "ins_three-tier-ai-harness",
+        "ins_five-layer-local-harness",
+        "ins_agent-pricing-usage-based",
+        "ins_llm-ui-pattern-signatures"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-09.md",
       "date": "2026-12-09",

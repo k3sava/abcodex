@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-09 · 3 insights · 1 operator
+### Latest · 2026-12-10 · 5 insights
 
-**Three lanes, three mechanisms: AI search traffic math, agent skills from work, and AI-driven long-tail discovery.** Three cards, one new operator. Kevin Indig publishes the first multi-site analysis of Google's new AI click data, finding that AI clicks grow 6.8% but fail to offset a 16.7% regular click decline. Brandon Gell demonstrates that agent skills created from real execution beat skills designed in advance. Archie Abrams reports that 74% of Shopify's AI-attributed Q3 purchases came from outside the top 100 product categories.
+**Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators.** Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.
 
-[Read what landed →](insight-library/daily/2026-12-09.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-10.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1419** insight cards
+- **1424** insight cards
 - **579** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
