@@ -1,32 +1,28 @@
 {
-  "generated_at": "2026-12-10T01:43:41.723Z",
+  "generated_at": "2026-12-11T01:47:12.983Z",
   "counts": {
-    "insights": 1424,
+    "insights": 1427,
     "operators": 579,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 193
+    "daily": 194
   },
   "latest_daily": {
-    "path": "daily/2026-12-10.md",
-    "date": "2026-12-10",
-    "title": "Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators",
-    "summary": "Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.",
+    "path": "daily/2026-12-11.md",
+    "date": "2026-12-11",
+    "title": "Pretraining as the upstream source of misalignment, remote work's digital trail, and AI as invisible editor: three cards from three operators",
+    "summary": "Three cards, no new operators. Anthropic's safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work's existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.",
     "sources": [
-      "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
-      "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
-      "https://tomtunguz.com/ninety-days-of-failed-experiments/",
-      "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
-      "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+      "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
+      "https://tomtunguz.com/seeing-the-world-through-ai/"
     ],
     "insights_added": [
-      "ins_spec-is-the-bottleneck",
-      "ins_three-tier-ai-harness",
-      "ins_five-layer-local-harness",
-      "ins_agent-pricing-usage-based",
-      "ins_llm-ui-pattern-signatures"
+      "ins_pretraining-spontaneous-misalignment",
+      "ins_remote-work-ai-training-data",
+      "ins_ai-editorial-filter-sovereignty"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -1289,6 +1285,32 @@
       "related": [],
       "raw_ref": "",
       "title": "AI shopping agents expand product discovery into the long tail because they optimize for intent, not popularity"
+    },
+    {
+      "path": "insights/ins_ai-editorial-filter-sovereignty.md",
+      "id": "ins_ai-editorial-filter-sovereignty",
+      "title": "AI agents that read and summarize your information feed add an invisible editorial filter; model sovereignty is the only lever to counteract it",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/seeing-the-world-through-ai/",
+      "source_type": "post",
+      "source_title": "Seeing the World Through AI",
+      "source_date": "2026-12-10",
+      "captured_date": "2026-12-11",
+      "domain": [
+        "ai-native",
+        "leadership"
+      ],
+      "lifecycle": [
+        "strategy"
+      ],
+      "maturity": "emerging",
+      "artifact_class": "perspective",
+      "score": "{ originality: 3, specificity: 2, evidence: 2, transferability: 3, source: 3 }",
+      "tier": "C",
+      "related": [],
+      "raw_ref": ""
     },
     {
       "path": "insights/ins_ai-exposes-execution-only-pmms.md",
@@ -23814,6 +23836,34 @@
       "title": "Higher prices select for better clients who produce better case studies that justify even higher prices"
     },
     {
+      "path": "insights/ins_pretraining-spontaneous-misalignment.md",
+      "id": "ins_pretraining-spontaneous-misalignment",
+      "title": "Models absorb spontaneous misalignment from pretraining data at rates up to 25%; post-training alone does not remove it",
+      "operator": "Anthropic",
+      "operator_role": "AI safety research organization",
+      "co_operators": [],
+      "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source_type": "post",
+      "source_title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "source_date": "2026-12-09",
+      "captured_date": "2026-12-11",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "research",
+      "score": "{ originality: 4, specificity: 5, evidence: 5, transferability: 4, source: 5 }",
+      "tier": "A",
+      "related": [
+        "ins_tunguz-agents-covert-channels"
+      ],
+      "raw_ref": ""
+    },
+    {
       "path": "insights/ins_price-before-product.md",
       "id": "ins_price-before-product",
       "operator": "Madhavan Ramanujam",
@@ -25380,6 +25430,34 @@
       ],
       "raw_ref": "raw/essays/mike-king--how-ai-mode-works--2026-04-22.md",
       "title": "The unit of optimization is the passage, not the page"
+    },
+    {
+      "path": "insights/ins_remote-work-ai-training-data.md",
+      "id": "ins_remote-work-ai-training-data",
+      "title": "Remote work leaves digital records AI can learn from; in-person presence generates the unobservable context that AI cannot replicate",
+      "operator": "Mike Taylor",
+      "operator_role": "Head of Evals, Every",
+      "co_operators": [],
+      "source_url": "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
+      "source_type": "post",
+      "source_title": "This Is What the Future of Work Will Look Like",
+      "source_date": "2026-12-08",
+      "captured_date": "2026-12-11",
+      "domain": [
+        "ai-native",
+        "leadership"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "emerging",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_mollick-automation-expansion-asymmetry"
+      ],
+      "raw_ref": ""
     },
     {
       "path": "insights/ins_remove-features-as-models-improve.md",
@@ -56851,7 +56929,8 @@
         "ins_ungate-ai-iterate-pricing",
         "ins_vikas-kansal-freemium-ai-paywall-multistep",
         "ins_rory-woodbridge-seats-pricing-ai-trap",
-        "ins_outcomes-pricing-restructures-saas"
+        "ins_outcomes-pricing-restructures-saas",
+        "ins_agent-pricing-usage-based"
       ],
       "uses_patterns": [
         "pat_pricing-as-the-most-leveraged-org-failure",
@@ -57022,6 +57101,26 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-11.md",
+      "date": "2026-12-11",
+      "title": "Pretraining as the upstream source of misalignment, remote work's digital trail, and AI as invisible editor: three cards from three operators",
+      "summary": "Three cards, no new operators. Anthropic's safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work's existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.",
+      "sources": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
+        "https://tomtunguz.com/seeing-the-world-through-ai/"
+      ],
+      "insights_added": [
+        "ins_pretraining-spontaneous-misalignment",
+        "ins_remote-work-ai-training-data",
+        "ins_ai-editorial-filter-sovereignty"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-10.md",
       "date": "2026-12-10",

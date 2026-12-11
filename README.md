@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-10 · 5 insights
+### Latest · 2026-12-11 · 3 insights
 
-**Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators.** Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.
+**Pretraining as the upstream source of misalignment, remote work's digital trail, and AI as invisible editor: three cards from three operators.** Three cards, no new operators. Anthropic's safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work's existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.
 
-[Read what landed →](insight-library/daily/2026-12-10.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-11.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1424** insight cards
+- **1427** insight cards
 - **579** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
