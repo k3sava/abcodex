@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-10. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1424 insight cards
+- 1427 insight cards
 - 579 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -12,7 +12,7 @@ _Generated 2026-12-10. Auto-built from frontmatter — do not edit by hand._
 
 ## Insights by tier
 
-### Tier A (363)
+### Tier A (364)
 - [`ins_absolute-counts-over-conversion-rates`](insights/ins_absolute-counts-over-conversion-rates.md) — Optimise for absolute count of users reaching each stage, not stage conversion rates _(Archie Abrams)_
 - [`ins_abt-and-but-therefore`](insights/ins_abt-and-but-therefore.md) — ABT (And, But, Therefore) is the DNA of compelling communication _(Park Howell)_
 - [`ins_add-new-growth-model-every-18-months`](insights/ins_add-new-growth-model-every-18-months.md) — Add a new growth model every 18 months and protect it from KPIs for 12 _(Elena Verna)_
@@ -240,6 +240,7 @@ _Generated 2026-12-10. Auto-built from frontmatter — do not edit by hand._
 - [`ins_poyar-voje-context-engineering-gap`](insights/ins_poyar-voje-context-engineering-gap.md) — Among 200 GTM operators surveyed, detailed company context adoption separates systemic AI builders from task runners by 21 percentage points. _(Kyle Poyar)_
 - [`ins_prds-replaced-by-metrics-and-principles`](insights/ins_prds-replaced-by-metrics-and-principles.md) — Replace PRDs with weekly metrics readouts plus a written team-principles doc _(Cat Wu)_
 - [`ins_premium-pricing-virtuous-cycle`](insights/ins_premium-pricing-virtuous-cycle.md) — Higher prices select for better clients who produce better case studies that justify even higher prices _(Alex Hormozi)_
+- [`ins_pretraining-spontaneous-misalignment`](insights/ins_pretraining-spontaneous-misalignment.md) — Models absorb spontaneous misalignment from pretraining data at rates up to 25%; post-training alone does not remove it _(Anthropic)_
 - [`ins_price-before-product`](insights/ins_price-before-product.md) — Price before product. 72% of innovations fail because companies design first and price later. _(Madhavan Ramanujam)_
 - [`ins_pricing-iteration-finds-right-model`](insights/ins_pricing-iteration-finds-right-model.md) — Treat pricing like a product: assume the first model is wrong and iterate monthly until it fits _(Elena Verna)_
 - [`ins_principal-gtm-engineer-role-now-exists`](insights/ins_principal-gtm-engineer-role-now-exists.md) — A new GTM-engineering executive role is forming, and it didn't exist 6 months ago _(Kieran Flanagan)_
@@ -377,7 +378,7 @@ _Generated 2026-12-10. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (964)
+### Tier B (965)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -964,6 +965,7 @@ _Generated 2026-12-10. Auto-built from frontmatter — do not edit by hand._
 - [`ins_reddit-also-becoming-top-source`](insights/ins_reddit-also-becoming-top-source.md) — Reddit is also becoming a top source for AI-generated answers _(Haider Shawl)_
 - [`ins_relational-keywords-replace-internal-language`](insights/ins_relational-keywords-replace-internal-language.md) — The exact words customers use should replace internal terminology in every piece of copy _(Adrienne Barnes)_
 - [`ins_relevance-engineering-not-content-problem`](insights/ins_relevance-engineering-not-content-problem.md) — GEO is an information-retrieval engineering problem, not a content problem _(Mike King)_
+- [`ins_remote-work-ai-training-data`](insights/ins_remote-work-ai-training-data.md) — Remote work leaves digital records AI can learn from; in-person presence generates the unobservable context that AI cannot replicate _(Mike Taylor)_
 - [`ins_reps-want-questions-not-dashboards`](insights/ins_reps-want-questions-not-dashboards.md) — Sellers don't want a better dashboard, they want to ask the deal questions _(Yamini Rangan)_
 - [`ins_rewind-ai-adoption-chilling-effect`](insights/ins_rewind-ai-adoption-chilling-effect.md) — Recovery gaps create a chilling effect on AI agent adoption inside organizations _(Rewind)_
 - [`ins_rich-context-beats-sophisticated-agents`](insights/ins_rich-context-beats-sophisticated-agents.md) — Simple agents reading rich, specific context outperform complex agents reading thin context _(Maja Voje)_
@@ -1343,11 +1345,12 @@ _Generated 2026-12-10. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zukowski-widget-beats-social`](insights/ins_zukowski-widget-beats-social.md) — Steam algorithmic widget placement generates more sustained wishlist velocity than social media virality for indie games _(Chris Zukowski)_
 - [`ins_zukowski-wishlist-inflation-prediction-holds`](insights/ins_zukowski-wishlist-inflation-prediction-holds.md) — Steam wishlist inflation cut per-wishlist conversion in half since 2023, but wishlist count still predicts launch sales _(Chris Zukowski)_
 
-### Tier C (97)
+### Tier C (98)
 - [`ins_aayush-kumar-forced-lessons-from-daily-life`](insights/ins_aayush-kumar-forced-lessons-from-daily-life.md) — The best leadership lessons come from forced analogies from mundane life events _(Aayush Kumar)_
 - [`ins_action-tool-result-resume-format`](insights/ins_action-tool-result-resume-format.md) — Resume bullets land when written as Action + Tool + Result _(Roshni Chellani)_
 - [`ins_agent-ai-inbound25-agent-showcase`](insights/ins_agent-ai-inbound25-agent-showcase.md) — At INBOUND25 showcasing agents and gathering community ideas _(Agent.ai)_
 - [`ins_ai-career-coach-prompt-chain`](insights/ins_ai-career-coach-prompt-chain.md) — A 7-step AI prompt chain beats one-shot resume rewrites for job search _(Nishchal Dua)_
+- [`ins_ai-editorial-filter-sovereignty`](insights/ins_ai-editorial-filter-sovereignty.md) — AI agents that read and summarize your information feed add an invisible editorial filter; model sovereignty is the only lever to counteract it _(Tom Tunguz)_
 - [`ins_ai-tool-cap-as-roi-signal`](insights/ins_ai-tool-cap-as-roi-signal.md) — Per-employee AI tool spending caps anchored to compensation signal an implicit enterprise ROI model, and are more sustainable than consumption competitions _(Simon Willison)_
 - [`ins_aiman-farooq-ai-man-intro`](insights/ins_aiman-farooq-ai-man-intro.md) — The most important thing about this new role is that I can keep introducing myself as Aiman: AI man. _(Aiman Farooq)_
 - [`ins_aimee-sprung-seeking-pricing-consultant`](insights/ins_aimee-sprung-seeking-pricing-consultant.md) — Seeking a product price consultant for government software pricing _(Aimee Sprung)_

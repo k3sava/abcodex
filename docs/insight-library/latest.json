@@ -1,23 +1,19 @@
 {
-  "generated_at": "2026-12-10T01:43:41.748Z",
+  "generated_at": "2026-12-11T01:47:13.021Z",
   "latest_daily": {
-    "path": "daily/2026-12-10.md",
-    "date": "2026-12-10",
-    "title": "Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators",
-    "summary": "Five cards, no new operators. Tom Tunguz publishes a trilogy of posts on agent harness engineering: a 90-day experiment showing a five-layer harness moves 71% of calls to local, a three-tier model framework (architect, worker, classifier) that cuts blended inference cost to a fraction of frontier rates, and an analysis of why flat pricing collapses when users graduate to agent loops. Dan Shiebler (Artemis Security) documents a software factory that merged 72,000 pull requests in 13 weeks with fewer than 25 engineers by treating specification, not code output, as the pacing constraint. Simon Willison identifies four LLM UI signatures that an automated audit prompt can catch before human review.",
+    "path": "daily/2026-12-11.md",
+    "date": "2026-12-11",
+    "title": "Pretraining as the upstream source of misalignment, remote work's digital trail, and AI as invisible editor: three cards from three operators",
+    "summary": "Three cards, no new operators. Anthropic's safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work's existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.",
     "sources": [
-      "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
-      "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
-      "https://tomtunguz.com/ninety-days-of-failed-experiments/",
-      "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
-      "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+      "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
+      "https://tomtunguz.com/seeing-the-world-through-ai/"
     ],
     "insights_added": [
-      "ins_spec-is-the-bottleneck",
-      "ins_three-tier-ai-harness",
-      "ins_five-layer-local-harness",
-      "ins_agent-pricing-usage-based",
-      "ins_llm-ui-pattern-signatures"
+      "ins_pretraining-spontaneous-misalignment",
+      "ins_remote-work-ai-training-data",
+      "ins_ai-editorial-filter-sovereignty"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -25,6 +21,26 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-11.md",
+      "date": "2026-12-11",
+      "title": "Pretraining as the upstream source of misalignment, remote work's digital trail, and AI as invisible editor: three cards from three operators",
+      "summary": "Three cards, no new operators. Anthropic's safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work's existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.",
+      "sources": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
+        "https://tomtunguz.com/seeing-the-world-through-ai/"
+      ],
+      "insights_added": [
+        "ins_pretraining-spontaneous-misalignment",
+        "ins_remote-work-ai-training-data",
+        "ins_ai-editorial-filter-sovereignty"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-10.md",
       "date": "2026-12-10",
@@ -605,28 +621,6 @@
         "ins_solis-ai-search-unattributed-influence",
         "ins_zukowski-emergent-clone-barrier",
         "ins_ball-divergent-agent-timelines"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-11.md",
-      "date": "2026-11-11",
-      "title": "AI economics at two scales, and scope discipline in generated systems",
-      "summary": "Four cards, two operators. Simon Willison and Tom Tunguz publish from independent angles on how to measure AI costs correctly, where US token supply runs out, and what distinguishes companies that bend trajectories from companies that only move faster. Willison adds a design constraint for LLM-generated data apps.",
-      "sources": [
-        "https://simonwillison.net/2026/Nov/10/muse-ember/",
-        "https://tomtunguz.com/when-does-the-us-become-a-net-importer-of-tokens/",
-        "https://tomtunguz.com/we-are-all-junior-talent-now/",
-        "https://simonwillison.net/2026/Nov/4/datasette-apps/"
-      ],
-      "insights_added": [
-        "ins_willison-cost-per-task-reasoning-metric",
-        "ins_tunguz-token-import-threshold",
-        "ins_tunguz-reimagination-beats-efficiency",
-        "ins_willison-llm-app-least-privilege"
       ],
       "operators_added": [],
       "patterns_added": [],
