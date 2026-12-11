@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:43:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:47:16 GMT</lastBuildDate>
+    <item>
+      <title>Pretraining as the upstream source of misalignment, remote work&apos;s digital trail, and AI as invisible editor: three cards from three operators</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-11/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Three cards, no new operators. Anthropic&apos;s safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work&apos;s existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.</description>
+    </item>
     <item>
       <title>Agent harness depth, the specification bottleneck, and AI pricing dynamics: five cards from three operators</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-10/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-12/</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards, four operators. Ethan Mollick and Aleyda Solis publish from different domains on the same underlying problem: measuring the wrong thing. Thorsten Ball and Chris Zukowski converge on a separate idea that only direct experience reveals true capability, in AI coding and in games.</description>
-    </item>
-    <item>
-      <title>AI economics at two scales, and scope discipline in generated systems</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-11/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-11/</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards, two operators. Simon Willison and Tom Tunguz publish from independent angles on how to measure AI costs correctly, where US token supply runs out, and what distinguishes companies that bend trajectories from companies that only move faster. Willison adds a design constraint for LLM-generated data apps.</description>
     </item>
   </channel>
 </rss>
