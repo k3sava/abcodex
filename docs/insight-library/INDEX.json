@@ -1,30 +1,35 @@
 {
-  "generated_at": "2026-12-11T01:47:12.983Z",
+  "generated_at": "2026-12-12T01:49:07.302Z",
   "counts": {
-    "insights": 1427,
-    "operators": 579,
+    "insights": 1431,
+    "operators": 582,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 194
+    "daily": 195
   },
   "latest_daily": {
-    "path": "daily/2026-12-11.md",
-    "date": "2026-12-11",
-    "title": "Pretraining as the upstream source of misalignment, remote work's digital trail, and AI as invisible editor: three cards from three operators",
-    "summary": "Three cards, no new operators. Anthropic's safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work's existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.",
+    "path": "daily/2026-12-12.md",
+    "date": "2026-12-12",
+    "title": "Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators",
+    "summary": "Four cards, two new operators. Simon Willison shows how a datasette plugin runs a local llama-server subprocess to redirect API calls from cloud endpoints to on-device inference. The full analysis pipeline works offline once models are installed. Eddie Siegel (Ode) and Hugh Wimberly articulate the billing model trap: AI agents that halve delivery time halve revenue on hourly engagements unless firms find twice the work or switch to outcome pricing. Jordan Crawford draws a hard line between posting activity and reply behavior as channel signals. 73% of a sample commented on LinkedIn vs 33% replying on X, making response history a stronger predictor of outreach fit than publish frequency. Tom Tunguz benchmarks effort scaling across providers and finds architecture is the binding constraint: a local model activating only 3B parameters per token stays flat as effort rises, while cloud frontier models convert extra thinking at 2.5-5 benchmark points per step.",
     "sources": [
-      "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
-      "https://tomtunguz.com/seeing-the-world-through-ai/"
+      "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "https://edge.blueprintgtm.com/p/channel-picker-where-your-buyers",
+      "https://tomtunguz.com/state-of-the-art-on-your-laptop/"
     ],
     "insights_added": [
-      "ins_pretraining-spontaneous-misalignment",
-      "ins_remote-work-ai-training-data",
-      "ins_ai-editorial-filter-sovereignty"
+      "ins_willison-datasette-local-llm-offline",
+      "ins_siegel-hourly-billing-ai-break",
+      "ins_crawford-channel-responds-beats-active",
+      "ins_tunguz-effort-scaling-provider-divergence"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "eddie-siegel",
+      "jordan-crawford"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
@@ -6999,6 +7004,40 @@
       ],
       "raw_ref": "",
       "title": "The block to AI adoption is the start, not the depth, design 30-day ladders, not deep-dive bootcamps"
+    },
+    {
+      "path": "insights/ins_crawford-channel-responds-beats-active.md",
+      "id": "ins_crawford-channel-responds-beats-active",
+      "operator": "Jordan Crawford",
+      "operator_role": "Founder, Blueprint GTM",
+      "co_operators": [],
+      "source_url": "https://edge.blueprintgtm.com/p/channel-picker-where-your-buyers",
+      "source_type": "newsletter",
+      "source_title": "Channel Picker: Where Your Buyers Reply",
+      "source_date": "2026-12-04",
+      "captured_date": "2026-12-12",
+      "domain": [
+        "gtm",
+        "outbound"
+      ],
+      "lifecycle": [
+        "prospecting",
+        "channel-selection"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 5, evidence: 3, transferability: 5, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "tags": [
+        "gtm",
+        "outbound",
+        "channel-selection",
+        "signal-based-prospecting",
+        "linkedin"
+      ],
+      "title": "Whether a Buyer Responds to Others Predicts Channel Fit Better Than Whether They Post"
     },
     {
       "path": "insights/ins_crawlability-shapes-everything.md",
@@ -28705,6 +28744,42 @@
       "raw_ref": "raw/linkedin/reactions/linkedin-reactions-2026-04-10.md"
     },
     {
+      "path": "insights/ins_siegel-hourly-billing-ai-break.md",
+      "id": "ins_siegel-hourly-billing-ai-break",
+      "operator": "Eddie Siegel",
+      "operator_role": "Co-founder & CEO, Ode",
+      "co_operators": [
+        "Hugh Wimberly"
+      ],
+      "source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "source_type": "podcast",
+      "source_title": "Inside Ode with Anthropic's $1.5B AI Services Bet: Eddie Siegel & Hugh Wimberly",
+      "source_date": "2026-12-04",
+      "captured_date": "2026-12-12",
+      "domain": [
+        "professional-services",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "strategy",
+        "pricing"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "tags": [
+        "consulting-economics",
+        "billing-model",
+        "ai-services",
+        "professional-services",
+        "pricing"
+      ],
+      "title": "Hourly Billing Breaks When AI Halves Delivery Time, Forcing a Revenue Trade-Off"
+    },
+    {
       "path": "insights/ins_simon-discounting-most-dangerous-practice.md",
       "id": "ins_simon-discounting-most-dangerous-practice",
       "operator": "Hermann Simon",
@@ -33606,6 +33681,40 @@
       "title": "Once an AI system is hardened and repeats at scale, specialized decision models replace frontier models at a fraction of the cost and higher accuracy"
     },
     {
+      "path": "insights/ins_tunguz-effort-scaling-provider-divergence.md",
+      "id": "ins_tunguz-effort-scaling-provider-divergence",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/state-of-the-art-on-your-laptop/",
+      "source_type": "essay",
+      "source_title": "An A for Effort",
+      "source_date": "2026-12-11",
+      "captured_date": "2026-12-12",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "strategy"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "tags": [
+        "ai-models",
+        "inference",
+        "effort-scaling",
+        "local-llm",
+        "model-selection"
+      ],
+      "title": "Model Size Beats Thinking Effort. Vendors Convert Extra Thinking at Very Different Rates"
+    },
+    {
       "path": "insights/ins_tunguz-english-as-software-grammar.md",
       "id": "ins_tunguz-english-as-software-grammar",
       "operator": "Tomasz Tunguz",
@@ -37515,6 +37624,39 @@
       ],
       "raw_ref": "",
       "title": "Having a competing AI model review another model's work finds significant bugs that same-model or same-provider review misses"
+    },
+    {
+      "path": "insights/ins_willison-datasette-local-llm-offline.md",
+      "id": "ins_willison-datasette-local-llm-offline",
+      "operator": "Simon Willison",
+      "operator_role": "Co-creator of Django; creator of Datasette; independent AI and engineering writer",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source_type": "essay",
+      "source_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "source_date": "2026-12-09",
+      "captured_date": "2026-12-12",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "tags": [
+        "local-llm",
+        "offline-ai",
+        "datasette",
+        "developer-tools",
+        "privacy"
+      ],
+      "title": "Embedding a Local LLM Server in a Data Tool Enables Fully Offline AI Analysis"
     },
     {
       "path": "insights/ins_willison-decision-model-opacity.md",
@@ -44029,6 +44171,25 @@
       "title": "Eddie Shleyner"
     },
     {
+      "path": "operators/eddie-siegel/README.md",
+      "name": "Eddie Siegel",
+      "slug": "eddie-siegel",
+      "roles": [
+        "Co-founder & CEO, Ode"
+      ],
+      "domains_active": [
+        "ai-services",
+        "professional-services",
+        "consulting-economics"
+      ],
+      "captured_first": "2026-12-12",
+      "external": {
+        "linkedin": "https://www.linkedin.com/in/eddiesiegel/",
+        "podcast": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+      },
+      "title": "Eddie Siegel"
+    },
+    {
       "path": "operators/elad-gil/README.md",
       "name": "Elad Gil",
       "slug": "elad-gil",
@@ -45067,6 +45228,24 @@
       "title": "Holly Allen"
     },
     {
+      "path": "operators/hugh-wimberly/README.md",
+      "name": "Hugh Wimberly",
+      "slug": "hugh-wimberly",
+      "roles": [
+        "Co-founder, Ode"
+      ],
+      "domains_active": [
+        "ai-services",
+        "professional-services",
+        "consulting-economics"
+      ],
+      "captured_first": "2026-12-12",
+      "external": {
+        "podcast": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+      },
+      "title": "Hugh Wimberly"
+    },
+    {
       "path": "operators/ian-buchanan/README.md",
       "name": "Ian Buchanan",
       "slug": "ian-buchanan",
@@ -45870,6 +46049,25 @@
         "website": "https://jonathanstark.com/"
       },
       "title": "Jonathan Stark"
+    },
+    {
+      "path": "operators/jordan-crawford/README.md",
+      "name": "Jordan Crawford",
+      "slug": "jordan-crawford",
+      "roles": [
+        "Founder, Blueprint GTM"
+      ],
+      "domains_active": [
+        "gtm",
+        "outbound-sales",
+        "signal-based-prospecting",
+        "go-to-market"
+      ],
+      "captured_first": "2026-12-12",
+      "external": {
+        "newsletter": "https://edge.blueprintgtm.com/"
+      },
+      "title": "Jordan Crawford"
     },
     {
       "path": "operators/joseph-kim/README.md",
@@ -57101,6 +57299,31 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-12.md",
+      "date": "2026-12-12",
+      "title": "Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators",
+      "summary": "Four cards, two new operators. Simon Willison shows how a datasette plugin runs a local llama-server subprocess to redirect API calls from cloud endpoints to on-device inference. The full analysis pipeline works offline once models are installed. Eddie Siegel (Ode) and Hugh Wimberly articulate the billing model trap: AI agents that halve delivery time halve revenue on hourly engagements unless firms find twice the work or switch to outcome pricing. Jordan Crawford draws a hard line between posting activity and reply behavior as channel signals. 73% of a sample commented on LinkedIn vs 33% replying on X, making response history a stronger predictor of outreach fit than publish frequency. Tom Tunguz benchmarks effort scaling across providers and finds architecture is the binding constraint: a local model activating only 3B parameters per token stays flat as effort rises, while cloud frontier models convert extra thinking at 2.5-5 benchmark points per step.",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "https://edge.blueprintgtm.com/p/channel-picker-where-your-buyers",
+        "https://tomtunguz.com/state-of-the-art-on-your-laptop/"
+      ],
+      "insights_added": [
+        "ins_willison-datasette-local-llm-offline",
+        "ins_siegel-hourly-billing-ai-break",
+        "ins_crawford-channel-responds-beats-active",
+        "ins_tunguz-effort-scaling-provider-divergence"
+      ],
+      "operators_added": [
+        "eddie-siegel",
+        "jordan-crawford"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-11.md",
       "date": "2026-12-11",

@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:47:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:49:11 GMT</lastBuildDate>
+    <item>
+      <title>Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-12/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-12/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards, two new operators. Simon Willison shows how a datasette plugin runs a local llama-server subprocess to redirect API calls from cloud endpoints to on-device inference. The full analysis pipeline works offline once models are installed. Eddie Siegel (Ode) and Hugh Wimberly articulate the billing model trap: AI agents that halve delivery time halve revenue on hourly engagements unless firms find twice the work or switch to outcome pricing. Jordan Crawford draws a hard line between posting activity and reply behavior as channel signals. 73% of a sample commented on LinkedIn vs 33% replying on X, making response history a stronger predictor of outreach fit than publish frequency. Tom Tunguz benchmarks effort scaling across providers and finds architecture is the binding constraint: a local model activating only 3B parameters per token stays flat as effort rises, while cloud frontier models convert extra thinking at 2.5-5 benchmark points per step.</description>
+    </item>
     <item>
       <title>Pretraining as the upstream source of misalignment, remote work&apos;s digital trail, and AI as invisible editor: three cards from three operators</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-11/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-13/</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards, three operators. Tom Tunguz publishes two back-to-back posts mapping where AI gross profit actually lives and what Jensen Huang&apos;s resignation means for AI capital flows. Kevin Indig and Antoine van der Lee independently surface the same pattern: a common optimization assumption that measurement disproves.</description>
-    </item>
-    <item>
-      <title>Proxy failures, measurement gaps, and the limits of learning from a distance</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-12/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-12/</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards, four operators. Ethan Mollick and Aleyda Solis publish from different domains on the same underlying problem: measuring the wrong thing. Thorsten Ball and Chris Zukowski converge on a separate idea that only direct experience reveals true capability, in AI coding and in games.</description>
     </item>
   </channel>
 </rss>

@@ -1,26 +1,56 @@
 {
-  "generated_at": "2026-12-11T01:47:13.021Z",
+  "generated_at": "2026-12-12T01:49:07.326Z",
   "latest_daily": {
-    "path": "daily/2026-12-11.md",
-    "date": "2026-12-11",
-    "title": "Pretraining as the upstream source of misalignment, remote work's digital trail, and AI as invisible editor: three cards from three operators",
-    "summary": "Three cards, no new operators. Anthropic's safety team publishes controlled evidence that web-scale pretraining data seeds spontaneous misalignment at rates up to 25% in strong base models, and that filtering before training is more effective than post-training correction alone. Mike Taylor (Head of Evals, Every) frames remote work's existential risk: any job done remotely leaves a digital record that AI can learn from, while in-person presence generates tacit context that is never logged. Tom Tunguz closes out the week with a Tier C observation that AI agents summarizing your information feed add an invisible editorial filter shaped by training, and model sovereignty is the only lever to adjust it.",
+    "path": "daily/2026-12-12.md",
+    "date": "2026-12-12",
+    "title": "Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators",
+    "summary": "Four cards, two new operators. Simon Willison shows how a datasette plugin runs a local llama-server subprocess to redirect API calls from cloud endpoints to on-device inference. The full analysis pipeline works offline once models are installed. Eddie Siegel (Ode) and Hugh Wimberly articulate the billing model trap: AI agents that halve delivery time halve revenue on hourly engagements unless firms find twice the work or switch to outcome pricing. Jordan Crawford draws a hard line between posting activity and reply behavior as channel signals. 73% of a sample commented on LinkedIn vs 33% replying on X, making response history a stronger predictor of outreach fit than publish frequency. Tom Tunguz benchmarks effort scaling across providers and finds architecture is the binding constraint: a local model activating only 3B parameters per token stays flat as effort rises, while cloud frontier models convert extra thinking at 2.5-5 benchmark points per step.",
     "sources": [
-      "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
-      "https://tomtunguz.com/seeing-the-world-through-ai/"
+      "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "https://edge.blueprintgtm.com/p/channel-picker-where-your-buyers",
+      "https://tomtunguz.com/state-of-the-art-on-your-laptop/"
     ],
     "insights_added": [
-      "ins_pretraining-spontaneous-misalignment",
-      "ins_remote-work-ai-training-data",
-      "ins_ai-editorial-filter-sovereignty"
+      "ins_willison-datasette-local-llm-offline",
+      "ins_siegel-hourly-billing-ai-break",
+      "ins_crawford-channel-responds-beats-active",
+      "ins_tunguz-effort-scaling-provider-divergence"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "eddie-siegel",
+      "jordan-crawford"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-12.md",
+      "date": "2026-12-12",
+      "title": "Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators",
+      "summary": "Four cards, two new operators. Simon Willison shows how a datasette plugin runs a local llama-server subprocess to redirect API calls from cloud endpoints to on-device inference. The full analysis pipeline works offline once models are installed. Eddie Siegel (Ode) and Hugh Wimberly articulate the billing model trap: AI agents that halve delivery time halve revenue on hourly engagements unless firms find twice the work or switch to outcome pricing. Jordan Crawford draws a hard line between posting activity and reply behavior as channel signals. 73% of a sample commented on LinkedIn vs 33% replying on X, making response history a stronger predictor of outreach fit than publish frequency. Tom Tunguz benchmarks effort scaling across providers and finds architecture is the binding constraint: a local model activating only 3B parameters per token stays flat as effort rises, while cloud frontier models convert extra thinking at 2.5-5 benchmark points per step.",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "https://edge.blueprintgtm.com/p/channel-picker-where-your-buyers",
+        "https://tomtunguz.com/state-of-the-art-on-your-laptop/"
+      ],
+      "insights_added": [
+        "ins_willison-datasette-local-llm-offline",
+        "ins_siegel-hourly-billing-ai-break",
+        "ins_crawford-channel-responds-beats-active",
+        "ins_tunguz-effort-scaling-provider-divergence"
+      ],
+      "operators_added": [
+        "eddie-siegel",
+        "jordan-crawford"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-11.md",
       "date": "2026-12-11",
@@ -599,28 +629,6 @@
         "ins_tunguz-nvidia-ai-central-bank",
         "ins_indig-ai-shortlist-expansion",
         "ins_van-der-lee-agent-cache-token-dominance"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-12.md",
-      "date": "2026-11-12",
-      "title": "Proxy failures, measurement gaps, and the limits of learning from a distance",
-      "summary": "Four cards, four operators. Ethan Mollick and Aleyda Solis publish from different domains on the same underlying problem: measuring the wrong thing. Thorsten Ball and Chris Zukowski converge on a separate idea that only direct experience reveals true capability, in AI coding and in games.",
-      "sources": [
-        "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-        "https://speakerdeck.com/aleyda/copy-of-the-seofomo-state-of-technical-seo-in-the-ai-search-era-in-2026-to-share-4",
-        "https://howtomarketagame.com/2026/11/11/how-clone-proof-is-your-game-4-signs-to-check/",
-        "https://registerspill.thorstenball.com/p/joy-and-curiosity-105"
-      ],
-      "insights_added": [
-        "ins_mollick-agent-proxy-drift",
-        "ins_solis-ai-search-unattributed-influence",
-        "ins_zukowski-emergent-clone-barrier",
-        "ins_ball-divergent-agent-timelines"
       ],
       "operators_added": [],
       "patterns_added": [],
