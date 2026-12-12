@@ -4,7 +4,7 @@
 
 The codex is a structured corpus of cross-domain operator wisdom across product, PMM, GTM, AI-native, design, engineering, leadership, sales, growth, research, and founder craft. Every claim traces back to its primary source. Insights carry mechanism, conditions, evidence, signals, counter-evidence, and cross-references.
 
-Counts: 1427 insights · 579 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 364 tier-A claims.
+Counts: 1431 insights · 582 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 364 tier-A claims.
 
 ## Index
 
@@ -26,11 +26,11 @@ Counts: 1427 insights · 579 operators · 46 synthesis patterns · 11 contradict
 
 Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged with one or more domains.
 
-- [ai-native](https://abcodex.iamkesava.com/d/ai-native/) — 539 insights
+- [ai-native](https://abcodex.iamkesava.com/d/ai-native/) — 542 insights
 - [pmm](https://abcodex.iamkesava.com/d/pmm/) — 489 insights
-- [engineering](https://abcodex.iamkesava.com/d/engineering/) — 262 insights
+- [engineering](https://abcodex.iamkesava.com/d/engineering/) — 264 insights
 - [growth-demand](https://abcodex.iamkesava.com/d/growth-demand/) — 204 insights
-- [gtm](https://abcodex.iamkesava.com/d/gtm/) — 182 insights
+- [gtm](https://abcodex.iamkesava.com/d/gtm/) — 183 insights
 - [leadership](https://abcodex.iamkesava.com/d/leadership/) — 162 insights
 - [marketing](https://abcodex.iamkesava.com/d/marketing/) — 161 insights
 - [founder-operator](https://abcodex.iamkesava.com/d/founder-operator/) — 128 insights
@@ -98,6 +98,7 @@ Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged wit
 - [aeo-seo](https://abcodex.iamkesava.com/d/aeo-seo/) — 1 insight
 - [tech-seo](https://abcodex.iamkesava.com/d/tech-seo/) — 1 insight
 - [game-design](https://abcodex.iamkesava.com/d/game-design/) — 1 insight
+- [outbound](https://abcodex.iamkesava.com/d/outbound/) — 1 insight
 - [customer-marketing](https://abcodex.iamkesava.com/d/customer-marketing/) — 1 insight
 - [growth-and-demand](https://abcodex.iamkesava.com/d/growth-and-demand/) — 1 insight
 - [game-dev](https://abcodex.iamkesava.com/d/game-dev/) — 1 insight
@@ -111,6 +112,7 @@ Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged wit
 - [ai-native-systems-and-products](https://abcodex.iamkesava.com/d/ai-native-systems-and-products/) — 1 insight
 - [mobile](https://abcodex.iamkesava.com/d/mobile/) — 1 insight
 - [platform-economics](https://abcodex.iamkesava.com/d/platform-economics/) — 1 insight
+- [professional-services](https://abcodex.iamkesava.com/d/professional-services/) — 1 insight
 - [humanizing-ai](https://abcodex.iamkesava.com/d/humanizing-ai/) — 1 insight
 - [competitive-positioning](https://abcodex.iamkesava.com/d/competitive-positioning/) — 1 insight
 - [founder](https://abcodex.iamkesava.com/d/founder/) — 1 insight
@@ -160,4 +162,4 @@ Every page emits Schema.org @graph: Article + BreadcrumbList + FAQPage + Speakab
 
 - [GitHub repository](https://github.com/k3sava/abcodex): MIT licensed. Insights are open source; raw sources retain original copyright.
 
-Last updated: 2026-12-11.
+Last updated: 2026-12-12.

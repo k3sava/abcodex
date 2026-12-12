@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-12. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1427 insight cards
-- 579 operator profiles
+- 1431 insight cards
+- 582 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -378,7 +378,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (965)
+### Tier B (969)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -558,6 +558,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [`ins_cornell-cot-latency-workaround`](insights/ins_cornell-cot-latency-workaround.md) — Showing chain-of-thought steps in AI UX is a workaround for slow models, not a feature worth building into fast products _(Alex Cornell)_
 - [`ins_cornell-fixed-structure-dynamic-content`](insights/ins_cornell-fixed-structure-dynamic-content.md) — Generative UI works reliably when structure is fixed by designers and only content varies dynamically _(Alex Cornell)_
 - [`ins_couch-to-5k-for-ai-start-not-depth`](insights/ins_couch-to-5k-for-ai-start-not-depth.md) — The block to AI adoption is the start, not the depth, design 30-day ladders, not deep-dive bootcamps _(Hilary Gridley)_
+- [`ins_crawford-channel-responds-beats-active`](insights/ins_crawford-channel-responds-beats-active.md) — Whether a Buyer Responds to Others Predicts Channel Fit Better Than Whether They Post _(Jordan Crawford)_
 - [`ins_crawlability-shapes-everything`](insights/ins_crawlability-shapes-everything.md) — In the AI-search era, crawlability shapes everything _(Aleyda Solis)_
 - [`ins_crawshaw-open-source-agent-skin`](insights/ins_crawshaw-open-source-agent-skin.md) — Open-source devtools hold a structural advantage in the agent era because source code becomes the personalization layer _(David Crawshaw)_
 - [`ins_creative-is-the-spike`](insights/ins_creative-is-the-spike.md) — Media buying is the setter; creative is the hitter, the score comes from creative _(Andrew Faris)_
@@ -1040,6 +1041,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [`ins_shruti-vashi-pmm-must-balance-strategy-and-execution`](insights/ins_shruti-vashi-pmm-must-balance-strategy-and-execution.md) — PMM must balance strategy and execution, not choose one. _(Shruti Vashi)_
 - [`ins_shubham-shrivastava-ghost-hiring-and-unfair-pay`](insights/ins_shubham-shrivastava-ghost-hiring-and-unfair-pay.md) — Companies preach inclusion and mental health while ghosting candidates and offering salaries that can't cover rent. _(SHUBHAM SHRIVASTAVA)_
 - [`ins_sid-bharath-extracting-podcast-knowledge-into-agent-skills`](insights/ins_sid-bharath-extracting-podcast-knowledge-into-agent-skills.md) — Podcast transcripts can be turned into reusable AI agent skills for practical work. _(Sid Bharath)_
+- [`ins_siegel-hourly-billing-ai-break`](insights/ins_siegel-hourly-billing-ai-break.md) — Hourly Billing Breaks When AI Halves Delivery Time, Forcing a Revenue Trade-Off _(Eddie Siegel)_
 - [`ins_simon-formal-pricing-process`](insights/ins_simon-formal-pricing-process.md) — Pricing needs a four-phase process and a named owner, strategy, analysis, decision, implementation _(Hermann Simon)_
 - [`ins_simon-premium-price-champion`](insights/ins_simon-premium-price-champion.md) — Premium pricing is sustained by continuous innovation, brand investment, and discipline, not by raising the price _(Hermann Simon)_
 - [`ins_simons-cheap-building-shifts-pm-value`](insights/ins_simons-cheap-building-shifts-pm-value.md) — Cheap building removes the old rationing system that made PM gatekeeping valuable _(Eric Simons)_
@@ -1144,6 +1146,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-curator-loop-compounding-factory`](insights/ins_tunguz-curator-loop-compounding-factory.md) — AI software factories only compound over time when a curator loop reads execution traces and rewrites the context and specs for the next run _(Tom Tunguz)_
 - [`ins_tunguz-custom-silicon-cost-moat`](insights/ins_tunguz-custom-silicon-cost-moat.md) — Custom silicon creates a 3.8x AI serving cost advantage while frontier intelligence scores converge _(Tom Tunguz)_
 - [`ins_tunguz-decision-model-bifurcation`](insights/ins_tunguz-decision-model-bifurcation.md) — Once an AI system is hardened and repeats at scale, specialized decision models replace frontier models at a fraction of the cost and higher accuracy _(Tom Tunguz)_
+- [`ins_tunguz-effort-scaling-provider-divergence`](insights/ins_tunguz-effort-scaling-provider-divergence.md) — Model Size Beats Thinking Effort. Vendors Convert Extra Thinking at Very Different Rates _(Tom Tunguz)_
 - [`ins_tunguz-english-as-software-grammar`](insights/ins_tunguz-english-as-software-grammar.md) — AI converts English into a universal interface for grammar-heavy software _(Tomasz Tunguz)_
 - [`ins_tunguz-english-universal-interface`](insights/ins_tunguz-english-universal-interface.md) — AI agents turn English into a universal interface for complex software _(Tomasz Tunguz)_
 - [`ins_tunguz-eq-human-differentiator`](insights/ins_tunguz-eq-human-differentiator.md) — When AI levels operational competence, character and how a person shows up replace competence as the primary differentiator _(Tom Tunguz)_
@@ -1254,6 +1257,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-confirmation-fatigue-agent-approval`](insights/ins_willison-confirmation-fatigue-agent-approval.md) — Repetitive per-action approval causes humans to approve harmful agent commands at far higher rates than automated classifiers block them _(Simon Willison)_
 - [`ins_willison-cost-per-task-reasoning-metric`](insights/ins_willison-cost-per-task-reasoning-metric.md) — Cost-per-task is the correct unit for comparing AI reasoning models, not price-per-token _(Simon Willison)_
 - [`ins_willison-cross-model-review`](insights/ins_willison-cross-model-review.md) — Having a competing AI model review another model's work finds significant bugs that same-model or same-provider review misses _(Simon Willison)_
+- [`ins_willison-datasette-local-llm-offline`](insights/ins_willison-datasette-local-llm-offline.md) — Embedding a Local LLM Server in a Data Tool Enables Fully Offline AI Analysis _(Simon Willison)_
 - [`ins_willison-decision-model-opacity`](insights/ins_willison-decision-model-opacity.md) — Decision models that output typed numbers instead of text remove the reasoning trace, making decisions fast and cheap but unexplainable _(Simon Willison)_
 - [`ins_willison-deep-blue-engineer-ennui`](insights/ins_willison-deep-blue-engineer-ennui.md) — Software engineers working with capable coding agents report AI-induced ennui called Deep Blue _(Simon Willison)_
 - [`ins_willison-defensive-security-export-controls`](insights/ins_willison-defensive-security-export-controls.md) — AI export controls that prohibit bug-fixing harm defenders more than attackers because only defenders need that capability in their workflow _(Simon Willison)_
@@ -1634,6 +1638,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [Drew Johnston](operators/drew-johnston/README.md)
 - [Dyutismita Das](operators/dyutismita-das/README.md)
 - [Eddie Shleyner](operators/eddie-shleyner/README.md)
+- [Eddie Siegel](operators/eddie-siegel/README.md)
 - [Elad Gil](operators/elad-gil/README.md)
 - [Elena Ostanina](operators/elena-ostanina/README.md)
 - [Elena Verna](operators/elena-verna/README.md)
@@ -1692,6 +1697,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [Hira Saeed](operators/hira-saeed/README.md)
 - [Hiten Shah](operators/hiten-shah/README.md)
 - [Holly Allen](operators/holly-allen/README.md)
+- [Hugh Wimberly](operators/hugh-wimberly/README.md)
 - [Ian Buchanan](operators/ian-buchanan/README.md)
 - [Ilya Azovtsev](operators/ilya-azovtsev/README.md)
 - [Ipsita Dhar](operators/ipsita-dhar/README.md)
@@ -1736,6 +1742,7 @@ _Generated 2026-12-11. Auto-built from frontmatter — do not edit by hand._
 - [Jonathan Jaffe](operators/jonathan-jaffe/README.md)
 - [Jonathan Pipek](operators/jonathan-pipek/README.md)
 - [Jonathan Stark](operators/jonathan-stark/README.md)
+- [Jordan Crawford](operators/jordan-crawford/README.md)
 - [Joseph Kim](operators/joseph-kim/README.md)
 - [Josh Braun](operators/josh-braun/README.md)
 - [Josh Miller](operators/josh-miller/README.md)
