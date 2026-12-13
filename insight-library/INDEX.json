@@ -1,34 +1,31 @@
 {
-  "generated_at": "2026-12-12T01:49:07.302Z",
+  "generated_at": "2026-12-13T01:46:39.775Z",
   "counts": {
-    "insights": 1431,
-    "operators": 582,
+    "insights": 1434,
+    "operators": 583,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 195
+    "daily": 196
   },
   "latest_daily": {
-    "path": "daily/2026-12-12.md",
-    "date": "2026-12-12",
-    "title": "Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators",
-    "summary": "Four cards, two new operators. Simon Willison shows how a datasette plugin runs a local llama-server subprocess to redirect API calls from cloud endpoints to on-device inference. The full analysis pipeline works offline once models are installed. Eddie Siegel (Ode) and Hugh Wimberly articulate the billing model trap: AI agents that halve delivery time halve revenue on hourly engagements unless firms find twice the work or switch to outcome pricing. Jordan Crawford draws a hard line between posting activity and reply behavior as channel signals. 73% of a sample commented on LinkedIn vs 33% replying on X, making response history a stronger predictor of outreach fit than publish frequency. Tom Tunguz benchmarks effort scaling across providers and finds architecture is the binding constraint: a local model activating only 3B parameters per token stays flat as effort rises, while cloud frontier models convert extra thinking at 2.5-5 benchmark points per step.",
+    "path": "daily/2026-12-13.md",
+    "date": "2026-12-13",
+    "title": "Three-tier AI harness economics, AI CTR on content vs. nav pages, and creator cohort measurement: three cards, one new operator",
+    "summary": "Three cards, one new operator. Tom Tunguz shows how a dedicated routing classifier makes the third tier of a local-plus-frontier harness free to call, shifting 70-80% of work off cloud by decomposing tasks before they reach a paying API. Kevin Indig publishes six months of AI click data showing AI CTR on content pages beats regular Search CTR by 48% once navigational pages are stripped, with mobile driving two-thirds of AI clicks at 3.8 times the desktop rate. Kristin Fracchia (Gamma) argues that creator marketing cannot be managed at the post or creator level because a 900x view spread in a single month is normal, and the only ROI signal is monthly campaign cohorts measured by paying subscribers.",
     "sources": [
-      "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "https://edge.blueprintgtm.com/p/channel-picker-where-your-buyers",
-      "https://tomtunguz.com/state-of-the-art-on-your-laptop/"
+      "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+      "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+      "https://www.growthunhinged.com/p/gamma-creator-playbook"
     ],
     "insights_added": [
-      "ins_willison-datasette-local-llm-offline",
-      "ins_siegel-hourly-billing-ai-break",
-      "ins_crawford-channel-responds-beats-active",
-      "ins_tunguz-effort-scaling-provider-divergence"
+      "ins_tunguz-three-tier-ai-harness",
+      "ins_indig-ai-ctr-mobile-content",
+      "ins_fracchia-creator-cohort-measurement"
     ],
     "operators_added": [
-      "eddie-siegel",
-      "jordan-crawford"
+      "kristin-fracchia"
     ],
     "patterns_added": [],
     "playbooks_added": [],
@@ -10483,6 +10480,36 @@
       "title": "Sort the roadmap into four buckets, Brilliant Basics, Bread-and-Butter, Big Bets, Breaking Bad"
     },
     {
+      "path": "insights/ins_fracchia-creator-cohort-measurement.md",
+      "id": "ins_fracchia-creator-cohort-measurement",
+      "operator": "Kristin Fracchia",
+      "operator_role": "President, Self-Serve Business, Gamma",
+      "co_operators": [],
+      "source_url": "https://www.growthunhinged.com/p/gamma-creator-playbook",
+      "source_type": "essay",
+      "source_title": "Creator Marketing Playbook: How Gamma Drives 1 in 3 Signups",
+      "source_date": "2026-12-09",
+      "captured_date": "2026-12-13",
+      "domain": [
+        "pmm",
+        "growth-demand"
+      ],
+      "lifecycle": [
+        "growth-loops",
+        "measurement-experimentation"
+      ],
+      "maturity": "applied",
+      "artifact_class": "playbook",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_kyle-poyar-ai-discovery-signup-channel",
+        "ins_kyle-poyar-ai-recommendation-share"
+      ],
+      "raw_ref": "",
+      "title": "Track creator marketing by monthly campaign cohorts measured in paying subscribers, not by individual post views or creator-level metrics"
+    },
+    {
       "path": "insights/ins_friction-as-feature.md",
       "id": "ins_friction-as-feature",
       "operator": "Amole Naik",
@@ -13632,6 +13659,38 @@
       ],
       "raw_ref": "",
       "title": "AI automation redistributes where marketing effort goes rather than reducing total effort"
+    },
+    {
+      "path": "insights/ins_indig-ai-ctr-mobile-content.md",
+      "id": "ins_indig-ai-ctr-mobile-content",
+      "operator": "Kevin Indig",
+      "operator_role": "Founder, Growth Memo; former VP SEO at Shopify",
+      "co_operators": [],
+      "source_url": "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+      "source_type": "research",
+      "source_title": "Everything we ever wanted to know about AI Clicks on Google",
+      "source_date": "2026-12-07",
+      "captured_date": "2026-12-13",
+      "domain": [
+        "aeo",
+        "seo",
+        "growth-demand"
+      ],
+      "lifecycle": [
+        "aeo",
+        "measurement-experimentation"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-ai-search-attribution-gap",
+        "ins_indig-ai-mode-commercial-shift",
+        "ins_indig-algorithm-visibility-rental"
+      ],
+      "raw_ref": "",
+      "title": "AI CTR on content pages beats regular Search CTR by 48%, while mobile drives two-thirds of AI clicks at 3.8 times the desktop rate"
     },
     {
       "path": "insights/ins_indig-ai-direct-traffic-unverifiable.md",
@@ -35146,6 +35205,38 @@
       "title": "Thin wrappers around AI models die when the base model absorbs their defining feature"
     },
     {
+      "path": "insights/ins_tunguz-three-tier-ai-harness.md",
+      "id": "ins_tunguz-three-tier-ai-harness",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+      "source_type": "essay",
+      "source_title": "The Neapolitan AI Harness",
+      "source_date": "2026-12-08",
+      "captured_date": "2026-12-13",
+      "domain": [
+        "ai-native",
+        "engineering",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-minimill-local-routing",
+        "ins_tunguz-harness-three-disciplines",
+        "ins_tunguz-effort-scaling-provider-divergence"
+      ],
+      "raw_ref": "",
+      "title": "A three-tier AI harness with a dedicated classifier shifts 70-80% of agent work off cloud at near-zero routing cost"
+    },
+    {
       "path": "insights/ins_tunguz-three-waves-ai-consumption.md",
       "id": "ins_tunguz-three-waves-ai-consumption",
       "operator": "Tom Tunguz",
@@ -46605,6 +46696,24 @@
       "title": "Kristen (Kris) Hicks"
     },
     {
+      "path": "operators/kristin-fracchia/README.md",
+      "name": "Kristin Fracchia",
+      "slug": "kristin-fracchia",
+      "roles": [
+        "President, Self-Serve Business, Gamma"
+      ],
+      "domains_active": [
+        "pmm",
+        "growth-demand",
+        "founder-operator"
+      ],
+      "captured_first": "2026-12-13",
+      "external": {
+        "newsletter": "https://www.growthunhinged.com/p/gamma-creator-playbook"
+      },
+      "title": "Kristin Fracchia"
+    },
+    {
       "path": "operators/krithika-shankarraman/README.md",
       "name": "Krithika Shankarraman",
       "slug": "krithika-shankarraman",
@@ -57299,6 +57408,28 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-13.md",
+      "date": "2026-12-13",
+      "title": "Three-tier AI harness economics, AI CTR on content vs. nav pages, and creator cohort measurement: three cards, one new operator",
+      "summary": "Three cards, one new operator. Tom Tunguz shows how a dedicated routing classifier makes the third tier of a local-plus-frontier harness free to call, shifting 70-80% of work off cloud by decomposing tasks before they reach a paying API. Kevin Indig publishes six months of AI click data showing AI CTR on content pages beats regular Search CTR by 48% once navigational pages are stripped, with mobile driving two-thirds of AI clicks at 3.8 times the desktop rate. Kristin Fracchia (Gamma) argues that creator marketing cannot be managed at the post or creator level because a 900x view spread in a single month is normal, and the only ROI signal is monthly campaign cohorts measured by paying subscribers.",
+      "sources": [
+        "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+        "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
+        "https://www.growthunhinged.com/p/gamma-creator-playbook"
+      ],
+      "insights_added": [
+        "ins_tunguz-three-tier-ai-harness",
+        "ins_indig-ai-ctr-mobile-content",
+        "ins_fracchia-creator-cohort-measurement"
+      ],
+      "operators_added": [
+        "kristin-fracchia"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-12.md",
       "date": "2026-12-12",

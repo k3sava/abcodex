@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:49:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:46:42 GMT</lastBuildDate>
+    <item>
+      <title>Three-tier AI harness economics, AI CTR on content vs. nav pages, and creator cohort measurement: three cards, one new operator</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-13/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-13/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Three cards, one new operator. Tom Tunguz shows how a dedicated routing classifier makes the third tier of a local-plus-frontier harness free to call, shifting 70-80% of work off cloud by decomposing tasks before they reach a paying API. Kevin Indig publishes six months of AI click data showing AI CTR on content pages beats regular Search CTR by 48% once navigational pages are stripped, with mobile driving two-thirds of AI clicks at 3.8 times the desktop rate. Kristin Fracchia (Gamma) argues that creator marketing cannot be managed at the post or creator level because a 900x view spread in a single month is normal, and the only ROI signal is monthly campaign cohorts measured by paying subscribers.</description>
+    </item>
     <item>
       <title>Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-12/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-14/</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
       <description>Five cards, four new operators. Dan Shipper delivers the mechanism at the center of Every&apos;s annual thesis conference: generation is now cheap, so ranking and perspective become the scarce skills. Four operators attending the same conference converge on adjacent answers about what that means for work, hiring, product design, and creative expression.</description>
-    </item>
-    <item>
-      <title>AI value chain economics and the two optimization myths</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-13/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-13/</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards, three operators. Tom Tunguz publishes two back-to-back posts mapping where AI gross profit actually lives and what Jensen Huang&apos;s resignation means for AI capital flows. Kevin Indig and Antoine van der Lee independently surface the same pattern: a common optimization assumption that measurement disproves.</description>
     </item>
   </channel>
 </rss>

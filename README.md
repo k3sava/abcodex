@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-12 · 4 insights · 2 operators
+### Latest · 2026-12-13 · 3 insights · 1 operator
 
-**Local LLM offline pipelines, hourly billing collapse under AI, channel response vs. activity, and effort-scaling divergence: four cards, two new operators.** Four cards, two new operators. Simon Willison shows how a datasette plugin runs a local llama-server subprocess to redirect API calls from cloud endpoints to on-device inference. The full analysis pipeline works offline once models are installed. Eddie Siegel (Ode) and Hugh Wimberly articulate the billing model trap: AI agents that halve delivery time halve revenue on hourly engagements unless firms find twice the work or switch to outcome pricing. Jordan Crawford draws a hard line between posting activity and reply behavior as channel signals. 73% of a sample commented on LinkedIn vs 33% replying on X, making response history a stronger predictor of outreach fit than publish frequency. Tom Tunguz benchmarks effort scaling across providers and finds architecture is the binding constraint: a local model activating only 3B parameters per token stays flat as effort rises, while cloud frontier models convert extra thinking at 2.5-5 benchmark points per step.
+**Three-tier AI harness economics, AI CTR on content vs. nav pages, and creator cohort measurement: three cards, one new operator.** Three cards, one new operator. Tom Tunguz shows how a dedicated routing classifier makes the third tier of a local-plus-frontier harness free to call, shifting 70-80% of work off cloud by decomposing tasks before they reach a paying API. Kevin Indig publishes six months of AI click data showing AI CTR on content pages beats regular Search CTR by 48% once navigational pages are stripped, with mobile driving two-thirds of AI clicks at 3.8 times the desktop rate. Kristin Fracchia (Gamma) argues that creator marketing cannot be managed at the post or creator level because a 900x view spread in a single month is normal, and the only ROI signal is monthly campaign cohorts measured by paying subscribers.
 
-[Read what landed →](insight-library/daily/2026-12-12.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-13.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,8 +15,8 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1431** insight cards
-- **582** operator profiles
+- **1434** insight cards
+- **583** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
 - **28** methodology playbooks
@@ -33,7 +33,7 @@ The site at [abcodex.iamkesava.com](https://abcodex.iamkesava.com/) gives you se
 |------|---------------|
 | [Home](https://abcodex.iamkesava.com/) | Tier A claims and a domain index |
 | [Map](https://abcodex.iamkesava.com/#/map) | Visual graph: operators outside, domains in the middle, insights orbiting between |
-| [Operators](https://abcodex.iamkesava.com/#/operators) | All 582 profiles, sorted by card count |
+| [Operators](https://abcodex.iamkesava.com/#/operators) | All 583 profiles, sorted by card count |
 | [Patterns](https://abcodex.iamkesava.com/#/patterns) | Where 3+ operators converge on the same claim |
 | [Browse](https://abcodex.iamkesava.com/#/browse) | Filter by tier or domain, sort by date / operator / tier |
 | [Timeline](https://abcodex.iamkesava.com/#/timeline) | Newest captures first |
