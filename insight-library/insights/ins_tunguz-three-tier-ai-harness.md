@@ -50,5 +50,5 @@ The June 2026 two-tier minimill experiment (see `ins_tunguz-minimill-local-routi
 
 ## Cross-references
 - `ins_tunguz-minimill-local-routing`: earlier two-tier version of the same local-routing idea (June 2026)
-- `ins_tunguz-harness-three-disciplines`: the broader strategic case that harness mastery, not model access, is the competitive moat (June 2026)
+- `ins_tunguz-harness-three-disciplines`: the broader argument that harness mastery, not model access, is the competitive moat (June 2026)
 - `ins_tunguz-effort-scaling-provider-divergence`: the companion Dec 11 card on model size vs. effort scaling
