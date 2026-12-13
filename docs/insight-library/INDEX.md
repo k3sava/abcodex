@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-12. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-13. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1431 insight cards
-- 582 operator profiles
+- 1434 insight cards
+- 583 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -378,7 +378,7 @@ _Generated 2026-12-12. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (969)
+### Tier B (972)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -637,6 +637,7 @@ _Generated 2026-12-12. Auto-built from frontmatter — do not edit by hand._
 - [`ins_focus-ultimate-competitive-advantage-today`](insights/ins_focus-ultimate-competitive-advantage-today.md) — If Focus is the ultimate competitive advantage, today we're doubling down on it _(Vengat Krishnaraj)_
 - [`ins_fortune-cookie-principle`](insights/ins_fortune-cookie-principle.md) — Product + Meaning = Brand. Product − Meaning = Commodity. _(Bernadette Jiwa)_
 - [`ins_four-bb-prioritization`](insights/ins_four-bb-prioritization.md) — Sort the roadmap into four buckets, Brilliant Basics, Bread-and-Butter, Big Bets, Breaking Bad _(Anuj Rathi)_
+- [`ins_fracchia-creator-cohort-measurement`](insights/ins_fracchia-creator-cohort-measurement.md) — Track creator marketing by monthly campaign cohorts measured in paying subscribers, not by individual post views or creator-level metrics _(Kristin Fracchia)_
 - [`ins_fried-ai-timeline-compression`](insights/ins_fried-ai-timeline-compression.md) — AI compresses software timelines roughly 10x, requiring revision of scoping disciplines built for the old economics _(Jason Fried)_
 - [`ins_fried-pricing-determines-disruption-risk`](insights/ins_fried-pricing-determines-disruption-risk.md) — SaaS pricing determines AI replacement risk: high-price tools face customer build-or-buy tipping points that low-price tools do not _(Jason Fried)_
 - [`ins_fried-prototype-replaces-pitch`](insights/ins_fried-prototype-replaces-pitch.md) — When exploration costs near zero, working prototypes replace written pitches as the primary filter for product ideas _(Jason Fried)_
@@ -704,6 +705,7 @@ _Generated 2026-12-12. Auto-built from frontmatter — do not edit by hand._
 - [`ins_icp-account-not-persona`](insights/ins_icp-account-not-persona.md) — An ICP isn't a buyer persona, it's an account-level definition that must be operationalized in CRM and product roadmap _(TK Kader)_
 - [`ins_indig-aggregator-chatgpt-citation-gap`](insights/ins_indig-aggregator-chatgpt-citation-gap.md) — Aggregators hold 76% of Google's SEO visibility but only 38% of ChatGPT's citation pool, requiring separate authority-building strategies for each surface _(Kevin Indig)_
 - [`ins_indig-ai-automation-sorts-not-deletes`](insights/ins_indig-ai-automation-sorts-not-deletes.md) — AI automation redistributes where marketing effort goes rather than reducing total effort _(Kevin Indig)_
+- [`ins_indig-ai-ctr-mobile-content`](insights/ins_indig-ai-ctr-mobile-content.md) — AI CTR on content pages beats regular Search CTR by 48%, while mobile drives two-thirds of AI clicks at 3.8 times the desktop rate _(Kevin Indig)_
 - [`ins_indig-ai-direct-traffic-unverifiable`](insights/ins_indig-ai-direct-traffic-unverifiable.md) — GA4 correlation analysis cannot isolate AI search's contribution to Direct traffic growth because bot inflation swamps any genuine signal _(Kevin Indig)_
 - [`ins_indig-ai-hours-invisible-marketing`](insights/ins_indig-ai-hours-invisible-marketing.md) — AI tool maintenance in marketing teams creates invisible overhead that the official hours count does not capture, making net productivity gains structurally smaller than they appear _(Kevin Indig)_
 - [`ins_indig-ai-mode-commercial-shift`](insights/ins_indig-ai-mode-commercial-shift.md) — AI Mode cut publisher mentions nearly in half while tripling major retailer mentions, revealing a structural bias toward commercial endpoints _(Kevin Indig)_
@@ -1189,6 +1191,7 @@ _Generated 2026-12-12. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-sota-buyer-distribution`](insights/ins_tunguz-sota-buyer-distribution.md) — Enterprise AI workloads run overwhelmingly on non-frontier models because buyers optimize for price-over-performance, not benchmark scores _(Tomasz Tunguz)_
 - [`ins_tunguz-systems-over-code`](insights/ins_tunguz-systems-over-code.md) — AI shifted the engineer's core task from writing correct code to designing feedback loops that let AI write correct code at scale _(Tom Tunguz)_
 - [`ins_tunguz-thin-wrapper-feature-absorption`](insights/ins_tunguz-thin-wrapper-feature-absorption.md) — Thin wrappers around AI models die when the base model absorbs their defining feature _(Tom Tunguz)_
+- [`ins_tunguz-three-tier-ai-harness`](insights/ins_tunguz-three-tier-ai-harness.md) — A three-tier AI harness with a dedicated classifier shifts 70-80% of agent work off cloud at near-zero routing cost _(Tom Tunguz)_
 - [`ins_tunguz-token-import-threshold`](insights/ins_tunguz-token-import-threshold.md) — US domestic token production becomes insufficient when demand growth exceeds roughly 2.5x annually, with net imports beginning between 2028 and 2030 _(Tom Tunguz)_
 - [`ins_tunguz-tokens-compound-not-deflate`](insights/ins_tunguz-tokens-compound-not-deflate.md) — Token prices fell 43% and volume grew 11.1x. AI spend is compounding like copper, not deflating like lightbulbs. _(Tom Tunguz)_
 - [`ins_tunguz-ttt-per-user-model`](insights/ins_tunguz-ttt-per-user-model.md) — Test-time training makes per-user AI model variants viable only when personalization returns exceed per-user compute cost _(Tomasz Tunguz)_
@@ -1773,6 +1776,7 @@ _Generated 2026-12-12. Auto-built from frontmatter — do not edit by hand._
 - [Kieran Flanagan](operators/kieran-flanagan/README.md)
 - [Krishnam Malpani](operators/krishnam-malpani/README.md)
 - [Kristen (Kris) Hicks](operators/kristen-kris-hicks/README.md)
+- [Kristin Fracchia](operators/kristin-fracchia/README.md)
 - [Krithika Shankarraman](operators/krithika-shankarraman/README.md)
 - [Kubi Rich](operators/kubi-rich/README.md)
 - [Kushal Saini Kakkar](operators/kushal-saini-kakkar/README.md)
