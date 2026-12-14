@@ -37,6 +37,7 @@ Simon Willison's foundational contribution is the taxonomy of how professionals 
 
 - `ins_willison-agents-complexity-shift`, Coding agents shift the difficulty floor; only hard problems remain for the engineer [Tier B]
 - `ins_willison-engineering-core-is-direction`, Directing agents demands the same skill that made good engineers good [Tier B]
+- `ins_willison-agent-tool-self-describe`, Agent-facing CLI tools should use self-describing help text so agents can discover syntax on demand by running --help [Tier B]
 
 ## Sources captured
 - 2026-04-02, Lenny's Podcast, "Agentic engineering and the November inflection" (`raw/podcasts/simon-willison--agentic-engineering-november-inflection--2026-04-02.md`)
