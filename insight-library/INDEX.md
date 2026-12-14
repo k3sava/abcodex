@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-13. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1434 insight cards
-- 583 operator profiles
+- 1438 insight cards
+- 584 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -378,7 +378,7 @@ _Generated 2026-12-13. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (972)
+### Tier B (976)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -915,6 +915,7 @@ _Generated 2026-12-13. Auto-built from frontmatter — do not edit by hand._
 - [`ins_pachocki-defensive-ai-rationale`](insights/ins_pachocki-defensive-ai-rationale.md) — The strongest rationale for accelerating AI capability development is building defensive systems capable of detecting and countering threats from other advanced AI _(Jakub Pachocki)_
 - [`ins_pain-solution-proof-interleaved-pitch`](insights/ins_pain-solution-proof-interleaved-pitch.md) — Pitch a vision as pain → solution → proof, interleaved per beat, not three sequential acts _(Mihika Kapoor)_
 - [`ins_parag-pathak-leadership-philosophy-clarity-purpose`](insights/ins_parag-pathak-leadership-philosophy-clarity-purpose.md) — Leadership philosophy: surround yourself with exceptional people, stay close to customer problems, lead with clarity and conviction _(Parag Pathak)_
+- [`ins_patton-ai-amplifies-weak-culture`](insights/ins_patton-ai-amplifies-weak-culture.md) — AI amplifies existing team practices; teams with weak product discipline execute bad decisions faster _(Jeff Patton)_
 - [`ins_pavithra-krishnaswamy-pay-it-forward-pmm-job-hunt`](insights/ins_pavithra-krishnaswamy-pay-it-forward-pmm-job-hunt.md) — PMMs should pay it forward by offering 1:1 support during job hunts _(Pavithra Krishnaswamy)_
 - [`ins_pavithra-krishnaswamy-sisyphean-pmm-journey`](insights/ins_pavithra-krishnaswamy-sisyphean-pmm-journey.md) — Nobody chose product marketing, it chooses you _(Pavithra Krishnaswamy)_
 - [`ins_pawel-huryn-task-driven-skill-minimalism`](insights/ins_pawel-huryn-task-driven-skill-minimalism.md) — Start with no AI skills installed and add one only when a real task forces it _(Pawel Huryn)_
@@ -1242,6 +1243,7 @@ _Generated 2026-12-13. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-agent-dri-accountability`](insights/ins_willison-agent-dri-accountability.md) — AI agents cannot hold the DRI role because accountability requires the capacity to own consequences, which machines lack _(Simon Willison)_
 - [`ins_willison-agent-driven-ml-model-conversion`](insights/ins_willison-agent-driven-ml-model-conversion.md) — An AI coding agent can convert a production ML model across frameworks and deploy it to the browser without specialist knowledge _(Simon Willison)_
 - [`ins_willison-agent-research-spend-surge`](insights/ins_willison-agent-research-spend-surge.md) — OpenAI researchers increased AI tool spending from near zero to roughly $600 per day in six months after internal access to a more capable model _(Simon Willison)_
+- [`ins_willison-agent-tool-self-describe`](insights/ins_willison-agent-tool-self-describe.md) — Design agent tools so agents can learn syntax from help text, not from pre-loaded documentation _(Simon Willison)_
 - [`ins_willison-agentic-coding-tripled-github`](insights/ins_willison-agentic-coding-tripled-github.md) — GitHub's 2026 volume stats are a signal of agent adoption intensity, not human developer headcount _(Simon Willison)_
 - [`ins_willison-agentic-cost-removes-discipline`](insights/ins_willison-agentic-cost-removes-discipline.md) — Agentic coding removes the time-cost filter that once kept poor architecture decisions out _(Simon Willison)_
 - [`ins_willison-agents-complexity-shift`](insights/ins_willison-agents-complexity-shift.md) — Coding agents shift the difficulty floor upward, leaving only the hard problems for human engineers _(Simon Willison)_
@@ -1323,6 +1325,8 @@ _Generated 2026-12-13. Auto-built from frontmatter — do not edit by hand._
 - [`ins_yael-davidowitz-pmm-shifts-consolidation-elevation`](insights/ins_yael-davidowitz-pmm-shifts-consolidation-elevation.md) — Product marketing is being elevated while in-house roles contract. _(Yael Davidowitz)_
 - [`ins_yan-eval-attention-bottleneck`](insights/ins_yan-eval-attention-bottleneck.md) — Token cost per eval task is the wrong efficiency metric because human review time, not compute, constrains how fast evals improve _(Eugene Yan)_
 - [`ins_yan-eval-grader-errors-persist`](insights/ins_yan-eval-grader-errors-persist.md) — Grader errors outlast model errors in LLM evals, making grader quality the binding constraint on eval accuracy _(Eugene Yan)_
+- [`ins_yan-eval-infra-confounder`](insights/ins_yan-eval-infra-confounder.md) — Benchmark CPU and memory limits cost points independent of model capability, making infra settings a hidden variable in model comparisons _(Eugene Yan)_
+- [`ins_yan-eval-scope-penalty`](insights/ins_yan-eval-scope-penalty.md) — Task-scoped evals penalize models that do extra helpful work, making careful models appear less capable _(Eugene Yan)_
 - [`ins_yan-pass-k-reliability-metric`](insights/ins_yan-pass-k-reliability-metric.md) — Average pass rate hides production reliability; measuring pass-at-k reveals whether a model can run unsupervised _(Eugene Yan)_
 - [`ins_yasser-elsaid-b2b-thick-wrapper-defensibility`](insights/ins_yasser-elsaid-b2b-thick-wrapper-defensibility.md) — B2B AI tools benefit from being 'thick wrappers'. _(Yasser Elsaid)_
 - [`ins_yegge-harness-model-coupling`](insights/ins_yegge-harness-model-coupling.md) — Agent harnesses break when the underlying model upgrades _(Steve Yegge)_
@@ -1732,6 +1736,7 @@ _Generated 2026-12-13. Auto-built from frontmatter — do not edit by hand._
 - [Jay Acunzo](operators/jay-acunzo/README.md)
 - [Jedd Talbot](operators/jedd-talbot/README.md)
 - [Jeetu Patel](operators/jeetu-patel/README.md)
+- [Jeff Patton](operators/jeff-patton/README.md)
 - [Jenny Wen](operators/jenny-wen/README.md)
 - [Jessica Fain](operators/jessica-fain/README.md)
 - [Jill Konrath](operators/jill-konrath/README.md)

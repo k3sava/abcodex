@@ -1,28 +1,52 @@
 {
-  "generated_at": "2026-12-13T01:46:39.798Z",
+  "generated_at": "2026-12-14T01:45:49.334Z",
   "latest_daily": {
-    "path": "daily/2026-12-13.md",
-    "date": "2026-12-13",
-    "title": "Three-tier AI harness economics, AI CTR on content vs. nav pages, and creator cohort measurement: three cards, one new operator",
-    "summary": "Three cards, one new operator. Tom Tunguz shows how a dedicated routing classifier makes the third tier of a local-plus-frontier harness free to call, shifting 70-80% of work off cloud by decomposing tasks before they reach a paying API. Kevin Indig publishes six months of AI click data showing AI CTR on content pages beats regular Search CTR by 48% once navigational pages are stripped, with mobile driving two-thirds of AI clicks at 3.8 times the desktop rate. Kristin Fracchia (Gamma) argues that creator marketing cannot be managed at the post or creator level because a 900x view spread in a single month is normal, and the only ROI signal is monthly campaign cohorts measured by paying subscribers.",
+    "path": "daily/2026-12-14.md",
+    "date": "2026-12-14",
+    "title": "Eval scope penalty, infra confounders, AI amplifies weak culture, and agent tool self-description: four cards, one new operator",
+    "summary": "Four cards, one new operator. Eugene Yan identifies two hidden failure modes in LLM evaluation from NeurIPS 2026: evals that penalize models for doing helpful work outside the requested scope, and infrastructure constraints that account for roughly six benchmark points independent of model capability. Jeff Patton argues in a Lenny Rachitsky interview that AI amplifies existing team practice -- teams without product discipline execute bad decisions faster, not better -- and names \"dancing bearware\" as the category of AI features built for impressiveness rather than user value. Simon Willison shows how agent-facing CLI tools can be made self-describing via help text, so agents discover syntax on demand rather than needing documentation pre-loaded in context.",
     "sources": [
-      "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
-      "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know",
-      "https://www.growthunhinged.com/p/gamma-creator-playbook"
+      "https://eugeneyan.com/speaking/neurips-2026",
+      "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
     ],
     "insights_added": [
-      "ins_tunguz-three-tier-ai-harness",
-      "ins_indig-ai-ctr-mobile-content",
-      "ins_fracchia-creator-cohort-measurement"
+      "ins_yan-eval-scope-penalty",
+      "ins_yan-eval-infra-confounder",
+      "ins_patton-ai-amplifies-weak-culture",
+      "ins_willison-agent-tool-self-describe"
     ],
     "operators_added": [
-      "kristin-fracchia"
+      "jeff-patton"
     ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-14.md",
+      "date": "2026-12-14",
+      "title": "Eval scope penalty, infra confounders, AI amplifies weak culture, and agent tool self-description: four cards, one new operator",
+      "summary": "Four cards, one new operator. Eugene Yan identifies two hidden failure modes in LLM evaluation from NeurIPS 2026: evals that penalize models for doing helpful work outside the requested scope, and infrastructure constraints that account for roughly six benchmark points independent of model capability. Jeff Patton argues in a Lenny Rachitsky interview that AI amplifies existing team practice -- teams without product discipline execute bad decisions faster, not better -- and names \"dancing bearware\" as the category of AI features built for impressiveness rather than user value. Simon Willison shows how agent-facing CLI tools can be made self-describing via help text, so agents discover syntax on demand rather than needing documentation pre-loaded in context.",
+      "sources": [
+        "https://eugeneyan.com/speaking/neurips-2026",
+        "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+        "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      ],
+      "insights_added": [
+        "ins_yan-eval-scope-penalty",
+        "ins_yan-eval-infra-confounder",
+        "ins_patton-ai-amplifies-weak-culture",
+        "ins_willison-agent-tool-self-describe"
+      ],
+      "operators_added": [
+        "jeff-patton"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-13.md",
       "date": "2026-12-13",
@@ -601,32 +625,6 @@
       ],
       "operators_added": [
         "swaminathan-sivasubramanian"
-      ],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-14.md",
-      "date": "2026-11-14",
-      "title": "What stays human when generation is cheap",
-      "summary": "Five cards, four new operators. Dan Shipper delivers the mechanism at the center of Every's annual thesis conference: generation is now cheap, so ranking and perspective become the scarce skills. Four operators attending the same conference converge on adjacent answers about what that means for work, hiring, product design, and creative expression.",
-      "sources": [
-        "https://every.to/podcast/transcript-a-new-vision-for-human-work-after-automation",
-        "https://every.to/context-window/what-s-left-for-humans-after-automation"
-      ],
-      "insights_added": [
-        "ins_shipper-ranking-scarce-generation-cheap",
-        "ins_zhao-human-token-preference",
-        "ins_anderson-ambiguity-near-death-screen",
-        "ins_miller-ai-prompter-not-delegatee",
-        "ins_george-teaching-ai-raising-bar"
-      ],
-      "operators_added": [
-        "ivan-zhao",
-        "curtis-anderson",
-        "josh-miller",
-        "katy-george"
       ],
       "patterns_added": [],
       "playbooks_added": [],

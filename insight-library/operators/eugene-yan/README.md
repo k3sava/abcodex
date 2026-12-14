@@ -25,3 +25,5 @@ Eugene Yan. Applied scientist and writer who publishes practical research on bui
 - `ins_yan-eval-grader-errors-persist`, Grader errors outlast model errors in LLM evals, making grader quality the binding constraint on eval accuracy [Tier B]
 - `ins_yan-pass-k-reliability-metric`, Average pass rate hides production reliability; measuring pass-at-k reveals whether a model can run unsupervised [Tier B]
 - `ins_yan-eval-attention-bottleneck`, Token cost per eval task is the wrong efficiency metric because human review time, not compute, constrains how fast evals improve [Tier B]
+- `ins_yan-eval-scope-penalty`, Task-scoped evals penalize models that do extra helpful work outside the requested scope [Tier B]
+- `ins_yan-eval-infra-confounder`, Infrastructure constraints (CPU/memory limits) can cost ~6 benchmark points independent of model capability [Tier B]

@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-13 · 3 insights · 1 operator
+### Latest · 2026-12-14 · 4 insights · 1 operator
 
-**Three-tier AI harness economics, AI CTR on content vs. nav pages, and creator cohort measurement: three cards, one new operator.** Three cards, one new operator. Tom Tunguz shows how a dedicated routing classifier makes the third tier of a local-plus-frontier harness free to call, shifting 70-80% of work off cloud by decomposing tasks before they reach a paying API. Kevin Indig publishes six months of AI click data showing AI CTR on content pages beats regular Search CTR by 48% once navigational pages are stripped, with mobile driving two-thirds of AI clicks at 3.8 times the desktop rate. Kristin Fracchia (Gamma) argues that creator marketing cannot be managed at the post or creator level because a 900x view spread in a single month is normal, and the only ROI signal is monthly campaign cohorts measured by paying subscribers.
+**Eval scope penalty, infra confounders, AI amplifies weak culture, and agent tool self-description: four cards, one new operator.** Four cards, one new operator. Eugene Yan identifies two hidden failure modes in LLM evaluation from NeurIPS 2026: evals that penalize models for doing helpful work outside the requested scope, and infrastructure constraints that account for roughly six benchmark points independent of model capability. Jeff Patton argues in a Lenny Rachitsky interview that AI amplifies existing team practice -- teams without product discipline execute bad decisions faster, not better -- and names "dancing bearware" as the category of AI features built for impressiveness rather than user value. Simon Willison shows how agent-facing CLI tools can be made self-describing via help text, so agents discover syntax on demand rather than needing documentation pre-loaded in context.
 
-[Read what landed →](insight-library/daily/2026-12-13.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-14.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,8 +15,8 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1434** insight cards
-- **583** operator profiles
+- **1438** insight cards
+- **584** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
 - **28** methodology playbooks
@@ -33,7 +33,7 @@ The site at [abcodex.iamkesava.com](https://abcodex.iamkesava.com/) gives you se
 |------|---------------|
 | [Home](https://abcodex.iamkesava.com/) | Tier A claims and a domain index |
 | [Map](https://abcodex.iamkesava.com/#/map) | Visual graph: operators outside, domains in the middle, insights orbiting between |
-| [Operators](https://abcodex.iamkesava.com/#/operators) | All 583 profiles, sorted by card count |
+| [Operators](https://abcodex.iamkesava.com/#/operators) | All 584 profiles, sorted by card count |
 | [Patterns](https://abcodex.iamkesava.com/#/patterns) | Where 3+ operators converge on the same claim |
 | [Browse](https://abcodex.iamkesava.com/#/browse) | Filter by tier or domain, sort by date / operator / tier |
 | [Timeline](https://abcodex.iamkesava.com/#/timeline) | Newest captures first |
