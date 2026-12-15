@@ -1,32 +1,33 @@
 {
-  "generated_at": "2026-12-14T01:45:49.299Z",
+  "generated_at": "2026-12-15T01:45:29.493Z",
   "counts": {
-    "insights": 1438,
-    "operators": 584,
+    "insights": 1441,
+    "operators": 588,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 197
+    "daily": 198
   },
   "latest_daily": {
-    "path": "daily/2026-12-14.md",
-    "date": "2026-12-14",
-    "title": "Eval scope penalty, infra confounders, AI amplifies weak culture, and agent tool self-description: four cards, one new operator",
-    "summary": "Four cards, one new operator. Eugene Yan identifies two hidden failure modes in LLM evaluation from NeurIPS 2026: evals that penalize models for doing helpful work outside the requested scope, and infrastructure constraints that account for roughly six benchmark points independent of model capability. Jeff Patton argues in a Lenny Rachitsky interview that AI amplifies existing team practice -- teams without product discipline execute bad decisions faster, not better -- and names \"dancing bearware\" as the category of AI features built for impressiveness rather than user value. Simon Willison shows how agent-facing CLI tools can be made self-describing via help text, so agents discover syntax on demand rather than needing documentation pre-loaded in context.",
+    "path": "daily/2026-12-15.md",
+    "date": "2026-12-15",
+    "title": "Agent memory from transcripts, AI adoption by usage, and the management skills diagnostic: three cards, three new operators",
+    "summary": "Three cards, three new operators. Jannik Jung at Every Frontier proposes building coding agent memory from the session transcripts agents already write, treating the raw log as source of truth with summaries and a cited wiki layered on top. Nick Mayhew from Metaview describes how measuring AI adoption by weekly usage per person (not license count) and removing one friction step per activity drove the company from under 20% to 88% weekly adoption. Johnathan and Melissa Nightingale introduce the Management Prism, a binary 9-item diagnostic that makes skills gaps undeniable by turning each recognized core management competency into a yes/no question.",
     "sources": [
-      "https://eugeneyan.com/speaking/neurips-2026",
-      "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      "https://frontier.every.to/experiments/hops-memory-for-coding-agents-built-from-the-transcripts-they-already-write",
+      "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "https://www.lennysnewsletter.com/p/the-management-training-you-never"
     ],
     "insights_added": [
-      "ins_yan-eval-scope-penalty",
-      "ins_yan-eval-infra-confounder",
-      "ins_patton-ai-amplifies-weak-culture",
-      "ins_willison-agent-tool-self-describe"
+      "ins_jung-agent-memory-transcript-source-of-truth",
+      "ins_mayhew-ai-adoption-usage-not-licenses",
+      "ins_nightingale-management-prism-binary-diagnostic"
     ],
     "operators_added": [
-      "jeff-patton"
+      "jannik-jung",
+      "nick-mayhew",
+      "johnathan-nightingale"
     ],
     "patterns_added": [],
     "playbooks_added": [],
@@ -15979,6 +15980,33 @@
       "raw_ref": "raw/linkedin/reactions/linkedin-reactions-2026-04-10.md"
     },
     {
+      "path": "insights/ins_jung-agent-memory-transcript-source-of-truth.md",
+      "id": "ins_jung-agent-memory-transcript-source-of-truth",
+      "operator": "Jannik Jung",
+      "operator_role": "Researcher, Every Frontier",
+      "co_operators": [],
+      "source_url": "https://frontier.every.to/experiments/hops-memory-for-coding-agents-built-from-the-transcripts-they-already-write",
+      "source_type": "essay",
+      "source_title": "Hops: memory for coding agents, built from the transcripts they already write",
+      "source_date": "2026-12-10",
+      "captured_date": "2026-12-15",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow-tooling",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "C",
+      "related": [],
+      "raw_ref": "",
+      "title": "Coding agent memory can be built from the session logs agents already write"
+    },
+    {
       "path": "insights/ins_kamaraj-mathiarasan-llm-tracking-tools-basic.md",
       "id": "ins_kamaraj-mathiarasan-llm-tracking-tools-basic",
       "title": "Most LLM tracking tools are too basic to explain why your page is mentioned.",
@@ -18864,6 +18892,33 @@
       "title": "Agency, not skills, separates people who thrive from those who fall behind. Skills are acquirable and AI-generatable; self-direction is not."
     },
     {
+      "path": "insights/ins_mayhew-ai-adoption-usage-not-licenses.md",
+      "id": "ins_mayhew-ai-adoption-usage-not-licenses",
+      "operator": "Nick Mayhew",
+      "operator_role": "Member of Product Staff, Metaview",
+      "co_operators": [],
+      "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "source_type": "podcast",
+      "source_title": "How I AI: GPT-6.3 Astra review and how Metaview hit 90% AI adoption company-wide",
+      "source_date": "2026-12-14",
+      "captured_date": "2026-12-15",
+      "domain": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "ai-workflow-tooling",
+        "process-cadence"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 3, specificity: 4, evidence: 4, transferability: 5, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "AI adoption should be measured by weekly usage per person, not license count"
+    },
+    {
       "path": "insights/ins_mayuresh-patole-ai-should-not-lower-the-bar.md",
       "id": "ins_mayuresh-patole-ai-should-not-lower-the-bar",
       "title": "AI presentation tools must preserve credibility, not make work look disposable.",
@@ -21588,6 +21643,35 @@
       "tier": "B",
       "related": [],
       "raw_ref": "raw/linkedin/reactions/linkedin-reactions-2026-04-10.md"
+    },
+    {
+      "path": "insights/ins_nightingale-management-prism-binary-diagnostic.md",
+      "id": "ins_nightingale-management-prism-binary-diagnostic",
+      "operator": "Johnathan Nightingale",
+      "operator_role": "Co-founder, Raw Signal Group; former Chief People and Culture Officer, Mozilla",
+      "co_operators": [
+        "Melissa Nightingale"
+      ],
+      "source_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "source_type": "essay",
+      "source_title": "The management training you never got",
+      "source_date": "2026-12-08",
+      "captured_date": "2026-12-15",
+      "domain": [
+        "leadership",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "hiring-team-design",
+        "process-cadence"
+      ],
+      "maturity": "foundational",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 4, evidence: 2, transferability: 5, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Most manager failures trace to untaught skills, and a binary 9-item diagnostic makes the gaps undeniable"
     },
     {
       "path": "insights/ins_nihal-ahamed-m-linkedin-ads-attribution-pain.md",
@@ -45783,6 +45867,23 @@
       "title": "Jan Rosa"
     },
     {
+      "path": "operators/jannik-jung/README.md",
+      "name": "Jannik Jung",
+      "slug": "jannik-jung",
+      "roles": [
+        "Researcher and writer, Every Frontier"
+      ],
+      "domains_active": [
+        "ai-native",
+        "engineering"
+      ],
+      "captured_first": "2026-12-15",
+      "external": {
+        "website": "https://frontier.every.to/"
+      },
+      "title": "Jannik Jung"
+    },
+    {
       "path": "operators/jarred-sumner/README.md",
       "name": "Jarred Sumner",
       "slug": "jarred-sumner",
@@ -46225,6 +46326,25 @@
         "website": "https://jbarrows.com/"
       },
       "title": "John Barrows"
+    },
+    {
+      "path": "operators/johnathan-nightingale/README.md",
+      "name": "Johnathan Nightingale",
+      "slug": "johnathan-nightingale",
+      "roles": [
+        "Co-founder, Raw Signal Group",
+        "Former Chief People and Culture Officer, Mozilla",
+        "Former VP Engineering, Mozilla"
+      ],
+      "domains_active": [
+        "leadership",
+        "founder-operator"
+      ],
+      "captured_first": "2026-12-15",
+      "external": {
+        "website": "https://www.rawsignal.ca/"
+      },
+      "title": "Johnathan Nightingale"
     },
     {
       "path": "operators/jonathan-jaffe/README.md",
@@ -47828,6 +47948,24 @@
       "title": "Meghana Kansagara"
     },
     {
+      "path": "operators/melissa-nightingale/README.md",
+      "name": "Melissa Nightingale",
+      "slug": "melissa-nightingale",
+      "roles": [
+        "Co-founder, Raw Signal Group",
+        "Former Chief Product Officer, Mozilla"
+      ],
+      "domains_active": [
+        "leadership",
+        "founder-operator"
+      ],
+      "captured_first": "2026-12-15",
+      "external": {
+        "website": "https://www.rawsignal.ca/"
+      },
+      "title": "Melissa Nightingale"
+    },
+    {
       "path": "operators/mengqi-pei/README.md",
       "name": "Mengqi Pei",
       "slug": "mengqi-pei",
@@ -48335,6 +48473,23 @@
         "website": "https://www.leadbird.io/"
       },
       "title": "Nick Abraham"
+    },
+    {
+      "path": "operators/nick-mayhew/README.md",
+      "name": "Nick Mayhew",
+      "slug": "nick-mayhew",
+      "roles": [
+        "Member of Product Staff, Metaview"
+      ],
+      "domains_active": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "captured_first": "2026-12-15",
+      "external": {
+        "website": "https://metaview.ai/"
+      },
+      "title": "Nick Mayhew"
     },
     {
       "path": "operators/nicolas-cole/README.md",
@@ -57546,6 +57701,30 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-15.md",
+      "date": "2026-12-15",
+      "title": "Agent memory from transcripts, AI adoption by usage, and the management skills diagnostic: three cards, three new operators",
+      "summary": "Three cards, three new operators. Jannik Jung at Every Frontier proposes building coding agent memory from the session transcripts agents already write, treating the raw log as source of truth with summaries and a cited wiki layered on top. Nick Mayhew from Metaview describes how measuring AI adoption by weekly usage per person (not license count) and removing one friction step per activity drove the company from under 20% to 88% weekly adoption. Johnathan and Melissa Nightingale introduce the Management Prism, a binary 9-item diagnostic that makes skills gaps undeniable by turning each recognized core management competency into a yes/no question.",
+      "sources": [
+        "https://frontier.every.to/experiments/hops-memory-for-coding-agents-built-from-the-transcripts-they-already-write",
+        "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+        "https://www.lennysnewsletter.com/p/the-management-training-you-never"
+      ],
+      "insights_added": [
+        "ins_jung-agent-memory-transcript-source-of-truth",
+        "ins_mayhew-ai-adoption-usage-not-licenses",
+        "ins_nightingale-management-prism-binary-diagnostic"
+      ],
+      "operators_added": [
+        "jannik-jung",
+        "nick-mayhew",
+        "johnathan-nightingale"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-14.md",
       "date": "2026-12-14",

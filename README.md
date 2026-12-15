@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-14 · 4 insights · 1 operator
+### Latest · 2026-12-15 · 3 insights · 3 operators
 
-**Eval scope penalty, infra confounders, AI amplifies weak culture, and agent tool self-description: four cards, one new operator.** Four cards, one new operator. Eugene Yan identifies two hidden failure modes in LLM evaluation from NeurIPS 2026: evals that penalize models for doing helpful work outside the requested scope, and infrastructure constraints that account for roughly six benchmark points independent of model capability. Jeff Patton argues in a Lenny Rachitsky interview that AI amplifies existing team practice -- teams without product discipline execute bad decisions faster, not better -- and names "dancing bearware" as the category of AI features built for impressiveness rather than user value. Simon Willison shows how agent-facing CLI tools can be made self-describing via help text, so agents discover syntax on demand rather than needing documentation pre-loaded in context.
+**Agent memory from transcripts, AI adoption by usage, and the management skills diagnostic: three cards, three new operators.** Three cards, three new operators. Jannik Jung at Every Frontier proposes building coding agent memory from the session transcripts agents already write, treating the raw log as source of truth with summaries and a cited wiki layered on top. Nick Mayhew from Metaview describes how measuring AI adoption by weekly usage per person (not license count) and removing one friction step per activity drove the company from under 20% to 88% weekly adoption. Johnathan and Melissa Nightingale introduce the Management Prism, a binary 9-item diagnostic that makes skills gaps undeniable by turning each recognized core management competency into a yes/no question.
 
-[Read what landed →](insight-library/daily/2026-12-14.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-15.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,8 +15,8 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1438** insight cards
-- **584** operator profiles
+- **1441** insight cards
+- **588** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
 - **28** methodology playbooks
@@ -33,7 +33,7 @@ The site at [abcodex.iamkesava.com](https://abcodex.iamkesava.com/) gives you se
 |------|---------------|
 | [Home](https://abcodex.iamkesava.com/) | Tier A claims and a domain index |
 | [Map](https://abcodex.iamkesava.com/#/map) | Visual graph: operators outside, domains in the middle, insights orbiting between |
-| [Operators](https://abcodex.iamkesava.com/#/operators) | All 584 profiles, sorted by card count |
+| [Operators](https://abcodex.iamkesava.com/#/operators) | All 588 profiles, sorted by card count |
 | [Patterns](https://abcodex.iamkesava.com/#/patterns) | Where 3+ operators converge on the same claim |
 | [Browse](https://abcodex.iamkesava.com/#/browse) | Filter by tier or domain, sort by date / operator / tier |
 | [Timeline](https://abcodex.iamkesava.com/#/timeline) | Newest captures first |

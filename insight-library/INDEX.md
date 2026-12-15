@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-15. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1438 insight cards
-- 584 operator profiles
+- 1441 insight cards
+- 588 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -378,7 +378,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (976)
+### Tier B (978)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -820,6 +820,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [`ins_marketing-debt-compounds-after-every-sprint`](insights/ins_marketing-debt-compounds-after-every-sprint.md) — Marketing debt is the gap between your actual product and your marketing footprint, and it compounds silently after every sprint _(Aatir Abdul Rauf)_
 - [`ins_matthews-pm-leverage-ladders`](insights/ins_matthews-pm-leverage-ladders.md) — PM output compounds through three AI adoption ladders, each rung delivering an order of magnitude more than the one below _(Colin Matthews)_
 - [`ins_max-schoening-agency-over-skills`](insights/ins_max-schoening-agency-over-skills.md) — Agency, not skills, separates people who thrive from those who fall behind. Skills are acquirable and AI-generatable; self-direction is not. _(Max Schoening)_
+- [`ins_mayhew-ai-adoption-usage-not-licenses`](insights/ins_mayhew-ai-adoption-usage-not-licenses.md) — AI adoption should be measured by weekly usage per person, not license count _(Nick Mayhew)_
 - [`ins_mayuresh-patole-ai-should-not-lower-the-bar`](insights/ins_mayuresh-patole-ai-should-not-lower-the-bar.md) — AI presentation tools must preserve credibility, not make work look disposable. _(Mayuresh Patole)_
 - [`ins_mccormick-ai-compiler-not-runtime`](insights/ins_mccormick-ai-compiler-not-runtime.md) — Using AI as a compiler converts expensive thinking into cheap deterministic doing _(Packy McCormick)_
 - [`ins_mccormick-ai-makes-consensus-cheap`](insights/ins_mccormick-ai-makes-consensus-cheap.md) — AI makes consensus the default output; distinctiveness is now the only scarce input _(Packy McCormick)_
@@ -892,6 +893,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [`ins_nicolas-cole-voc-mirroring-beats-paraphrase`](insights/ins_nicolas-cole-voc-mirroring-beats-paraphrase.md) — AI synthesis smooths over verbatim buyer phrases: mine Reddit and review sites directly, mirror the words, do not paraphrase _(Nicolas Cole)_
 - [`ins_nicolas-cole-voc-source-llm-assembly`](insights/ins_nicolas-cole-voc-source-llm-assembly.md) — Customer language is the source material for conversion copy; the LLM is the assembly layer, not the author _(Nicolas Cole)_
 - [`ins_nicolas-schell-turn-triggers-into-revenue`](insights/ins_nicolas-schell-turn-triggers-into-revenue.md) — Most teams chase wrong triggers and send generic emails that kill reply rates. _(Nicolas Schell)_
+- [`ins_nightingale-management-prism-binary-diagnostic`](insights/ins_nightingale-management-prism-binary-diagnostic.md) — Most manager failures trace to untaught skills, and a binary 9-item diagnostic makes the gaps undeniable _(Johnathan Nightingale)_
 - [`ins_nihal-ahamed-m-linkedin-ads-attribution-pain`](insights/ins_nihal-ahamed-m-linkedin-ads-attribution-pain.md) — LinkedIn Ads attribution is a spreadsheet nightmare that AI can solve _(Nihal Ahamed M)_
 - [`ins_nine-out-ten-companies-skip`](insights/ins_nine-out-ten-companies-skip.md) — Nine out of ten companies skip product updates entirely. Most of the ones that do publi _(Brian Sierakowski)_
 - [`ins_nlp-content-grading-over-keyword-density`](insights/ins_nlp-content-grading-over-keyword-density.md) — Optimize content for semantic comprehensiveness, not keyword density _(Bernard Huang)_
@@ -1356,7 +1358,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zukowski-widget-beats-social`](insights/ins_zukowski-widget-beats-social.md) — Steam algorithmic widget placement generates more sustained wishlist velocity than social media virality for indie games _(Chris Zukowski)_
 - [`ins_zukowski-wishlist-inflation-prediction-holds`](insights/ins_zukowski-wishlist-inflation-prediction-holds.md) — Steam wishlist inflation cut per-wishlist conversion in half since 2023, but wishlist count still predicts launch sales _(Chris Zukowski)_
 
-### Tier C (98)
+### Tier C (99)
 - [`ins_aayush-kumar-forced-lessons-from-daily-life`](insights/ins_aayush-kumar-forced-lessons-from-daily-life.md) — The best leadership lessons come from forced analogies from mundane life events _(Aayush Kumar)_
 - [`ins_action-tool-result-resume-format`](insights/ins_action-tool-result-resume-format.md) — Resume bullets land when written as Action + Tool + Result _(Roshni Chellani)_
 - [`ins_agent-ai-inbound25-agent-showcase`](insights/ins_agent-ai-inbound25-agent-showcase.md) — At INBOUND25 showcasing agents and gathering community ideas _(Agent.ai)_
@@ -1403,6 +1405,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [`ins_james-buckley-creative-selling-stands-out`](insights/ins_james-buckley-creative-selling-stands-out.md) — Sales is craft, the front line is the tip of the spear, not a commodity layer _(James Buckley)_
 - [`ins_jan-rosa-new-observation`](insights/ins_jan-rosa-new-observation.md) — Ex-Googler and SaaS PM notes a novel pattern they haven't seen before _(Jan Rosa)_
 - [`ins_jatin-saini-brand-taglines-vs-reality`](insights/ins_jatin-saini-brand-taglines-vs-reality.md) — Investors decide trust in 100 milliseconds, your personal brand starts on LinkedIn, not in the boardroom _(Jatin Saini)_
+- [`ins_jung-agent-memory-transcript-source-of-truth`](insights/ins_jung-agent-memory-transcript-source-of-truth.md) — Coding agent memory can be built from the session logs agents already write _(Jannik Jung)_
 - [`ins_kate-orchard-building-pmm-from-scratch`](insights/ins_kate-orchard-building-pmm-from-scratch.md) — Founding PMM roles require building the function from scratch and aligning GTM storytelling. _(Kate Orchard)_
 - [`ins_keshav-goyal-whatsapp-community-for-marketers`](insights/ins_keshav-goyal-whatsapp-community-for-marketers.md) — Created a free WhatsApp community for marketers to share ideas and get hired _(Keshav Goyal)_
 - [`ins_krishnam-malpani-stop-writing-boring-blogs`](insights/ins_krishnam-malpani-stop-writing-boring-blogs.md) — Stop writing boring blogs, make content that makes people stop scrolling. _(Krishnam Malpani)_
@@ -1724,6 +1727,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [James Doman](operators/james-doman/README.md)
 - [James Doman-Pipe](operators/james-doman-pipe/README.md)
 - [Jan Rosa](operators/jan-rosa/README.md)
+- [Jannik Jung](operators/jannik-jung/README.md)
 - [Jarred Sumner](operators/jarred-sumner/README.md)
 - [Jason B. Hart](operators/jason-b-hart/README.md)
 - [Jason Cohen](operators/jason-cohen/README.md)
@@ -1747,6 +1751,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [Joe Pulizzi](operators/joe-pulizzi/README.md)
 - [Joel Klettke](operators/joel-klettke/README.md)
 - [John Barrows](operators/john-barrows/README.md)
+- [Johnathan Nightingale](operators/johnathan-nightingale/README.md)
 - [Jonathan Jaffe](operators/jonathan-jaffe/README.md)
 - [Jonathan Pipek](operators/jonathan-pipek/README.md)
 - [Jonathan Stark](operators/jonathan-stark/README.md)
@@ -1837,6 +1842,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [Mayuresh Patole](operators/mayuresh-patole/README.md)
 - [Megha Sharma](operators/megha-sharma/README.md)
 - [Meghana Kansagara](operators/meghana-kansagara/README.md)
+- [Melissa Nightingale](operators/melissa-nightingale/README.md)
 - [Mengqi Pei](operators/mengqi-pei/README.md)
 - [Michael Lynch](operators/michael-lynch/README.md)
 - [Michel Lieben](operators/michel-lieben/README.md)
@@ -1865,6 +1871,7 @@ _Generated 2026-12-14. Auto-built from frontmatter — do not edit by hand._
 - [Neil Rackham](operators/neil-rackham/README.md)
 - [Nemanja Jovančić](operators/nemanja-jovan-i/README.md)
 - [Nick Abraham](operators/nick-abraham/README.md)
+- [Nick Mayhew](operators/nick-mayhew/README.md)
 - [Nicolas Cole](operators/nicolas-cole/README.md)
 - [Nicolas Schell](operators/nicolas-schell/README.md)
 - [Nihal Ahamed M](operators/nihal-ahamed-m/README.md)
