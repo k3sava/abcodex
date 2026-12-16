@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-15 · 3 insights · 3 operators
+### Latest · 2026-12-16 · 3 insights
 
-**Agent memory from transcripts, AI adoption by usage, and the management skills diagnostic: three cards, three new operators.** Three cards, three new operators. Jannik Jung at Every Frontier proposes building coding agent memory from the session transcripts agents already write, treating the raw log as source of truth with summaries and a cited wiki layered on top. Nick Mayhew from Metaview describes how measuring AI adoption by weekly usage per person (not license count) and removing one friction step per activity drove the company from under 20% to 88% weekly adoption. Johnathan and Melissa Nightingale introduce the Management Prism, a binary 9-item diagnostic that makes skills gaps undeniable by turning each recognized core management competency into a yes/no question.
+**Trust sells when benchmarks expire, zero-click hits 68%, and GA4 can't see Claude at all.** Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 (up from 45% in 2016) as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.
 
-[Read what landed →](insight-library/daily/2026-12-15.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-16.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1441** insight cards
+- **1444** insight cards
 - **588** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-15. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-16. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1441 insight cards
+- 1444 insight cards
 - 588 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -12,7 +12,7 @@ _Generated 2026-12-15. Auto-built from frontmatter — do not edit by hand._
 
 ## Insights by tier
 
-### Tier A (364)
+### Tier A (365)
 - [`ins_absolute-counts-over-conversion-rates`](insights/ins_absolute-counts-over-conversion-rates.md) — Optimise for absolute count of users reaching each stage, not stage conversion rates _(Archie Abrams)_
 - [`ins_abt-and-but-therefore`](insights/ins_abt-and-but-therefore.md) — ABT (And, But, Therefore) is the DNA of compelling communication _(Park Howell)_
 - [`ins_add-new-growth-model-every-18-months`](insights/ins_add-new-growth-model-every-18-months.md) — Add a new growth model every 18 months and protect it from KPIs for 12 _(Elena Verna)_
@@ -201,6 +201,7 @@ _Generated 2026-12-15. Auto-built from frontmatter — do not edit by hand._
 - [`ins_mine-transcripts-to-promote-config`](insights/ins_mine-transcripts-to-promote-config.md) — Close the feedback loop by mining session transcripts for patterns to promote into config _(Eugene Yan)_
 - [`ins_nat-lia-kimli-kov-onboarding-strategy-connects-analytics-engagement-session`](insights/ins_nat-lia-kimli-kov-onboarding-strategy-connects-analytics-engagement-session.md) — Onboarding success requires connecting analytics, engagement, and session replay. _(Natália Kimličková)_
 - [`ins_nat-lia-kimli-kov-product-launches-fail-due-to-tooling-not-strategy`](insights/ins_nat-lia-kimli-kov-product-launches-fail-due-to-tooling-not-strategy.md) — Product launches fail due to tooling, not strategy. _(Natália Kimličková)_
+- [`ins_natividad-dark-traffic-ga4-21pct`](insights/ins_natividad-dark-traffic-ga4-21pct.md) — GA4 misattributed 21% of real website visits in a controlled study · Claude sent 100% dark, ChatGPT 10% dark, TikTok 84% dark · AI-driven and social traffic is systemically undercounted _(Amanda Natividad)_
 - [`ins_negotiation-starts-before-first-call`](insights/ins_negotiation-starts-before-first-call.md) — Negotiation begins with the LinkedIn snapshot, not the first call _(Jacob Warwick)_
 - [`ins_nemanja-jovan-i-automate-changelog-from-internal-updates`](insights/ins_nemanja-jovan-i-automate-changelog-from-internal-updates.md) — Automate changelog creation from internal PM updates using AI. _(Nemanja Jovančić)_
 - [`ins_neumeier-customers-join-not-buy`](insights/ins_neumeier-customers-join-not-buy.md) — Customers join brands now, not buy them, the company creates customers; customers create the brand _(Marty Neumeier)_
@@ -378,7 +379,7 @@ _Generated 2026-12-15. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (978)
+### Tier B (980)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -742,6 +743,7 @@ _Generated 2026-12-15. Auto-built from frontmatter — do not edit by hand._
 - [`ins_indig-triangulation-metric-set`](insights/ins_indig-triangulation-metric-set.md) — Three metrics with non-overlapping blind spots, triangulated together, produce a more reliable channel-contribution estimate than any attribution model. _(Kevin Indig)_
 - [`ins_indig-ugc-citation-dominance`](insights/ins_indig-ugc-citation-dominance.md) — UGC platforms hold 4x more AI-cited domains than publishers; community signals are AI search's largest unoptimized variable _(Kevin Indig)_
 - [`ins_indig-ugc-community-ai-citations`](insights/ins_indig-ugc-community-ai-citations.md) — UGC platforms are the most consistent AI citation source, holding a floor share across every buying stage _(Kevin Indig)_
+- [`ins_indig-zero-click-progression-2026`](insights/ins_indig-zero-click-progression-2026.md) — US zero-click rate reached 68% in 2026, up from 45% in 2016, as AI Mode queries end without external clicks, compounding a decade-long structural drain on organic web traffic _(Kevin Indig)_
 - [`ins_influencing-roadmap-product-marketer-often`](insights/ins_influencing-roadmap-product-marketer-often.md) — Influencing the roadmap as a product marketer is often a privilege earned, not granted _(Aatir Abdul Rauf)_
 - [`ins_information-asymmetry-werewolf`](insights/ins_information-asymmetry-werewolf.md) — In any infrequent negotiation, you are the werewolf with no card, close the asymmetry first _(Jacob Warwick)_
 - [`ins_innovation-is-a-choice`](insights/ins_innovation-is-a-choice.md) — Innovation is a choice, not a function of company size _(Jeetu Patel)_
@@ -1197,6 +1199,7 @@ _Generated 2026-12-15. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-three-tier-ai-harness`](insights/ins_tunguz-three-tier-ai-harness.md) — A three-tier AI harness with a dedicated classifier shifts 70-80% of agent work off cloud at near-zero routing cost _(Tom Tunguz)_
 - [`ins_tunguz-token-import-threshold`](insights/ins_tunguz-token-import-threshold.md) — US domestic token production becomes insufficient when demand growth exceeds roughly 2.5x annually, with net imports beginning between 2028 and 2030 _(Tom Tunguz)_
 - [`ins_tunguz-tokens-compound-not-deflate`](insights/ins_tunguz-tokens-compound-not-deflate.md) — Token prices fell 43% and volume grew 11.1x. AI spend is compounding like copper, not deflating like lightbulbs. _(Tom Tunguz)_
+- [`ins_tunguz-trust-beats-capability-90day-cycle`](insights/ins_tunguz-trust-beats-capability-90day-cycle.md) — AI software companies now sell trust because 90-day model cycles make capability claims stale before procurement closes _(Tom Tunguz)_
 - [`ins_tunguz-ttt-per-user-model`](insights/ins_tunguz-ttt-per-user-model.md) — Test-time training makes per-user AI model variants viable only when personalization returns exceed per-user compute cost _(Tomasz Tunguz)_
 - [`ins_turnbull-hypothetical-classification`](insights/ins_turnbull-hypothetical-classification.md) — Generating unconstrained hypothetical categories then resolving via embeddings outperforms forcing LLM selection from a large taxonomy _(Doug Turnbull)_
 - [`ins_two-week-engineer-as-mini-pm`](insights/ins_two-week-engineer-as-mini-pm.md) — Use 2 engineering weeks as the threshold for engineer-owned vs PM-owned work _(Amole Naik)_
