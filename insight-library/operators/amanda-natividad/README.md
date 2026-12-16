@@ -2,7 +2,7 @@
 name: Amanda Natividad
 slug: amanda-natividad
 roles:
-  - VP of Marketing at SparkToro
+  - Chief Evangelist at SparkToro (formerly VP of Marketing)
   - originator of the term 'zero-click content
   - creator of a newsletter reaching 60
   - 000+ subscribers with 40% open rate
@@ -26,8 +26,10 @@ Amanda Natividad coined the term "zero-click content" and developed the strategi
 
 ## Cards
 - `ins_death-of-the-ultimate-guide`, Sharper POV beats exhaustive coverage when an LLM is the summarizer [Tier B]
+- `ins_natividad-dark-traffic-ga4-21pct`, GA4 misattributed 21% of real website visits in a controlled study; Claude-referred traffic 100% invisible [Tier A]
 
 ## Sources captured
+- 2026-12-14, *Dark Traffic Study 2026: Google Analytics Missed the Source of 1 in 5 Visits*, SparkToro (source_url: https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/)
 - 2026-04-25, *The Death of the Ultimate Guide*, SparkToro (`raw/essays/amanda-natividad--death-of-ultimate-guide--2026-04-25.md`)
 - 2026-04, `the-case-for-zero-click-content-in-a-zero-trust-ecosystem-sparktoro.md` (operator essay archive)
 - 2026-04, `zero-click-content-the-counterintuitive-way-to-succeed-sparktoro.md` (operator essay archive)
