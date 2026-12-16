@@ -18,7 +18,7 @@ related: [ins_indig-ai-ctr-mobile-content, ins_fishkin-platform-first-zero-click
 raw_ref: ""
 ---
 
-# US zero-click rate reached 68% in 2026 — up from 45% in 2016 — as AI Mode queries end without external clicks, compounding a decade-long structural drain on organic web traffic
+# US zero-click rate reached 68% in 2026, up from 45% in 2016, as AI Mode queries end without external clicks, compounding a decade-long structural drain on organic web traffic
 
 ## Claim
 The US Google zero-click rate reached 68% by end of 2026, up from 45% in 2016, driven by AI Mode expanding from 1.8% to 6.8% of queries year-over-year. AI referral traffic remains at 0.5% of US site visits. AI Mode is accelerating a structural shift that was already underway: more queries, less traffic per query.
@@ -49,6 +49,6 @@ Indig's prediction: zero-click rate will pass 72% in 2027, based on AI Mode's co
 The zero-click rate measures sessions that ended on the SERP, not consumer satisfaction or brand exposure. A query that ends on the SERP after a user reads a cited passage from your site may still deliver brand value that is not captured in traffic analytics. Indig himself notes that referral metrics undervalue AI answers that surface your content without generating a click. The progression from 45% to 68% also incorporates years before AI Mode existed, so attributing the recent acceleration entirely to AI overstates the AI contribution.
 
 ## Cross-references
-- `ins_indig-ai-ctr-mobile-content`: the December 7 AI click data showing AI clicks rose only 6.8% while total clicks fell 14.6% — the micro view of what the zero-click rate captures in aggregate
+- `ins_indig-ai-ctr-mobile-content`: the December 7 AI click data showing AI clicks rose only 6.8% while total clicks fell 14.6%. The micro view of what the zero-click rate captures in aggregate.
 - `ins_fishkin-platform-first-zero-click`: Rand Fishkin's earlier framework for the zero-click ecosystem and how to build brand equity within it
 - `ins_indig-gsc-attribution-gap`: GSC's structural undercounting of AI impression data (companion measurement problem)

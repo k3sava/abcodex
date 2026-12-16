@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:50:06.318Z",
+  "generated_at": "2026-12-16T01:54:05.579Z",
   "counts": {
     "insights": 1444,
     "operators": 588,
@@ -13,7 +13,7 @@
     "path": "daily/2026-12-16.md",
     "date": "2026-12-16",
     "title": "Trust sells when benchmarks expire, zero-click hits 68%, and GA4 can't see Claude at all",
-    "summary": "Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 — up from 45% in 2016 — as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.",
+    "summary": "Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 (up from 45% in 2016) as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.",
     "sources": [
       "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/",
       "https://www.growth-memo.com/p/2027-predictions",
@@ -14927,7 +14927,7 @@
         "ins_indig-gsc-attribution-gap"
       ],
       "raw_ref": "",
-      "title": "US zero-click rate reached 68% in 2026 — up from 45% in 2016 — as AI Mode queries end without external clicks, compounding a decade-long structural drain on organic web traffic"
+      "title": "US zero-click rate reached 68% in 2026, up from 45% in 2016, as AI Mode queries end without external clicks, compounding a decade-long structural drain on organic web traffic"
     },
     {
       "path": "insights/ins_influence-is-discovery-not-conviction.md",
@@ -21326,7 +21326,7 @@
         "ins_fishkin-platform-first-zero-click"
       ],
       "raw_ref": "",
-      "title": "GA4 misattributed 21% of real website visits in a controlled study — Claude sent 100% dark, ChatGPT 10% dark, TikTok 84% dark — meaning AI-driven and social traffic is systemically undercounted"
+      "title": "GA4 misattributed 21% of real website visits in a controlled study · Claude sent 100% dark, ChatGPT 10% dark, TikTok 84% dark · AI-driven and social traffic is systemically undercounted"
     },
     {
       "path": "insights/ins_natividad-research-phase-precedes-promo.md",
@@ -57793,7 +57793,7 @@
       "path": "daily/2026-12-16.md",
       "date": "2026-12-16",
       "title": "Trust sells when benchmarks expire, zero-click hits 68%, and GA4 can't see Claude at all",
-      "summary": "Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 — up from 45% in 2016 — as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.",
+      "summary": "Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 (up from 45% in 2016) as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.",
       "sources": [
         "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/",
         "https://www.growth-memo.com/p/2027-predictions",

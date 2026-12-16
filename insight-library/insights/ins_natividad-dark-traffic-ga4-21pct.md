@@ -18,7 +18,7 @@ related: [ins_fishkin-ai-mention-direct-visit-lift, ins_indig-ai-ctr-mobile-cont
 raw_ref: ""
 ---
 
-# GA4 misattributed 21% of real website visits in a controlled study — Claude sent 100% dark, ChatGPT 10% dark, TikTok 84% dark — meaning AI-driven and social traffic is systemically undercounted
+# GA4 misattributed 21% of real website visits in a controlled study · Claude sent 100% dark, ChatGPT 10% dark, TikTok 84% dark · AI-driven and social traffic is systemically undercounted
 
 ## Claim
 In a controlled test of 1,861 tracked GA4 sessions from known sources, 21.3% appeared as "direct or unknown." Claude-referred traffic was 100% invisible to GA4. ChatGPT sent 10% dark. TikTok sent 84% dark. Vimeo, Twitch, and Slack were 100% dark. GA4 referral reports are systematically wrong for any site receiving meaningful AI or social traffic.
@@ -64,5 +64,5 @@ Sample sizes at the platform level are small. Some results rest on under 100 ses
 
 ## Cross-references
 - `ins_fishkin-ai-mention-direct-visit-lift`: Rand Fishkin's data on the brand-visit lift from AI mentions, which is a complementary way to measure AI influence that bypasses the referrer problem
-- `ins_indig-ai-ctr-mobile-content`: Kevin Indig's measurement of AI click rates across nine sites — a different dataset capturing the same structural undercount from the publisher side
+- `ins_indig-ai-ctr-mobile-content`: Kevin Indig's measurement of AI click rates across nine sites. A different dataset capturing the same structural undercount from the publisher side.
 - `ins_fishkin-platform-first-zero-click`: the broader zero-click ecosystem context in which dark traffic operates
