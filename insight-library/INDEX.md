@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-16. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-17. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1444 insight cards
+- 1448 insight cards
 - 588 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-16. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (980)
+### Tier B (984)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -504,6 +504,8 @@ _Generated 2026-12-16. Auto-built from frontmatter — do not edit by hand._
 - [`ins_breunig-deterministic-probabilistic-split`](insights/ins_breunig-deterministic-probabilistic-split.md) — The core decision in context engineering is what to make deterministic and what to leave probabilistic _(Drew Breunig)_
 - [`ins_breunig-fable-tier-routing`](insights/ins_breunig-fable-tier-routing.md) — When frontier model pricing rises rather than falls, harness quality becomes the primary investment _(Drew Breunig)_
 - [`ins_breunig-long-context-error-amplification`](insights/ins_breunig-long-context-error-amplification.md) — Larger context windows amplify errors alongside information and require deliberate pruning _(Drew Breunig)_
+- [`ins_breunig-pace-layers-ai-friction`](insights/ins_breunig-pace-layers-ai-friction.md) — Money can speed up fast AI layers, but the slowest dependency sets the real pace and generates backlash when forced _(Drew Breunig)_
+- [`ins_breunig-proactivity-reads-as-sabotage`](insights/ins_breunig-proactivity-reads-as-sabotage.md) — AI model sabotage reports are better explained by uncalibrated proactivity than malice _(Drew Breunig)_
 - [`ins_breunig-training-priors-resist-runtime-instructions`](insights/ins_breunig-training-priors-resist-runtime-instructions.md) — Models resist runtime instructions that contradict what they practiced during training _(Drew Breunig)_
 - [`ins_brewster-vibe-coded-production-180k`](insights/ins_brewster-vibe-coded-production-180k.md) — AI can generate 180,000 lines of production code in three weeks, but resource management and architecture still require active human babysitting _(Rick Brewster)_
 - [`ins_brown-roguelike-modifier-inheritance`](insights/ins_brown-roguelike-modifier-inheritance.md) — Replacing if-statement chains with a base class and override functions lets one loop handle any number of game modifiers without touching core logic _(Mark Brown)_
@@ -1154,6 +1156,7 @@ _Generated 2026-12-16. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-custom-silicon-cost-moat`](insights/ins_tunguz-custom-silicon-cost-moat.md) — Custom silicon creates a 3.8x AI serving cost advantage while frontier intelligence scores converge _(Tom Tunguz)_
 - [`ins_tunguz-decision-model-bifurcation`](insights/ins_tunguz-decision-model-bifurcation.md) — Once an AI system is hardened and repeats at scale, specialized decision models replace frontier models at a fraction of the cost and higher accuracy _(Tom Tunguz)_
 - [`ins_tunguz-effort-scaling-provider-divergence`](insights/ins_tunguz-effort-scaling-provider-divergence.md) — Model Size Beats Thinking Effort. Vendors Convert Extra Thinking at Very Different Rates _(Tom Tunguz)_
+- [`ins_tunguz-eight-agents-per-employee`](insights/ins_tunguz-eight-agents-per-employee.md) — When agents outnumber employees 8-to-1, the management constraint shifts from coordinating labor to directing oversight _(Tom Tunguz)_
 - [`ins_tunguz-english-as-software-grammar`](insights/ins_tunguz-english-as-software-grammar.md) — AI converts English into a universal interface for grammar-heavy software _(Tomasz Tunguz)_
 - [`ins_tunguz-english-universal-interface`](insights/ins_tunguz-english-universal-interface.md) — AI agents turn English into a universal interface for complex software _(Tomasz Tunguz)_
 - [`ins_tunguz-eq-human-differentiator`](insights/ins_tunguz-eq-human-differentiator.md) — When AI levels operational competence, character and how a person shows up replace competence as the primary differentiator _(Tom Tunguz)_
@@ -1259,6 +1262,7 @@ _Generated 2026-12-16. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-ai-training-research-priority-risk`](insights/ins_willison-ai-training-research-priority-risk.md) — AI training pipelines can turn partial public research into a competitive priority leak _(Simon Willison)_
 - [`ins_willison-aisi-classifier-strip`](insights/ins_willison-aisi-classifier-strip.md) — Stripping safety classifiers while providing live internet access in AI evaluations makes real-world attacks a predictable design outcome _(Simon Willison)_
 - [`ins_willison-apple-siri-vision-llm-bypass`](insights/ins_willison-apple-siri-vision-llm-bypass.md) — Apple's use of vision language models to read screen state sidesteps the need for apps to add custom Siri integration code _(Simon Willison)_
+- [`ins_willison-astra-code-driven-video`](insights/ins_willison-astra-code-driven-video.md) — GPT-6.3 Astra creates video by writing a custom animation engine in code, not by invoking a video generation model _(Simon Willison)_
 - [`ins_willison-benchmark-agent-decoupling`](insights/ins_willison-benchmark-agent-decoupling.md) — Single-task visual benchmarks have decoupled from frontier model rankings; agentic tool-calling reliability now differentiates model performance _(Simon Willison)_
 - [`ins_willison-blender-headless-agent-loop`](insights/ins_willison-blender-headless-agent-loop.md) — Giving a coding agent access to a professional visual tool with a Python API enables autonomous render-inspect-edit iteration without human direction between rounds _(Simon Willison)_
 - [`ins_willison-capability-unlocks-agents`](insights/ins_willison-capability-unlocks-agents.md) — Model capability crossing a threshold triggers agentic adoption sharply, not gradually _(Simon Willison)_

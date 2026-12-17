@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-16 · 3 insights
+### Latest · 2026-12-17 · 4 insights
 
-**Trust sells when benchmarks expire, zero-click hits 68%, and GA4 can't see Claude at all.** Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 (up from 45% in 2016) as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.
+**Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits.** Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic's December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand's pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.
 
-[Read what landed →](insight-library/daily/2026-12-16.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-17.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1444** insight cards
+- **1448** insight cards
 - **588** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
