@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-12-16T01:54:05.602Z",
+  "generated_at": "2026-12-17T01:41:58.256Z",
   "latest_daily": {
-    "path": "daily/2026-12-16.md",
-    "date": "2026-12-16",
-    "title": "Trust sells when benchmarks expire, zero-click hits 68%, and GA4 can't see Claude at all",
-    "summary": "Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 (up from 45% in 2016) as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.",
+    "path": "daily/2026-12-17.md",
+    "date": "2026-12-17",
+    "title": "Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits",
+    "summary": "Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic's December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand's pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.",
     "sources": [
-      "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/",
-      "https://www.growth-memo.com/p/2027-predictions",
-      "https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/"
+      "https://tomtunguz.com/how-would-i-redesign-my-organization-today/",
+      "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
     ],
     "insights_added": [
-      "ins_tunguz-trust-beats-capability-90day-cycle",
-      "ins_indig-zero-click-progression-2026",
-      "ins_natividad-dark-traffic-ga4-21pct"
+      "ins_tunguz-eight-agents-per-employee",
+      "ins_breunig-pace-layers-ai-friction",
+      "ins_willison-astra-code-driven-video",
+      "ins_breunig-proactivity-reads-as-sabotage"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -21,6 +23,28 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-17.md",
+      "date": "2026-12-17",
+      "title": "Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits",
+      "summary": "Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic's December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand's pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.",
+      "sources": [
+        "https://tomtunguz.com/how-would-i-redesign-my-organization-today/",
+        "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+        "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
+      ],
+      "insights_added": [
+        "ins_tunguz-eight-agents-per-employee",
+        "ins_breunig-pace-layers-ai-friction",
+        "ins_willison-astra-code-driven-video",
+        "ins_breunig-proactivity-reads-as-sabotage"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-16.md",
       "date": "2026-12-16",
@@ -604,29 +628,6 @@
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-17.md",
-      "date": "2026-11-17",
-      "title": "Pricing tiers, slop asymmetry, and factory pressure",
-      "summary": "Three cards, no new operators. Tom Tunguz runs Databricks production data showing the enterprise AI market has split: Anthropic at 94% of frontier-tier token volume (quality-led) and OpenAI at 81% of low-end (price-led, 90% cuts). The No AI Slop Manifesto from the AIE Code Summit names the structural reason slop compounds. Dex Horthy at the same summit completes the picture: speeding only the builder side stalls delivery because the verification side doesn't scale with it.",
-      "sources": [
-        "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai/",
-        "https://slopmanifesto.com/",
-        "https://ai.engineer/code/2026"
-      ],
-      "insights_added": [
-        "ins_tunguz-frontier-tier-structural-vs-strategic",
-        "ins_swyx-slop-output-review-asymmetry",
-        "ins_horthy-factory-delivery-pressure"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": [
-        "pat_ai-code-shifts-quality-bottleneck",
-        "pat_verification-as-human-job"
-      ]
     }
   ]
 }

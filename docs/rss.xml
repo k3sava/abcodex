@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:54:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:42:02 GMT</lastBuildDate>
+    <item>
+      <title>Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-17/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic&apos;s December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand&apos;s pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.</description>
+    </item>
     <item>
       <title>Trust sells when benchmarks expire, zero-click hits 68%, and GA4 can&apos;t see Claude at all</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-16/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-18/</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <description>Three cards, no new operators. Simon Willison publishes the external sandbox pattern, which makes coding agent safety independent of model judgment. Dan Shipper names human attention as the new bottleneck in AI feedback loops. Swyx documents System One decision models as the structured alternative to unreliable LLM chains.</description>
-    </item>
-    <item>
-      <title>Pricing tiers, slop asymmetry, and factory pressure</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-17/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-17/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards, no new operators. Tom Tunguz runs Databricks production data showing the enterprise AI market has split: Anthropic at 94% of frontier-tier token volume (quality-led) and OpenAI at 81% of low-end (price-led, 90% cuts). The No AI Slop Manifesto from the AIE Code Summit names the structural reason slop compounds. Dex Horthy at the same summit completes the picture: speeding only the builder side stalls delivery because the verification side doesn&apos;t scale with it.</description>
     </item>
   </channel>
 </rss>

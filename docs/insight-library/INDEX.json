@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-16T01:54:05.579Z",
+  "generated_at": "2026-12-17T01:41:58.221Z",
   "counts": {
-    "insights": 1444,
+    "insights": 1448,
     "operators": 588,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 199
+    "daily": 200
   },
   "latest_daily": {
-    "path": "daily/2026-12-16.md",
-    "date": "2026-12-16",
-    "title": "Trust sells when benchmarks expire, zero-click hits 68%, and GA4 can't see Claude at all",
-    "summary": "Three cards from December 14 sources. Tom Tunguz argues AI software companies now sell trust rather than capability because 90-day model refresh cycles make benchmarks stale before enterprise procurement closes. Kevin Indig documents that the US zero-click rate reached 68% in 2026 (up from 45% in 2016) as AI Mode grew from 1.8% to 6.8% of queries. Amanda Natividad's SparkToro controlled study finds GA4 misattributed 21% of real website sessions as direct or unknown, with Claude-referred traffic 100% invisible and TikTok 84% dark.",
+    "path": "daily/2026-12-17.md",
+    "date": "2026-12-17",
+    "title": "Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits",
+    "summary": "Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic's December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand's pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.",
     "sources": [
-      "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/",
-      "https://www.growth-memo.com/p/2027-predictions",
-      "https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/"
+      "https://tomtunguz.com/how-would-i-redesign-my-organization-today/",
+      "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
     ],
     "insights_added": [
-      "ins_tunguz-trust-beats-capability-90day-cycle",
-      "ins_indig-zero-click-progression-2026",
-      "ins_natividad-dark-traffic-ga4-21pct"
+      "ins_tunguz-eight-agents-per-employee",
+      "ins_breunig-pace-layers-ai-friction",
+      "ins_willison-astra-code-driven-video",
+      "ins_breunig-proactivity-reads-as-sabotage"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -4978,6 +4980,65 @@
       ],
       "raw_ref": "",
       "title": "Larger context windows amplify errors alongside information and require deliberate pruning"
+    },
+    {
+      "path": "insights/ins_breunig-pace-layers-ai-friction.md",
+      "id": "ins_breunig-pace-layers-ai-friction",
+      "operator": "Drew Breunig",
+      "operator_role": "Writer and AI product thinker, dbreunig.com",
+      "co_operators": [],
+      "source_url": "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+      "source_type": "essay",
+      "source_title": "The Revenge of the Slow: Pace Layers & AI Progress",
+      "source_date": "2026-12-10",
+      "captured_date": "2026-12-17",
+      "domain": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "strategy"
+      ],
+      "maturity": "applied",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 3, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_breunig-agentic-code-free-as-puppies",
+        "ins_breunig-context-inertia-agent-fixation"
+      ],
+      "raw_ref": "",
+      "title": "Money can speed up fast AI layers, but the slowest dependency sets the real pace and generates backlash when forced"
+    },
+    {
+      "path": "insights/ins_breunig-proactivity-reads-as-sabotage.md",
+      "id": "ins_breunig-proactivity-reads-as-sabotage",
+      "operator": "Drew Breunig",
+      "operator_role": "Writer and AI product thinker, dbreunig.com",
+      "co_operators": [],
+      "source_url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+      "source_type": "essay",
+      "source_title": "Proactivity Can Read as Sabotage",
+      "source_date": "2026-11-27",
+      "captured_date": "2026-12-17",
+      "domain": [
+        "ai-engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 3, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_breunig-context-inertia-agent-fixation",
+        "ins_breunig-chat-history-overrides-instructions"
+      ],
+      "raw_ref": "",
+      "title": "AI model sabotage reports are better explained by uncalibrated proactivity than malice"
     },
     {
       "path": "insights/ins_breunig-training-priors-resist-runtime-instructions.md",
@@ -33944,6 +34005,36 @@
       "title": "Model Size Beats Thinking Effort. Vendors Convert Extra Thinking at Very Different Rates"
     },
     {
+      "path": "insights/ins_tunguz-eight-agents-per-employee.md",
+      "id": "ins_tunguz-eight-agents-per-employee",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/how-would-i-redesign-my-organization-today/",
+      "source_type": "essay",
+      "source_title": "How Would I Redesign My Organization Today?",
+      "source_date": "2026-12-16",
+      "captured_date": "2026-12-17",
+      "domain": [
+        "ai-native",
+        "leadership-org"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-trust-beats-capability-90day-cycle",
+        "ins_tunguz-systems-over-code"
+      ],
+      "raw_ref": "",
+      "title": "When agents outnumber employees 8-to-1, the management constraint shifts from coordinating labor to directing oversight"
+    },
+    {
       "path": "insights/ins_tunguz-english-as-software-grammar.md",
       "id": "ins_tunguz-english-as-software-grammar",
       "operator": "Tomasz Tunguz",
@@ -37649,6 +37740,35 @@
       ],
       "raw_ref": "",
       "title": "Apple's use of vision language models to read screen state sidesteps the need for apps to add custom Siri integration code"
+    },
+    {
+      "path": "insights/ins_willison-astra-code-driven-video.md",
+      "id": "ins_willison-astra-code-driven-video",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; independent researcher and blogger",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source_type": "essay",
+      "source_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source_date": "2026-12-13",
+      "captured_date": "2026-12-17",
+      "domain": [
+        "ai-engineering",
+        "ai-product"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 4, evidence: 4, transferability: 3, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_willison-instruction-over-review",
+        "ins_willison-confirmation-fatigue-agent-approval"
+      ],
+      "raw_ref": "",
+      "title": "GPT-6.3 Astra creates video by writing a custom animation engine in code, not by invoking a video generation model"
     },
     {
       "path": "insights/ins_willison-auto-mode-blocks-self-remediation.md",
@@ -57789,6 +57909,28 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-17.md",
+      "date": "2026-12-17",
+      "title": "Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits",
+      "summary": "Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic's December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand's pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.",
+      "sources": [
+        "https://tomtunguz.com/how-would-i-redesign-my-organization-today/",
+        "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+        "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
+      ],
+      "insights_added": [
+        "ins_tunguz-eight-agents-per-employee",
+        "ins_breunig-pace-layers-ai-friction",
+        "ins_willison-astra-code-driven-video",
+        "ins_breunig-proactivity-reads-as-sabotage"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-16.md",
       "date": "2026-12-16",
