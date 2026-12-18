@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:42:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:34:05 GMT</lastBuildDate>
+    <item>
+      <title>Exploration swarms need five parts, and Datasette&apos;s small design choices for agents and platforms</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-18/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.</description>
+    </item>
     <item>
       <title>Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-17/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-19/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <description>Three cards, one new operator. Mihail Eric, teaching Stanford&apos;s CS146S and leading AI at Monaco, names three engineering principles for AI-native development: buy tools to learn before you build, maintain comprehension as the prerequisite for reliable agent delegation, and treat spec-writing and code review as the two irreducible human choke points in a fully automated codebase.</description>
-    </item>
-    <item>
-      <title>Agent safety architecture, the attention bottleneck, and decision models in code</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-18/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-18/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards, no new operators. Simon Willison publishes the external sandbox pattern, which makes coding agent safety independent of model judgment. Dan Shipper names human attention as the new bottleneck in AI feedback loops. Swyx documents System One decision models as the structured alternative to unreliable LLM chains.</description>
     </item>
   </channel>
 </rss>

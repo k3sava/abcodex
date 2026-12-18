@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-17T01:41:58.221Z",
+  "generated_at": "2026-12-18T01:34:02.612Z",
   "counts": {
-    "insights": 1448,
+    "insights": 1452,
     "operators": 588,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 200
+    "daily": 201
   },
   "latest_daily": {
-    "path": "daily/2026-12-17.md",
-    "date": "2026-12-17",
-    "title": "Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits",
-    "summary": "Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic's December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand's pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.",
+    "path": "daily/2026-12-18.md",
+    "date": "2026-12-18",
+    "title": "Exploration swarms need five parts, and Datasette's small design choices for agents and platforms",
+    "summary": "Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.",
     "sources": [
-      "https://tomtunguz.com/how-would-i-redesign-my-organization-today/",
-      "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
-      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
+      "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
+      "https://simonwillison.net/2026/Dec/16/datasette/",
+      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
     ],
     "insights_added": [
-      "ins_tunguz-eight-agents-per-employee",
-      "ins_breunig-pace-layers-ai-friction",
-      "ins_willison-astra-code-driven-video",
-      "ins_breunig-proactivity-reads-as-sabotage"
+      "ins_tunguz-exploration-swarm-five-elements",
+      "ins_willison-permission-checks-used-flag",
+      "ins_willison-agents-learn-yaml-from-help-text",
+      "ins_willison-platform-markers-ship-own-wheel"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -34126,6 +34126,36 @@
       "title": "When AI levels operational competence, character and how a person shows up replace competence as the primary differentiator"
     },
     {
+      "path": "insights/ins_tunguz-exploration-swarm-five-elements.md",
+      "id": "ins_tunguz-exploration-swarm-five-elements",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
+      "source_type": "essay",
+      "source_title": "From Chat to Agents to Exploration",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-18",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 4, evidence: 2, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_mollick-swarm-direction-bottleneck",
+        "ins_tunguz-eight-agents-per-employee"
+      ],
+      "raw_ref": "",
+      "title": "Parallel agents only answer questions you already thought to ask, so exploration needs five parts"
+    },
+    {
       "path": "insights/ins_tunguz-fable-safety-ceiling.md",
       "id": "ins_tunguz-fable-safety-ceiling",
       "operator": "Tomasz Tunguz",
@@ -37562,6 +37592,32 @@
       "title": "AI coding agents have reduced native GUI development cost to near zero, making graphical interfaces the better default for throwaway personal tools"
     },
     {
+      "path": "insights/ins_willison-agents-learn-yaml-from-help-text.md",
+      "id": "ins_willison-agents-learn-yaml-from-help-text",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; independent researcher and blogger",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source_type": "post",
+      "source_title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "source_date": "2026-12-13",
+      "captured_date": "2026-12-18",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "workflow",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "A command that documents itself in its help text lets an agent drive it with no extra setup"
+    },
+    {
       "path": "insights/ins_willison-ai-product-capability-opacity.md",
       "id": "ins_willison-ai-product-capability-opacity",
       "operator": "Simon Willison",
@@ -39125,6 +39181,57 @@
       ],
       "raw_ref": "",
       "title": "PDF-to-markdown conversion is one of the largest unplanned cost drivers in enterprise AI deployments because format artifacts inflate token counts with no reasoning value"
+    },
+    {
+      "path": "insights/ins_willison-permission-checks-used-flag.md",
+      "id": "ins_willison-permission-checks-used-flag",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; independent researcher and blogger",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source_type": "post",
+      "source_title": "datasette 1.0a49",
+      "source_date": "2026-12-16",
+      "captured_date": "2026-12-18",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "process-cadence"
+      ],
+      "maturity": "applied",
+      "artifact_class": "workflow",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 3, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "A permission log is only useful if it marks which checks actually gated an action"
+    },
+    {
+      "path": "insights/ins_willison-platform-markers-ship-own-wheel.md",
+      "id": "ins_willison-platform-markers-ship-own-wheel",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; independent researcher and blogger",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "source_type": "post",
+      "source_title": "re2-pyodide v1.1.20261208",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-18",
+      "domain": [
+        "engineering"
+      ],
+      "lifecycle": [
+        "process-cadence"
+      ],
+      "maturity": "applied",
+      "artifact_class": "playbook",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 3, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "When an upstream package skips a platform, publish your own build and select it with an environment marker"
     },
     {
       "path": "insights/ins_willison-pr-human-opener-ai-collapsed.md",
@@ -57909,6 +58016,28 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-18.md",
+      "date": "2026-12-18",
+      "title": "Exploration swarms need five parts, and Datasette's small design choices for agents and platforms",
+      "summary": "Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.",
+      "sources": [
+        "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
+        "https://simonwillison.net/2026/Dec/16/datasette/",
+        "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+      ],
+      "insights_added": [
+        "ins_tunguz-exploration-swarm-five-elements",
+        "ins_willison-permission-checks-used-flag",
+        "ins_willison-agents-learn-yaml-from-help-text",
+        "ins_willison-platform-markers-ship-own-wheel"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-17.md",
       "date": "2026-12-17",
