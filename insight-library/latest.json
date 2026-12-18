@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-17T01:41:58.256Z",
+  "generated_at": "2026-12-18T01:34:02.641Z",
   "latest_daily": {
-    "path": "daily/2026-12-17.md",
-    "date": "2026-12-17",
-    "title": "Agent-to-employee ratios, pace layer friction, and what code-writing models reveal about their own limits",
-    "summary": "Four cards from December 10 to December 16 sources. Tom Tunguz examines Anthropic's December 2026 data showing 8 agents per employee and 90%+ of code merges authored by agents, and argues the management bottleneck has shifted from labor coordination to oversight quality. Drew Breunig applies Stewart Brand's pace layers to AI progress, showing that forcing fast layers past their slow dependencies produces backlash. Simon Willison documents GPT-6.3 Astra creating video by writing a custom C++ animation engine rather than invoking a video generation model. Drew Breunig also argues that AI sabotage reports are better explained by uncalibrated proactivity than malice.",
+    "path": "daily/2026-12-18.md",
+    "date": "2026-12-18",
+    "title": "Exploration swarms need five parts, and Datasette's small design choices for agents and platforms",
+    "summary": "Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.",
     "sources": [
-      "https://tomtunguz.com/how-would-i-redesign-my-organization-today/",
-      "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
-      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
+      "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
+      "https://simonwillison.net/2026/Dec/16/datasette/",
+      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
     ],
     "insights_added": [
-      "ins_tunguz-eight-agents-per-employee",
-      "ins_breunig-pace-layers-ai-friction",
-      "ins_willison-astra-code-driven-video",
-      "ins_breunig-proactivity-reads-as-sabotage"
+      "ins_tunguz-exploration-swarm-five-elements",
+      "ins_willison-permission-checks-used-flag",
+      "ins_willison-agents-learn-yaml-from-help-text",
+      "ins_willison-platform-markers-ship-own-wheel"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -23,6 +23,28 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-18.md",
+      "date": "2026-12-18",
+      "title": "Exploration swarms need five parts, and Datasette's small design choices for agents and platforms",
+      "summary": "Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.",
+      "sources": [
+        "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
+        "https://simonwillison.net/2026/Dec/16/datasette/",
+        "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+      ],
+      "insights_added": [
+        "ins_tunguz-exploration-swarm-five-elements",
+        "ins_willison-permission-checks-used-flag",
+        "ins_willison-agents-learn-yaml-from-help-text",
+        "ins_willison-platform-markers-ship-own-wheel"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-17.md",
       "date": "2026-12-17",
@@ -605,26 +627,6 @@
       "operators_added": [
         "mihail-eric"
       ],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-18.md",
-      "date": "2026-11-18",
-      "title": "Agent safety architecture, the attention bottleneck, and decision models in code",
-      "summary": "Three cards, no new operators. Simon Willison publishes the external sandbox pattern, which makes coding agent safety independent of model judgment. Dan Shipper names human attention as the new bottleneck in AI feedback loops. Swyx documents System One decision models as the structured alternative to unreliable LLM chains.",
-      "sources": [
-        "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/",
-        "https://every.to/context-window/your-attention-is-ai-s-new-bottleneck",
-        "https://www.latent.space/p/jev-revolution"
-      ],
-      "insights_added": [
-        "ins_willison-external-sandbox-pattern",
-        "ins_shipper-attention-ai-formula",
-        "ins_swyx-system-one-call-embeds"
-      ],
-      "operators_added": [],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

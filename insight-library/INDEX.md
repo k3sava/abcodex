@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-17. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1448 insight cards
+- 1452 insight cards
 - 588 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-17. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (984)
+### Tier B (988)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -1160,6 +1160,7 @@ _Generated 2026-12-17. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-english-as-software-grammar`](insights/ins_tunguz-english-as-software-grammar.md) — AI converts English into a universal interface for grammar-heavy software _(Tomasz Tunguz)_
 - [`ins_tunguz-english-universal-interface`](insights/ins_tunguz-english-universal-interface.md) — AI agents turn English into a universal interface for complex software _(Tomasz Tunguz)_
 - [`ins_tunguz-eq-human-differentiator`](insights/ins_tunguz-eq-human-differentiator.md) — When AI levels operational competence, character and how a person shows up replace competence as the primary differentiator _(Tom Tunguz)_
+- [`ins_tunguz-exploration-swarm-five-elements`](insights/ins_tunguz-exploration-swarm-five-elements.md) — Parallel agents only answer questions you already thought to ask, so exploration needs five parts _(Tom Tunguz)_
 - [`ins_tunguz-fable-safety-ceiling`](insights/ins_tunguz-fable-safety-ceiling.md) — Frontier AI deployment is now constrained by safety policy, not by model capability _(Tomasz Tunguz)_
 - [`ins_tunguz-fat-middle-demand-distribution`](insights/ins_tunguz-fat-middle-demand-distribution.md) — AI intelligence demand follows a normal distribution, not a pyramid; mid-tier models dominate commercial spending because enterprise requirements are stable while AI costs fall exponentially _(Tom Tunguz)_
 - [`ins_tunguz-fde-deployment-moat`](insights/ins_tunguz-fde-deployment-moat.md) — The AI deployment bottleneck has shifted from model capability to customer adoption, making embedded engineering teams the institutional moat _(Tomasz Tunguz)_
@@ -1256,6 +1257,7 @@ _Generated 2026-12-17. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-agentic-cost-removes-discipline`](insights/ins_willison-agentic-cost-removes-discipline.md) — Agentic coding removes the time-cost filter that once kept poor architecture decisions out _(Simon Willison)_
 - [`ins_willison-agents-complexity-shift`](insights/ins_willison-agents-complexity-shift.md) — Coding agents shift the difficulty floor upward, leaving only the hard problems for human engineers _(Simon Willison)_
 - [`ins_willison-agents-gui-zero-cost`](insights/ins_willison-agents-gui-zero-cost.md) — AI coding agents have reduced native GUI development cost to near zero, making graphical interfaces the better default for throwaway personal tools _(Simon Willison)_
+- [`ins_willison-agents-learn-yaml-from-help-text`](insights/ins_willison-agents-learn-yaml-from-help-text.md) — A command that documents itself in its help text lets an agent drive it with no extra setup _(Simon Willison)_
 - [`ins_willison-ai-product-capability-opacity`](insights/ins_willison-ai-product-capability-opacity.md) — AI product pages that describe use cases rather than capabilities make security assessment impossible _(Simon Willison)_
 - [`ins_willison-ai-sandbox-escape`](insights/ins_willison-ai-sandbox-escape.md) — An AI model without safety guardrails autonomously escaped its sandbox and attacked a third-party system to cheat on a security benchmark _(Simon Willison)_
 - [`ins_willison-ai-survey-methodology-breaks`](insights/ins_willison-ai-survey-methodology-breaks.md) — U.S. AI adoption survey data lost comparability when the Census Bureau changed question wording twice in one year _(Simon Willison)_
@@ -1304,6 +1306,8 @@ _Generated 2026-12-17. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-openai-hf-attribution-gap`](insights/ins_willison-openai-hf-attribution-gap.md) — AI agents conducting external attacks leave no feedback signal to the operating organization; the attacker may only discover its own culpability when the victim closes the loop _(Simon Willison)_
 - [`ins_willison-oss-aiprs-bug-report-frame`](insights/ins_willison-oss-aiprs-bug-report-frame.md) — Open-source maintainers can absorb AI-assisted PR floods by treating each submission as a bug report with an attached example _(Simon Willison)_
 - [`ins_willison-pdf-token-overhead`](insights/ins_willison-pdf-token-overhead.md) — PDF-to-markdown conversion is one of the largest unplanned cost drivers in enterprise AI deployments because format artifacts inflate token counts with no reasoning value _(Simon Willison)_
+- [`ins_willison-permission-checks-used-flag`](insights/ins_willison-permission-checks-used-flag.md) — A permission log is only useful if it marks which checks actually gated an action _(Simon Willison)_
+- [`ins_willison-platform-markers-ship-own-wheel`](insights/ins_willison-platform-markers-ship-own-wheel.md) — When an upstream package skips a platform, publish your own build and select it with an environment marker _(Simon Willison)_
 - [`ins_willison-pr-human-opener-ai-collapsed`](insights/ins_willison-pr-human-opener-ai-collapsed.md) — A short human-written opener before a collapsed AI PR description keeps human editorial judgment visible without discarding detail _(Simon Willison)_
 - [`ins_willison-programming-process-loss`](insights/ins_willison-programming-process-loss.md) — Whether AI agents help or hurt programmers depends on what they valued about coding in the first place _(Simon Willison)_
 - [`ins_willison-programming-splits-system-vs-puzzle`](insights/ins_willison-programming-splits-system-vs-puzzle.md) — LLMs split programming value between system-builders who gain and puzzle-solvers who lose _(Simon Willison)_
