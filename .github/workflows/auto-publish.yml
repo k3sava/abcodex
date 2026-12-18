@@ -6,6 +6,11 @@ name: auto-publish routine insights
 # Safety: only merges when the change is confined to the library (insight cards,
 # operator/pattern/daily files, generated docs/, README). Anything touching
 # scripts/, config, workflows, or routine/ is left for a human.
+#
+# Why the explicit Pages dispatch at the end: a push made with GITHUB_TOKEN
+# does not start other workflows, so the merge below never triggered pages.yml
+# and the live site stopped updating after 2026-10-09. A workflow_dispatch is one of
+# the few events GITHUB_TOKEN may start, so we start Deploy Pages directly.
 
 on:
   push:
@@ -13,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: auto-publish-main
@@ -60,3 +66,9 @@ jobs:
           git checkout main
           git merge --no-ff "$GITHUB_SHA" -m "auto-publish ${GITHUB_REF_NAME}: routine insights"
           git push origin main
+
+      - name: Deploy the site (pages.yml)
+        if: steps.scope.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main --repo "$GITHUB_REPOSITORY"
