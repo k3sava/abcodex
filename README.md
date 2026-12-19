@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-18 · 4 insights
+### Latest · 2026-12-19 · 5 insights · 2 operators
 
-**Exploration swarms need five parts, and Datasette's small design choices for agents and platforms.** Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.
+**Long agent runs lose novelty, and why benchmark setup and metric choice can mislead.** Five cards from December 12 to December 17 sources. Dan Shipper measures how new material halves in the second half of unattended agent runs. Kevin Indig says track mentions, not weekly citations. Sebastian Raschka shows a shared test harness can rank a verbose model low. Simon Willison and Sarah Drasner cover learning lower layers and rechecking the WebAssembly decision.
 
-[Read what landed →](insight-library/daily/2026-12-18.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-19.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,8 +15,8 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1452** insight cards
-- **588** operator profiles
+- **1457** insight cards
+- **590** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
 - **28** methodology playbooks
@@ -33,7 +33,7 @@ The site at [abcodex.iamkesava.com](https://abcodex.iamkesava.com/) gives you se
 |------|---------------|
 | [Home](https://abcodex.iamkesava.com/) | Tier A claims and a domain index |
 | [Map](https://abcodex.iamkesava.com/#/map) | Visual graph: operators outside, domains in the middle, insights orbiting between |
-| [Operators](https://abcodex.iamkesava.com/#/operators) | All 588 profiles, sorted by card count |
+| [Operators](https://abcodex.iamkesava.com/#/operators) | All 590 profiles, sorted by card count |
 | [Patterns](https://abcodex.iamkesava.com/#/patterns) | Where 3+ operators converge on the same claim |
 | [Browse](https://abcodex.iamkesava.com/#/browse) | Filter by tier or domain, sort by date / operator / tier |
 | [Timeline](https://abcodex.iamkesava.com/#/timeline) | Newest captures first |
