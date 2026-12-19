@@ -1,28 +1,60 @@
 {
-  "generated_at": "2026-12-18T01:34:02.641Z",
+  "generated_at": "2026-12-19T01:33:49.790Z",
   "latest_daily": {
-    "path": "daily/2026-12-18.md",
-    "date": "2026-12-18",
-    "title": "Exploration swarms need five parts, and Datasette's small design choices for agents and platforms",
-    "summary": "Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.",
+    "path": "daily/2026-12-19.md",
+    "date": "2026-12-19",
+    "title": "Long agent runs lose novelty, and why benchmark setup and metric choice can mislead",
+    "summary": "Five cards from December 12 to December 17 sources. Dan Shipper measures how new material halves in the second half of unattended agent runs. Kevin Indig says track mentions, not weekly citations. Sebastian Raschka shows a shared test harness can rank a verbose model low. Simon Willison and Sarah Drasner cover learning lower layers and rechecking the WebAssembly decision.",
     "sources": [
-      "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
-      "https://simonwillison.net/2026/Dec/16/datasette/",
-      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+      "https://frontier.every.to/experiments/is-persistent-mode-actually-open-ended-every-unattended-run-hit-a-0-50x-novelty-half-life",
+      "https://library.growth-memo.com/p/citation-churn",
+      "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+      "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
     ],
     "insights_added": [
-      "ins_tunguz-exploration-swarm-five-elements",
-      "ins_willison-permission-checks-used-flag",
-      "ins_willison-agents-learn-yaml-from-help-text",
-      "ins_willison-platform-markers-ship-own-wheel"
+      "ins_shipper-unattended-runs-lose-half-their-novelty",
+      "ins_indig-citation-churn-mentions-trend-line",
+      "ins_raschka-benchmark-harness-penalizes-long-outputs",
+      "ins_willison-learn-one-layer-down",
+      "ins_drasner-ai-reopens-the-wasm-decision"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "sebastian-raschka",
+      "sarah-drasner"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-19.md",
+      "date": "2026-12-19",
+      "title": "Long agent runs lose novelty, and why benchmark setup and metric choice can mislead",
+      "summary": "Five cards from December 12 to December 17 sources. Dan Shipper measures how new material halves in the second half of unattended agent runs. Kevin Indig says track mentions, not weekly citations. Sebastian Raschka shows a shared test harness can rank a verbose model low. Simon Willison and Sarah Drasner cover learning lower layers and rechecking the WebAssembly decision.",
+      "sources": [
+        "https://frontier.every.to/experiments/is-persistent-mode-actually-open-ended-every-unattended-run-hit-a-0-50x-novelty-half-life",
+        "https://library.growth-memo.com/p/citation-churn",
+        "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+        "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+        "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
+      ],
+      "insights_added": [
+        "ins_shipper-unattended-runs-lose-half-their-novelty",
+        "ins_indig-citation-churn-mentions-trend-line",
+        "ins_raschka-benchmark-harness-penalizes-long-outputs",
+        "ins_willison-learn-one-layer-down",
+        "ins_drasner-ai-reopens-the-wasm-decision"
+      ],
+      "operators_added": [
+        "sebastian-raschka",
+        "sarah-drasner"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-18.md",
       "date": "2026-12-18",
@@ -607,26 +639,6 @@
         "ins_solis-llms-txt-premature-parity"
       ],
       "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-19.md",
-      "date": "2026-11-19",
-      "title": "Buying before building, comprehension as prerequisite, and spec-writing as the last human hold",
-      "summary": "Three cards, one new operator. Mihail Eric, teaching Stanford's CS146S and leading AI at Monaco, names three engineering principles for AI-native development: buy tools to learn before you build, maintain comprehension as the prerequisite for reliable agent delegation, and treat spec-writing and code review as the two irreducible human choke points in a fully automated codebase.",
-      "sources": [
-        "https://latent.space/p/cs146s"
-      ],
-      "insights_added": [
-        "ins_eric-buy-to-learn-build-to-keep",
-        "ins_eric-comprehension-pace-output",
-        "ins_eric-spec-choke-human-advantage"
-      ],
-      "operators_added": [
-        "mihail-eric"
-      ],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

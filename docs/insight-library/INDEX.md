@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1452 insight cards
-- 588 operator profiles
+- 1457 insight cards
+- 590 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -379,7 +379,7 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (988)
+### Tier B (992)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -724,6 +724,7 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [`ins_indig-benchmark-citation-structure`](insights/ins_indig-benchmark-citation-structure.md) — Primary research earns 3.3x more AI citations than ordinary pages but only when structured as a comparison benchmark, not as narrative analysis _(Kevin Indig)_
 - [`ins_indig-brand-trust-overrides-ai-rank`](insights/ins_indig-brand-trust-overrides-ai-rank.md) — In AI search, trusted brands win regardless of recommendation position; rank is irrelevant when a known brand appears anywhere on the shortlist _(Kevin Indig)_
 - [`ins_indig-category-decline-ai-repricing`](insights/ins_indig-category-decline-ai-repricing.md) — When every brand in a content category declines together in AI search, the platform is repricing the category, not re-ranking competitors _(Kevin Indig)_
+- [`ins_indig-citation-churn-mentions-trend-line`](insights/ins_indig-citation-churn-mentions-trend-line.md) — Track brand mentions as the AI search trend line and treat citation swings as engine changes _(Kevin Indig)_
 - [`ins_indig-citation-share-not-raw-count`](insights/ins_indig-citation-share-not-raw-count.md) — AI citation counts mislead because model updates inflate the denominator, not your standing _(Kevin Indig)_
 - [`ins_indig-citation-vs-mention-depth-breadth`](insights/ins_indig-citation-vs-mention-depth-breadth.md) — AI search citations and brand recommendations respond to different inputs; depth drives recommendations while breadth tolerates citations _(Kevin Indig)_
 - [`ins_indig-content-substitutability-audit`](insights/ins_indig-content-substitutability-audit.md) — Google's demotion signal is content replaceability, not format or AI-generation volume _(Kevin Indig)_
@@ -966,6 +967,7 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [`ins_ranjeet-pratap-singh-ceo-office-role-not-for-salary-optimizers`](insights/ins_ranjeet-pratap-singh-ceo-office-role-not-for-salary-optimizers.md) — CEO's office roles should attract those optimizing for impact, not salary. _(Ranjeet Pratap Singh)_
 - [`ins_ranking-via-being-worthy`](insights/ins_ranking-via-being-worthy.md) — Ranking #1 isn't about beating competitors with tricks, it's about being genuinely worthy of #1 _(Tim Soulo)_
 - [`ins_rapti-gupta-99-bookings-century-goal`](insights/ins_rapti-gupta-99-bookings-century-goal.md) — Marketing ROI starts before the pipeline, track leading metrics or you lose the budget _(Rapti Gupta)_
+- [`ins_raschka-benchmark-harness-penalizes-long-outputs`](insights/ins_raschka-benchmark-harness-penalizes-long-outputs.md) — A shared minimal test harness can rank a model low because it never compacts context _(Sebastian Raschka)_
 - [`ins_ray-eeat-brand-offsite-signal`](insights/ins_ray-eeat-brand-offsite-signal.md) — AI search visibility depends on off-site brand reputation as much as on-site content, and publishing more content rarely improves either _(Lily Ray)_
 - [`ins_ray-publishing-cost-index-chaos`](insights/ins_ray-publishing-cost-index-chaos.md) — The economic friction of content production was the last quality gate in search; LLMs removed it _(Lily Ray)_
 - [`ins_ray-real-people-ai-search-footprint`](insights/ins_ray-real-people-ai-search-footprint.md) — Named experts with a verifiable cross-web footprint outperform optimization tactics across AI search and algorithm updates _(Lily Ray)_
@@ -1044,6 +1046,7 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [`ins_shipper-taste-agent-hill-climb`](insights/ins_shipper-taste-agent-hill-climb.md) — Building a copy-editing agent from 30,000 historical edits and hill-climbing the prompt against all past decisions encodes durable expert taste _(Dan Shipper)_
 - [`ins_shipper-tend-your-loop`](insights/ins_shipper-tend-your-loop.md) — When AI can execute multi-step tasks reliably, the knowledge worker's job shifts from doing the work to designing and tending the loops that do the work _(Dan Shipper)_
 - [`ins_shipper-token-spend-parity-break`](insights/ins_shipper-token-spend-parity-break.md) — Token spend is now the marginal production input, ending the PC-era parity between billionaire and solo builder _(Dan Shipper)_
+- [`ins_shipper-unattended-runs-lose-half-their-novelty`](insights/ins_shipper-unattended-runs-lose-half-their-novelty.md) — Long unattended agent runs find half as much new material in their second half _(Dan Shipper)_
 - [`ins_shivangi-gautam-word-salad-critique`](insights/ins_shivangi-gautam-word-salad-critique.md) — LinkedIn thought leadership is often word salad with no real point. _(Shivangi Gautam)_
 - [`ins_shleyner-conciseness-as-respect`](insights/ins_shleyner-conciseness-as-respect.md) — Conciseness is respect, every unnecessary word signals that you value your message more than the reader's time _(Eddie Shleyner)_
 - [`ins_shopify-native-migration-coding-agents`](insights/ins_shopify-native-migration-coding-agents.md) — One engineer with coding agents proved a native mobile migration feasible in one week _(Jason Kim)_
@@ -1292,6 +1295,7 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-hard-budget-caps-default`](insights/ins_willison-hard-budget-caps-default.md) — Hard spending caps must be the default for AI agent workloads, not an opt-in setting _(Simon Willison)_
 - [`ins_willison-incomplete-schema-agent-loop`](insights/ins_willison-incomplete-schema-agent-loop.md) — An instruction not to re-query information the agent already has causes guessing and retry loops when the held schema is incomplete _(Simon Willison)_
 - [`ins_willison-instruction-over-review`](insights/ins_willison-instruction-over-review.md) — Productive use of coding agents requires confident instruction and confident verification, not granular code review _(Simon Willison)_
+- [`ins_willison-learn-one-layer-down`](insights/ins_willison-learn-one-layer-down.md) — Learning the layer below your stack pays off, and AI makes that learning faster _(Simon Willison)_
 - [`ins_willison-lifecycle-cost-agents`](insights/ins_willison-lifecycle-cost-agents.md) — Coding agents collapse all three lifecycle costs of fragile automations, not just the upfront build cost _(Simon Willison)_
 - [`ins_willison-linting-as-agent-repair-input`](insights/ins_willison-linting-as-agent-repair-input.md) — Static analysis tools that explain each violation by rule give coding agents everything they need to fix an entire codebase automatically _(Simon Willison)_
 - [`ins_willison-llm-app-least-privilege`](insights/ins_willison-llm-app-least-privilege.md) — LLM-generated apps should be scoped to named stored queries only, with write access requiring explicit human approval at creation time _(Simon Willison)_
@@ -1369,7 +1373,7 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zukowski-widget-beats-social`](insights/ins_zukowski-widget-beats-social.md) — Steam algorithmic widget placement generates more sustained wishlist velocity than social media virality for indie games _(Chris Zukowski)_
 - [`ins_zukowski-wishlist-inflation-prediction-holds`](insights/ins_zukowski-wishlist-inflation-prediction-holds.md) — Steam wishlist inflation cut per-wishlist conversion in half since 2023, but wishlist count still predicts launch sales _(Chris Zukowski)_
 
-### Tier C (99)
+### Tier C (100)
 - [`ins_aayush-kumar-forced-lessons-from-daily-life`](insights/ins_aayush-kumar-forced-lessons-from-daily-life.md) — The best leadership lessons come from forced analogies from mundane life events _(Aayush Kumar)_
 - [`ins_action-tool-result-resume-format`](insights/ins_action-tool-result-resume-format.md) — Resume bullets land when written as Action + Tool + Result _(Roshni Chellani)_
 - [`ins_agent-ai-inbound25-agent-showcase`](insights/ins_agent-ai-inbound25-agent-showcase.md) — At INBOUND25 showcasing agents and gathering community ideas _(Agent.ai)_
@@ -1397,6 +1401,7 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [`ins_cris-thome-pmm-hiring-gtm-customer-insights`](insights/ins_cris-thome-pmm-hiring-gtm-customer-insights.md) — PMM role at Amilia: end-to-end GTM, deep customer insights, and product collaboration _(Cris Thome)_
 - [`ins_darcy-sordo-sales-enablement-builder`](insights/ins_darcy-sordo-sales-enablement-builder.md) — Builds and scales high-performing sales teams through enablement _(Darcy Sordo)_
 - [`ins_data-strategy-precedes-tool-strategy`](insights/ins_data-strategy-precedes-tool-strategy.md) — Data strategy precedes tool strategy in marketing automation _(Gartner)_
+- [`ins_drasner-ai-reopens-the-wasm-decision`](insights/ins_drasner-ai-reopens-the-wasm-decision.md) — AI lowers the cost of targeting WebAssembly and raises the need for portable sandboxes _(Sarah Drasner)_
 - [`ins_dyutismita-das-managing-hr-burnout`](insights/ins_dyutismita-das-managing-hr-burnout.md) — Managing HR burnout is a relatable struggle in the current work environment. _(Dyutismita Das)_
 - [`ins_elena-ostanina-core-pmm-foundations`](insights/ins_elena-ostanina-core-pmm-foundations.md) — Two core PMM foundations: user insights and lifecycle content marketing _(Elena Ostanina)_
 - [`ins_fishkin-zero-click-visitor-qualification`](insights/ins_fishkin-zero-click-visitor-qualification.md) — Conversion rates may rise as site traffic falls because platform-side research now pre-qualifies arriving visitors _(Rand Fishkin)_
@@ -1967,10 +1972,12 @@ _Generated 2026-12-18. Auto-built from frontmatter — do not edit by hand._
 - [Saniya Waghray Tyagi](operators/saniya-waghray-tyagi/README.md)
 - [Sanne IJspeerd](operators/sanne-ijspeerd/README.md)
 - [Sara Popken](operators/sara-popken/README.md)
+- [Sarah Drasner](operators/sarah-drasner/README.md)
 - [Sarah Levinger](operators/sarah-levinger/README.md)
 - [Sayash Kapoor](operators/sayash-kapoor/README.md)
 - [Scott Galloway](operators/scott-galloway/README.md)
 - [Sean Goedecke](operators/sean-goedecke/README.md)
+- [Sebastian Raschka](operators/sebastian-raschka/README.md)
 - [Sebastien Rankin](operators/sebastien-rankin/README.md)
 - [Seepiya Sahni](operators/seepiya-sahni/README.md)
 - [Seth Godin](operators/seth-godin/README.md)

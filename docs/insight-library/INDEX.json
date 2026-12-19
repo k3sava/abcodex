@@ -1,32 +1,37 @@
 {
-  "generated_at": "2026-12-18T01:34:02.612Z",
+  "generated_at": "2026-12-19T01:33:49.759Z",
   "counts": {
-    "insights": 1452,
-    "operators": 588,
+    "insights": 1457,
+    "operators": 590,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 201
+    "daily": 202
   },
   "latest_daily": {
-    "path": "daily/2026-12-18.md",
-    "date": "2026-12-18",
-    "title": "Exploration swarms need five parts, and Datasette's small design choices for agents and platforms",
-    "summary": "Four cards from December 13 to December 17 sources. Tom Tunguz lays out the five parts an exploratory agent swarm needs. Simon Willison covers a permission log that marks only the checks that gated an action, a tool whose help text lets agents write its input file, and a platform marker pattern for shipping your own build of a package.",
+    "path": "daily/2026-12-19.md",
+    "date": "2026-12-19",
+    "title": "Long agent runs lose novelty, and why benchmark setup and metric choice can mislead",
+    "summary": "Five cards from December 12 to December 17 sources. Dan Shipper measures how new material halves in the second half of unattended agent runs. Kevin Indig says track mentions, not weekly citations. Sebastian Raschka shows a shared test harness can rank a verbose model low. Simon Willison and Sarah Drasner cover learning lower layers and rechecking the WebAssembly decision.",
     "sources": [
-      "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
-      "https://simonwillison.net/2026/Dec/16/datasette/",
-      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+      "https://frontier.every.to/experiments/is-persistent-mode-actually-open-ended-every-unattended-run-hit-a-0-50x-novelty-half-life",
+      "https://library.growth-memo.com/p/citation-churn",
+      "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+      "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
     ],
     "insights_added": [
-      "ins_tunguz-exploration-swarm-five-elements",
-      "ins_willison-permission-checks-used-flag",
-      "ins_willison-agents-learn-yaml-from-help-text",
-      "ins_willison-platform-markers-ship-own-wheel"
+      "ins_shipper-unattended-runs-lose-half-their-novelty",
+      "ins_indig-citation-churn-mentions-trend-line",
+      "ins_raschka-benchmark-harness-penalizes-long-outputs",
+      "ins_willison-learn-one-layer-down",
+      "ins_drasner-ai-reopens-the-wasm-decision"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "sebastian-raschka",
+      "sarah-drasner"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
@@ -8540,6 +8545,32 @@
       "title": "Treat `.claude/` as a deployable artifact with versioning and rollback"
     },
     {
+      "path": "insights/ins_drasner-ai-reopens-the-wasm-decision.md",
+      "id": "ins_drasner-ai-reopens-the-wasm-decision",
+      "operator": "Sarah Drasner",
+      "operator_role": "Writer, sarah.dev",
+      "co_operators": [],
+      "source_url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "source_type": "essay",
+      "source_title": "Recalculating How We Use WebAssembly",
+      "source_date": "unknown",
+      "captured_date": "2026-12-19",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "strategy"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "excerpt",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 3, source: 3 }",
+      "tier": "C",
+      "related": [],
+      "raw_ref": "",
+      "title": "AI lowers the cost of targeting WebAssembly and raises the need for portable sandboxes"
+    },
+    {
       "path": "insights/ins_dream-role-marketer-who-loves.md",
       "id": "ins_dream-role-marketer-who-loves",
       "operator": "Dan Murphy",
@@ -14247,6 +14278,35 @@
       ],
       "raw_ref": "",
       "title": "When every brand in a content category declines together in AI search, the platform is repricing the category, not re-ranking competitors"
+    },
+    {
+      "path": "insights/ins_indig-citation-churn-mentions-trend-line.md",
+      "id": "ins_indig-citation-churn-mentions-trend-line",
+      "operator": "Kevin Indig",
+      "operator_role": "Growth advisor, author of the Growth Memo",
+      "co_operators": [],
+      "source_url": "https://library.growth-memo.com/p/citation-churn",
+      "source_type": "essay",
+      "source_title": "Citation churn",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-19",
+      "domain": [
+        "growth-demand",
+        "aeo"
+      ],
+      "lifecycle": [
+        "measurement"
+      ],
+      "maturity": "applied",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-citation-share-not-raw-count",
+        "ins_aeo-citation-rotation-makes-snapshots-worthless"
+      ],
+      "raw_ref": "",
+      "title": "Track brand mentions as the AI search trend line and treat citation swings as engine changes"
     },
     {
       "path": "insights/ins_indig-citation-share-not-raw-count.md",
@@ -25390,6 +25450,35 @@
       "raw_ref": "raw/linkedin/reactions/linkedin-reactions-2026-04-10.md"
     },
     {
+      "path": "insights/ins_raschka-benchmark-harness-penalizes-long-outputs.md",
+      "id": "ins_raschka-benchmark-harness-penalizes-long-outputs",
+      "operator": "Sebastian Raschka",
+      "operator_role": "LLM research engineer and author, Ahead of AI",
+      "co_operators": [],
+      "source_url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+      "source_type": "essay",
+      "source_title": "Kimi Wins on Intelligence, DeepSeek on Efficiency",
+      "source_date": "2026-12-16",
+      "captured_date": "2026-12-19",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "measurement"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-harness-benchmark-delta",
+        "ins_tunguz-harness-benchmark-lift"
+      ],
+      "raw_ref": "",
+      "title": "A shared minimal test harness can rank a model low because it never compacts context"
+    },
+    {
       "path": "insights/ins_ray-eeat-brand-offsite-signal.md",
       "id": "ins_ray-eeat-brand-offsite-signal",
       "operator": "Lily Ray",
@@ -28681,6 +28770,36 @@
       ],
       "raw_ref": "",
       "title": "Token spend is now the marginal production input, ending the PC-era parity between billionaire and solo builder"
+    },
+    {
+      "path": "insights/ins_shipper-unattended-runs-lose-half-their-novelty.md",
+      "id": "ins_shipper-unattended-runs-lose-half-their-novelty",
+      "operator": "Dan Shipper",
+      "operator_role": "CEO and co-founder, Every",
+      "co_operators": [],
+      "source_url": "https://frontier.every.to/experiments/is-persistent-mode-actually-open-ended-every-unattended-run-hit-a-0-50x-novelty-half-life",
+      "source_type": "research",
+      "source_title": "Is Persistent Mode Actually Open-Ended? Every Unattended Run Hit a 0.50× Novelty Half-Life",
+      "source_date": "2026-12-12",
+      "captured_date": "2026-12-19",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-exploration-swarm-five-elements",
+        "ins_shipper-front-brief-autonomous-run"
+      ],
+      "raw_ref": "",
+      "title": "Long unattended agent runs find half as much new material in their second half"
     },
     {
       "path": "insights/ins_shivangi-gautam-word-salad-critique.md",
@@ -38728,6 +38847,32 @@
       ],
       "raw_ref": "",
       "title": "Asking a model about an obscure open-source project it has no incentive to fabricate is a practical proxy for its training depth"
+    },
+    {
+      "path": "insights/ins_willison-learn-one-layer-down.md",
+      "id": "ins_willison-learn-one-layer-down",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette, independent AI engineer and writer",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "source_type": "post",
+      "source_title": "Comment on Ask HN: How do I stop getting dumber",
+      "source_date": "2026-12-15",
+      "captured_date": "2026-12-19",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "foundational",
+      "artifact_class": "excerpt",
+      "score": "{ originality: 3, specificity: 3, evidence: 3, transferability: 5, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Learning the layer below your stack pays off, and AI makes that learning faster"
     },
     {
       "path": "insights/ins_willison-lifecycle-cost-agents.md",
@@ -50294,6 +50439,22 @@
       "title": "Sara Popken"
     },
     {
+      "path": "operators/sarah-drasner/README.md",
+      "name": "Sarah Drasner",
+      "slug": "sarah-drasner",
+      "roles": [
+        "Writer, sarah.dev"
+      ],
+      "domains_active": [
+        "engineering"
+      ],
+      "captured_first": "2026-12-19",
+      "external": {
+        "website": "https://sarah.dev/"
+      },
+      "title": "Sarah Drasner"
+    },
+    {
       "path": "operators/sarah-levinger/README.md",
       "name": "Sarah Levinger",
       "slug": "sarah-levinger",
@@ -50375,6 +50536,25 @@
         "newsletter": "https://seangoedecke.com/"
       },
       "title": "Sean Goedecke"
+    },
+    {
+      "path": "operators/sebastian-raschka/README.md",
+      "name": "Sebastian Raschka",
+      "slug": "sebastian-raschka",
+      "roles": [
+        "LLM research engineer and independent researcher",
+        "Author, Ahead of AI newsletter and Build a Reasoning Model (From Scratch)"
+      ],
+      "domains_active": [
+        "engineering",
+        "ai-native"
+      ],
+      "captured_first": "2026-12-19",
+      "external": {
+        "website": "https://sebastianraschka.com/",
+        "newsletter": "https://magazine.sebastianraschka.com/"
+      },
+      "title": "Sebastian Raschka"
     },
     {
       "path": "operators/sebastien-rankin/README.md",
@@ -58016,6 +58196,33 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-19.md",
+      "date": "2026-12-19",
+      "title": "Long agent runs lose novelty, and why benchmark setup and metric choice can mislead",
+      "summary": "Five cards from December 12 to December 17 sources. Dan Shipper measures how new material halves in the second half of unattended agent runs. Kevin Indig says track mentions, not weekly citations. Sebastian Raschka shows a shared test harness can rank a verbose model low. Simon Willison and Sarah Drasner cover learning lower layers and rechecking the WebAssembly decision.",
+      "sources": [
+        "https://frontier.every.to/experiments/is-persistent-mode-actually-open-ended-every-unattended-run-hit-a-0-50x-novelty-half-life",
+        "https://library.growth-memo.com/p/citation-churn",
+        "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+        "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+        "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
+      ],
+      "insights_added": [
+        "ins_shipper-unattended-runs-lose-half-their-novelty",
+        "ins_indig-citation-churn-mentions-trend-line",
+        "ins_raschka-benchmark-harness-penalizes-long-outputs",
+        "ins_willison-learn-one-layer-down",
+        "ins_drasner-ai-reopens-the-wasm-decision"
+      ],
+      "operators_added": [
+        "sebastian-raschka",
+        "sarah-drasner"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-18.md",
       "date": "2026-12-18",

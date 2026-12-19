@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:34:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:33:52 GMT</lastBuildDate>
+    <item>
+      <title>Long agent runs lose novelty, and why benchmark setup and metric choice can mislead</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-19/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Five cards from December 12 to December 17 sources. Dan Shipper measures how new material halves in the second half of unattended agent runs. Kevin Indig says track mentions, not weekly citations. Sebastian Raschka shows a shared test harness can rank a verbose model low. Simon Willison and Sarah Drasner cover learning lower layers and rechecking the WebAssembly decision.</description>
+    </item>
     <item>
       <title>Exploration swarms need five parts, and Datasette&apos;s small design choices for agents and platforms</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-18/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-20/</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards, no new operators. Simon Willison on inverted-trust sandbox architecture for coding agents. Hamel Husain on the engineering harness as the real quality variable in production AI. Tom Tunguz on how NVIDIA&apos;s neocloud financing decisions affect customer-base diversification. Aleyda Solis on the capacity-displacement error of treating unproven AI-era signals at parity with proven technical fixes.</description>
-    </item>
-    <item>
-      <title>Buying before building, comprehension as prerequisite, and spec-writing as the last human hold</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-19/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-19/</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards, one new operator. Mihail Eric, teaching Stanford&apos;s CS146S and leading AI at Monaco, names three engineering principles for AI-native development: buy tools to learn before you build, maintain comprehension as the prerequisite for reliable agent delegation, and treat spec-writing and code review as the two irreducible human choke points in a fully automated codebase.</description>
     </item>
   </channel>
 </rss>
