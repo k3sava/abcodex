@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-20. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1457 insight cards
-- 590 operator profiles
+- 1462 insight cards
+- 591 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -379,7 +379,7 @@ _Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (992)
+### Tier B (997)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -699,6 +699,7 @@ _Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 - [`ins_husain-judge-context-rot`](insights/ins_husain-judge-context-rot.md) — Excess context in LLM judge prompts degrades accuracy; judges need only the evidence relevant to the specific failure _(Hamel Husain)_
 - [`ins_husain-model-cascade-routing`](insights/ins_husain-model-cascade-routing.md) — Route classification tasks to a small model when confident and a large model when uncertain to preserve accuracy while cutting inference cost _(Hamel Husain)_
 - [`ins_husain-product-before-evals`](insights/ins_husain-product-before-evals.md) — Most LLM evaluation failures trace to product design problems upstream of the model, not model capability _(Hamel Husain)_
+- [`ins_husain-read-benchmark-traces-before-trusting-score`](insights/ins_husain-read-benchmark-traces-before-trusting-score.md) — A public benchmark score is a claim you audit by reading its traces _(Hamel Husain)_
 - [`ins_husain-retrieval-first-hierarchy`](insights/ins_husain-retrieval-first-hierarchy.md) — Optimize retrieval and context before touching systems, and post-train only after exhausting both _(Hamel Husain)_
 - [`ins_husain-shankar-criteria-drift`](insights/ins_husain-shankar-criteria-drift.md) — Automated eval agents cannot detect failures that require your product's definition of good user experience _(Hamel Husain)_
 - [`ins_husain-triage-before-eval-tooling`](insights/ins_husain-triage-before-eval-tooling.md) — Teams must annotate raw LLM traces to discover failure modes before applying automated evaluation _(Hamel Husain)_
@@ -994,6 +995,7 @@ _Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 - [`ins_ronacher-language-choice-ai-era`](insights/ins_ronacher-language-choice-ai-era.md) — LLMs have dissolved the language-familiarity tax, turning programming language selection from a skill constraint into a deliberate preference _(Armin Ronacher)_
 - [`ins_ronacher-latent-powers-convergence`](insights/ins_ronacher-latent-powers-convergence.md) — LLMs nudge independent builders toward the same solutions by eliciting identical latent capabilities from shared models _(Armin Ronacher)_
 - [`ins_ronacher-reasoning-traces-as-text`](insights/ins_ronacher-reasoning-traces-as-text.md) — Reasoning traces in frontier models are text routed through special tokens by convention, not a separate cognitive process _(Armin Ronacher)_
+- [`ins_ronacher-running-program-is-a-test-oracle`](insights/ins_ronacher-running-program-is-a-test-oracle.md) — Any program you can run can supply the tests for its own reimplementation _(Armin Ronacher)_
 - [`ins_ronacher-safety-framing-access-restriction`](insights/ins_ronacher-safety-framing-access-restriction.md) — When safety restrictions align with financial incentives, treat the safety rationale as suspect _(Armin Ronacher)_
 - [`ins_rory-woodbridge-launch-tier-not-debate`](insights/ins_rory-woodbridge-launch-tier-not-debate.md) — Engineering ships every 2.8 weeks on average now. Without a tier system, every release becomes a launch debate. _(Rory Woodbridge)_
 - [`ins_rory-woodbridge-pmm-craft-common-language`](insights/ins_rory-woodbridge-pmm-craft-common-language.md) — The hard PMM hire is interpersonal craft: the ability to find a common language for the whole company to talk about the product _(Rory Woodbridge)_
@@ -1027,6 +1029,7 @@ _Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 - [`ins_shaambhav-shankar-ai-kills-excuses-for-marketers`](insights/ins_shaambhav-shankar-ai-kills-excuses-for-marketers.md) — With AI, excuses about time or skill are dead, marketers must be fast executors who break things. _(Shaambhav Shankar)_
 - [`ins_shaambhav-shankar-b2b-marketing-is-stuck-in-2010`](insights/ins_shaambhav-shankar-b2b-marketing-is-stuck-in-2010.md) — Most B2B marketing is still functioning like it's 2010, following a boring playbook that causes stagnation. _(Shaambhav Shankar)_
 - [`ins_shahali-ai-sales-quota-amplification`](insights/ins_shahali-ai-sales-quota-amplification.md) — AI-era sales reps carry multiples-higher quotas, forcing quarterly comp resets _(Bardia Shahali)_
+- [`ins_shankar-prune-with-sql-before-ai-functions`](insights/ins_shankar-prune-with-sql-before-ai-functions.md) — Filter agent traces with plain SQL first and call the model on what is left _(Shreya Shankar)_
 - [`ins_sharing-publicly-same-reason-shared`](insights/ins_sharing-publicly-same-reason-shared.md) — We're sharing V2 publicly for the same reason we shared V1: every company needs a frame _(Wade Foster)_
 - [`ins_shiebler-build-to-learn`](insights/ins_shiebler-build-to-learn.md) — When implementation cost collapses, building a rough prototype beats upfront technical design _(Dan Shiebler)_
 - [`ins_shiebler-prd-refusal`](insights/ins_shiebler-prd-refusal.md) — When agents can build anything quickly, the PRD's primary function shifts from specifying what to build to deciding what not to build _(Dan Shiebler)_
@@ -1270,6 +1273,7 @@ _Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-astra-code-driven-video`](insights/ins_willison-astra-code-driven-video.md) — GPT-6.3 Astra creates video by writing a custom animation engine in code, not by invoking a video generation model _(Simon Willison)_
 - [`ins_willison-benchmark-agent-decoupling`](insights/ins_willison-benchmark-agent-decoupling.md) — Single-task visual benchmarks have decoupled from frontier model rankings; agentic tool-calling reliability now differentiates model performance _(Simon Willison)_
 - [`ins_willison-blender-headless-agent-loop`](insights/ins_willison-blender-headless-agent-loop.md) — Giving a coding agent access to a professional visual tool with a Python API enables autonomous render-inspect-edit iteration without human direction between rounds _(Simon Willison)_
+- [`ins_willison-build-your-own-benchmark`](insights/ins_willison-build-your-own-benchmark.md) — A personal benchmark built from your own tasks beats any public leaderboard _(Simon Willison)_
 - [`ins_willison-capability-unlocks-agents`](insights/ins_willison-capability-unlocks-agents.md) — Model capability crossing a threshold triggers agentic adoption sharply, not gradually _(Simon Willison)_
 - [`ins_willison-cloud-budget-caps-default`](insights/ins_willison-cloud-budget-caps-default.md) — AI coding agents remove the friction that kept cloud spending under control, requiring hard budget caps as the opt-out default _(Simon Willison)_
 - [`ins_willison-code-driven-images-beat-image-models`](insights/ins_willison-code-driven-images-beat-image-models.md) — For editable, non-photorealistic work, text-LLM-generated SVG and code now outperforms dedicated image model output _(Simon Willison)_
@@ -1338,6 +1342,7 @@ _Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 - [`ins_working-really-hard-smart-storylane`](insights/ins_working-really-hard-smart-storylane.md) — We are working really hard and smart Storylane. My calendar goes from 8 AM to midnight _(Nalin Senthamil)_
 - [`ins_write-like-you-speak`](insights/ins_write-like-you-speak.md) — Voice quirks aren't bugs, they're the only thing AI cannot replicate _(Dave Harland)_
 - [`ins_xcode27-agent-skills-portability`](insights/ins_xcode27-agent-skills-portability.md) — Xcode 27 Agent Skills make Apple-endorsed AI knowledge portable across Claude, Codex, and Cursor _(Antoine van der Lee)_
+- [`ins_xu-ai-design-tools-start-broad-then-cut`](insights/ins_xu-ai-design-tools-start-broad-then-cut.md) — AI design tools start with too much, so the designer's job becomes cutting _(Hang Xu)_
 - [`ins_y-combinator-ai-form-fill-autonomy`](insights/ins_y-combinator-ai-form-fill-autonomy.md) — Autonomous AI agents for niche B2B workflows can save double-digit hours weekly _(Y Combinator)_
 - [`ins_yael-davidowitz-pmm-shifts-consolidation-elevation`](insights/ins_yael-davidowitz-pmm-shifts-consolidation-elevation.md) — Product marketing is being elevated while in-house roles contract. _(Yael Davidowitz)_
 - [`ins_yan-eval-attention-bottleneck`](insights/ins_yan-eval-attention-bottleneck.md) — Token cost per eval task is the wrong efficiency metric because human review time, not compute, constrains how fast evals improve _(Eugene Yan)_
@@ -1708,6 +1713,7 @@ _Generated 2026-12-19. Auto-built from frontmatter — do not edit by hand._
 - [Hamel Husain](operators/hamel-husain/README.md)
 - [Hamna Aslam Kahn](operators/hamna-aslam-kahn/README.md)
 - [Hamza Farooq](operators/hamza-farooq/README.md)
+- [Hang Xu](operators/hang-xu/README.md)
 - [Hans Dekker](operators/hans-dekker/README.md)
 - [Hardik Gupta](operators/hardik-gupta/README.md)
 - [Harrison Chase](operators/harrison-chase/README.md)
