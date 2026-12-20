@@ -1,36 +1,35 @@
 {
-  "generated_at": "2026-12-19T01:33:49.759Z",
+  "generated_at": "2026-12-20T01:33:17.726Z",
   "counts": {
-    "insights": 1457,
-    "operators": 590,
+    "insights": 1462,
+    "operators": 591,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 202
+    "daily": 203
   },
   "latest_daily": {
-    "path": "daily/2026-12-19.md",
-    "date": "2026-12-19",
-    "title": "Long agent runs lose novelty, and why benchmark setup and metric choice can mislead",
-    "summary": "Five cards from December 12 to December 17 sources. Dan Shipper measures how new material halves in the second half of unattended agent runs. Kevin Indig says track mentions, not weekly citations. Sebastian Raschka shows a shared test harness can rank a verbose model low. Simon Willison and Sarah Drasner cover learning lower layers and rechecking the WebAssembly decision.",
+    "path": "daily/2026-12-20.md",
+    "date": "2026-12-20",
+    "title": "Public benchmarks need an audit, and AI tools hand you too much to start",
+    "summary": "Five cards from December 13 to December 18 sources. Hamel Husain and Simon Willison say distrust public benchmark scores. Shreya Shankar prunes before calling the model. Armin Ronacher uses a running program as a test oracle. Hang Xu says AI design tools make subtraction the job.",
     "sources": [
-      "https://frontier.every.to/experiments/is-persistent-mode-actually-open-ended-every-unattended-run-hit-a-0-50x-novelty-half-life",
-      "https://library.growth-memo.com/p/citation-churn",
-      "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
-      "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
+      "https://hamel.dev/blog/posts/benchmarks/",
+      "https://spoken.md/episode/simon-willison-ai-agents-made-me-more-productive-so-1000807642062",
+      "https://content.delphi.co/hamel/how-to-analyze-agent-traces-at-e3ee173de7f9",
+      "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "https://simonwillison.net/2026/Dec/18/hang-xu/"
     ],
     "insights_added": [
-      "ins_shipper-unattended-runs-lose-half-their-novelty",
-      "ins_indig-citation-churn-mentions-trend-line",
-      "ins_raschka-benchmark-harness-penalizes-long-outputs",
-      "ins_willison-learn-one-layer-down",
-      "ins_drasner-ai-reopens-the-wasm-decision"
+      "ins_husain-read-benchmark-traces-before-trusting-score",
+      "ins_willison-build-your-own-benchmark",
+      "ins_shankar-prune-with-sql-before-ai-functions",
+      "ins_ronacher-running-program-is-a-test-oracle",
+      "ins_xu-ai-design-tools-start-broad-then-cut"
     ],
     "operators_added": [
-      "sebastian-raschka",
-      "sarah-drasner"
+      "hang-xu"
     ],
     "patterns_added": [],
     "playbooks_added": [],
@@ -13371,6 +13370,38 @@
       "related": [],
       "raw_ref": "",
       "title": "Most LLM evaluation failures trace to product design problems upstream of the model, not model capability"
+    },
+    {
+      "path": "insights/ins_husain-read-benchmark-traces-before-trusting-score.md",
+      "id": "ins_husain-read-benchmark-traces-before-trusting-score",
+      "operator": "Hamel Husain",
+      "operator_role": "Machine learning engineer; independent AI evals consultant and educator",
+      "co_operators": [
+        "Antaripa Saha"
+      ],
+      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source_type": "essay",
+      "source_title": "Lies, Damned Lies, and AI Benchmarks",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-20",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "measurement-experimentation"
+      ],
+      "maturity": "applied",
+      "artifact_class": "workflow",
+      "score": "{ originality: 3, specificity: 5, evidence: 4, transferability: 5, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_yan-eval-grader-errors-persist",
+        "ins_husain-product-before-evals"
+      ],
+      "raw_ref": "",
+      "title": "A public benchmark score is a claim you audit by reading its traces"
     },
     {
       "path": "insights/ins_husain-retrieval-first-hierarchy.md",
@@ -26739,6 +26770,34 @@
       "title": "Reasoning traces in frontier models are text routed through special tokens by convention, not a separate cognitive process"
     },
     {
+      "path": "insights/ins_ronacher-running-program-is-a-test-oracle.md",
+      "id": "ins_ronacher-running-program-is-a-test-oracle",
+      "operator": "Armin Ronacher",
+      "operator_role": "Creator of Flask; software engineer and independent writer on programming and AI",
+      "co_operators": [],
+      "source_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "source_type": "essay",
+      "source_title": "A Language For Nobody",
+      "source_date": "2026-12-13",
+      "captured_date": "2026-12-20",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "workflow",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_ronacher-language-choice-ai-era"
+      ],
+      "raw_ref": "",
+      "title": "Any program you can run can supply the tests for its own reimplementation"
+    },
+    {
       "path": "insights/ins_ronacher-safety-framing-access-restriction.md",
       "id": "ins_ronacher-safety-framing-access-restriction",
       "operator": "Armin Ronacher",
@@ -28087,6 +28146,35 @@
       "tier": "C",
       "related": [],
       "raw_ref": "raw/linkedin/reactions/linkedin-reactions-2026-04-10.md"
+    },
+    {
+      "path": "insights/ins_shankar-prune-with-sql-before-ai-functions.md",
+      "id": "ins_shankar-prune-with-sql-before-ai-functions",
+      "operator": "Shreya Shankar",
+      "operator_role": "Researcher on reliable LLM systems and evals",
+      "co_operators": [],
+      "source_url": "https://content.delphi.co/hamel/how-to-analyze-agent-traces-at-e3ee173de7f9",
+      "source_type": "talk",
+      "source_title": "How to Analyze Agent Traces at Scale For Evals",
+      "source_date": "2026-12-18",
+      "captured_date": "2026-12-20",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "measurement-experimentation"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "playbook",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_husain-read-benchmark-traces-before-trusting-score"
+      ],
+      "raw_ref": "",
+      "title": "Filter agent traces with plain SQL first and call the model on what is left"
     },
     {
       "path": "insights/ins_shape-up-appetite-not-estimate.md",
@@ -38036,6 +38124,35 @@
       "title": "Giving a coding agent access to a professional visual tool with a Python API enables autonomous render-inspect-edit iteration without human direction between rounds"
     },
     {
+      "path": "insights/ins_willison-build-your-own-benchmark.md",
+      "id": "ins_willison-build-your-own-benchmark",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; independent writer on LLMs and agentic engineering",
+      "co_operators": [],
+      "source_url": "https://spoken.md/episode/simon-willison-ai-agents-made-me-more-productive-so-1000807642062",
+      "source_type": "podcast",
+      "source_title": "Simon Willison: AI Agents Made Me More Productive. So Why Am I Working Harder?",
+      "source_date": "2026-12-15",
+      "captured_date": "2026-12-20",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "measurement-experimentation"
+      ],
+      "maturity": "applied",
+      "artifact_class": "workflow",
+      "score": "{ originality: 3, specificity: 3, evidence: 3, transferability: 5, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_husain-read-benchmark-traces-before-trusting-score"
+      ],
+      "raw_ref": "",
+      "title": "A personal benchmark built from your own tasks beats any public leaderboard"
+    },
+    {
       "path": "insights/ins_willison-capability-unlocks-agents.md",
       "id": "ins_willison-capability-unlocks-agents",
       "operator": "Simon Willison",
@@ -40299,6 +40416,32 @@
       ],
       "raw_ref": "",
       "title": "Xcode 27 Agent Skills make Apple-endorsed AI knowledge portable across Claude, Codex, and Cursor"
+    },
+    {
+      "path": "insights/ins_xu-ai-design-tools-start-broad-then-cut.md",
+      "id": "ins_xu-ai-design-tools-start-broad-then-cut",
+      "operator": "Hang Xu",
+      "operator_role": "Product design practitioner, writing on LinkedIn",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source_type": "post",
+      "source_title": "A quote from Hang Xu",
+      "source_date": "2026-12-18",
+      "captured_date": "2026-12-20",
+      "domain": [
+        "ai-native",
+        "design"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 3, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "AI design tools start with too much, so the designer's job becomes cutting"
     },
     {
       "path": "insights/ins_y-combinator-ai-form-fill-autonomy.md",
@@ -45721,6 +45864,21 @@
         "website": "https://traversaal.ai"
       },
       "title": "Hamza Farooq"
+    },
+    {
+      "path": "operators/hang-xu/README.md",
+      "name": "Hang Xu",
+      "slug": "hang-xu",
+      "roles": [
+        "Product design practitioner who writes on LinkedIn"
+      ],
+      "domains_active": [
+        "ai-native",
+        "design"
+      ],
+      "captured_first": "2026-12-20",
+      "external": "",
+      "title": "Hang Xu"
     },
     {
       "path": "operators/hans-dekker/README.md",
@@ -58196,6 +58354,32 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-20.md",
+      "date": "2026-12-20",
+      "title": "Public benchmarks need an audit, and AI tools hand you too much to start",
+      "summary": "Five cards from December 13 to December 18 sources. Hamel Husain and Simon Willison say distrust public benchmark scores. Shreya Shankar prunes before calling the model. Armin Ronacher uses a running program as a test oracle. Hang Xu says AI design tools make subtraction the job.",
+      "sources": [
+        "https://hamel.dev/blog/posts/benchmarks/",
+        "https://spoken.md/episode/simon-willison-ai-agents-made-me-more-productive-so-1000807642062",
+        "https://content.delphi.co/hamel/how-to-analyze-agent-traces-at-e3ee173de7f9",
+        "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+        "https://simonwillison.net/2026/Dec/18/hang-xu/"
+      ],
+      "insights_added": [
+        "ins_husain-read-benchmark-traces-before-trusting-score",
+        "ins_willison-build-your-own-benchmark",
+        "ins_shankar-prune-with-sql-before-ai-functions",
+        "ins_ronacher-running-program-is-a-test-oracle",
+        "ins_xu-ai-design-tools-start-broad-then-cut"
+      ],
+      "operators_added": [
+        "hang-xu"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-19.md",
       "date": "2026-12-19",
