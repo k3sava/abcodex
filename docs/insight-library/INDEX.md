@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-20. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-21. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1462 insight cards
-- 591 operator profiles
+- 1465 insight cards
+- 592 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -379,7 +379,7 @@ _Generated 2026-12-20. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (997)
+### Tier B (1000)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -521,6 +521,9 @@ _Generated 2026-12-20. Auto-built from frontmatter — do not edit by hand._
 - [`ins_case-study-customer-as-hero`](insights/ins_case-study-customer-as-hero.md) — Information in narrative form is 22x more memorable. Integrate the metric into the moment. _(Joel Klettke)_
 - [`ins_casey-hill-aeo-structural-prominence`](insights/ins_casey-hill-aeo-structural-prominence.md) — Structural prominence in nav, headers, and footer predicts LLM citation rates more reliably than body content alone _(Casey Hill)_
 - [`ins_casey-hill-structural-prominence-llm-citations`](insights/ins_casey-hill-structural-prominence-llm-citations.md) — Nav and footer placement is a first-class LLM relevance signal, independent of page content. _(Casey Hill)_
+- [`ins_ceglowski-ai-ended-writing-as-proof-of-effort`](insights/ins_ceglowski-ai-ended-writing-as-proof-of-effort.md) — AI ended writing as proof of effort, so text-gated institutions lose their filter _(Maciej Cegłowski)_
+- [`ins_ceglowski-code-text-divide-splits-ai-belief`](insights/ins_ceglowski-code-text-divide-splits-ai-belief.md) — People who use AI for code are convinced, and people who only see its text are not _(Maciej Cegłowski)_
+- [`ins_ceglowski-personal-vouching-replaces-documents`](insights/ins_ceglowski-personal-vouching-replaces-documents.md) — When text can be faked, trust moves to people who vouch for other people _(Maciej Cegłowski)_
 - [`ins_changing-everything-faster-than-most`](insights/ins_changing-everything-faster-than-most.md) — AI is changing everything. Faster than most people are ready for _(Dan Murphy)_
 - [`ins_chase-agent-infra-rebuild-tax`](insights/ins_chase-agent-infra-rebuild-tax.md) — The primary cost in production agent development is rebuilding the same infrastructure per project _(Harrison Chase)_
 - [`ins_chase-agent-memory-next-frontier`](insights/ins_chase-agent-memory-next-frontier.md) — Persistent memory is the defining capability gap for AI agents. Without it, horizontal agents cannot differentiate. _(Harrison Chase)_
@@ -1828,6 +1831,7 @@ _Generated 2026-12-20. Auto-built from frontmatter — do not edit by hand._
 - [Liza Adams](operators/liza-adams/README.md)
 - [Lola Han](operators/lola-han/README.md)
 - [Lorelei Whitman](operators/lorelei-whitman/README.md)
+- [Maciej Cegłowski](operators/maciej-ce-owski/README.md)
 - [Maddy Hirshan](operators/maddy-hirshan/README.md)
 - [Madeleine Work](operators/madeleine-work/README.md)
 - [Madhav Bhandari](operators/madhav-bhandari/README.md)

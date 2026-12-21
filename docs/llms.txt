@@ -4,7 +4,7 @@
 
 The codex is a structured corpus of cross-domain operator wisdom across product, PMM, GTM, AI-native, design, engineering, leadership, sales, growth, research, and founder craft. Every claim traces back to its primary source. Insights carry mechanism, conditions, evidence, signals, counter-evidence, and cross-references.
 
-Counts: 1462 insights · 591 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 365 tier-A claims.
+Counts: 1465 insights · 592 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 365 tier-A claims.
 
 ## Index
 
@@ -26,7 +26,7 @@ Counts: 1462 insights · 591 operators · 46 synthesis patterns · 11 contradict
 
 Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged with one or more domains.
 
-- [ai-native](https://abcodex.iamkesava.com/d/ai-native/) — 565 insights
+- [ai-native](https://abcodex.iamkesava.com/d/ai-native/) — 568 insights
 - [pmm](https://abcodex.iamkesava.com/d/pmm/) — 490 insights
 - [engineering](https://abcodex.iamkesava.com/d/engineering/) — 281 insights
 - [growth-demand](https://abcodex.iamkesava.com/d/growth-demand/) — 208 insights
@@ -41,8 +41,8 @@ Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged wit
 - [growth](https://abcodex.iamkesava.com/d/growth/) — 68 insights
 - [founder-craft](https://abcodex.iamkesava.com/d/founder-craft/) — 67 insights
 - [aeo](https://abcodex.iamkesava.com/d/aeo/) — 61 insights
+- [future-of-work](https://abcodex.iamkesava.com/d/future-of-work/) — 57 insights
 - [agentic-coding](https://abcodex.iamkesava.com/d/agentic-coding/) — 57 insights
-- [future-of-work](https://abcodex.iamkesava.com/d/future-of-work/) — 54 insights
 - [sales](https://abcodex.iamkesava.com/d/sales/) — 45 insights
 - [engineering-ai-eng](https://abcodex.iamkesava.com/d/engineering-ai-eng/) — 42 insights
 - [hiring](https://abcodex.iamkesava.com/d/hiring/) — 40 insights
@@ -162,4 +162,4 @@ Every page emits Schema.org @graph: Article + BreadcrumbList + FAQPage + Speakab
 
 - [GitHub repository](https://github.com/k3sava/abcodex): MIT licensed. Insights are open source; raw sources retain original copyright.
 
-Last updated: 2026-12-20.
+Last updated: 2026-12-21.
