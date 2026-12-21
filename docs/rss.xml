@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:33:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:33:49 GMT</lastBuildDate>
+    <item>
+      <title>AI splits believers from skeptics by what they touch, and strips the price from text</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-21/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Three cards from one December 16 essay by Maciej Cegłowski. People who use AI for code are convinced, people who meet it through text are not. Writing no longer proves effort. Trust may move to people who vouch for people.</description>
+    </item>
     <item>
       <title>Public benchmarks need an audit, and AI tools hand you too much to start</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-20/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-22/</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
       <description>Three cards, no new operators. Tom Tunguz on how public markets cap revenue multiples once a company crosses $1T enterprise value. Tom Tunguz on the unified columnar format replacing separate AI data stores. Simon Willison on routing all browser requests through a service worker to run a full Python app client-side.</description>
-    </item>
-    <item>
-      <title>Agent clones vs. living projects, and two measurement gaps in AI search attribution</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-21/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-21/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards, one new operator. Daniel Stenberg on why an AI-generated code clone accumulates no maintenance. Kevin Indig&apos;s Q4 2026 AI search meta-analysis yields two new measurement findings: a third of AI search citations appear only in fan-out sub-queries that standard monitoring tools never see, and more than 6 in 10 AI search domain appearances name no brand at all.</description>
     </item>
   </channel>
 </rss>

@@ -1,35 +1,29 @@
 {
-  "generated_at": "2026-12-20T01:33:17.726Z",
+  "generated_at": "2026-12-21T01:33:45.471Z",
   "counts": {
-    "insights": 1462,
-    "operators": 591,
+    "insights": 1465,
+    "operators": 592,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 203
+    "daily": 204
   },
   "latest_daily": {
-    "path": "daily/2026-12-20.md",
-    "date": "2026-12-20",
-    "title": "Public benchmarks need an audit, and AI tools hand you too much to start",
-    "summary": "Five cards from December 13 to December 18 sources. Hamel Husain and Simon Willison say distrust public benchmark scores. Shreya Shankar prunes before calling the model. Armin Ronacher uses a running program as a test oracle. Hang Xu says AI design tools make subtraction the job.",
+    "path": "daily/2026-12-21.md",
+    "date": "2026-12-21",
+    "title": "AI splits believers from skeptics by what they touch, and strips the price from text",
+    "summary": "Three cards from one December 16 essay by Maciej Cegłowski. People who use AI for code are convinced, people who meet it through text are not. Writing no longer proves effort. Trust may move to people who vouch for people.",
     "sources": [
-      "https://hamel.dev/blog/posts/benchmarks/",
-      "https://spoken.md/episode/simon-willison-ai-agents-made-me-more-productive-so-1000807642062",
-      "https://content.delphi.co/hamel/how-to-analyze-agent-traces-at-e3ee173de7f9",
-      "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "https://simonwillison.net/2026/Dec/18/hang-xu/"
+      "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
     ],
     "insights_added": [
-      "ins_husain-read-benchmark-traces-before-trusting-score",
-      "ins_willison-build-your-own-benchmark",
-      "ins_shankar-prune-with-sql-before-ai-functions",
-      "ins_ronacher-running-program-is-a-test-oracle",
-      "ins_xu-ai-design-tools-start-broad-then-cut"
+      "ins_ceglowski-code-text-divide-splits-ai-belief",
+      "ins_ceglowski-ai-ended-writing-as-proof-of-effort",
+      "ins_ceglowski-personal-vouching-replaces-documents"
     ],
     "operators_added": [
-      "hang-xu"
+      "maciej-ce-owski"
     ],
     "patterns_added": [],
     "playbooks_added": [],
@@ -5674,6 +5668,84 @@
       ],
       "raw_ref": "raw/podcasts/aishwarya-naresh-reganti-kiriti-badam--ai-product-design-non-determinism--2026-04-28.md",
       "title": "Continuous Calibration, Continuous Development (CCCD) is the operating loop for AI products"
+    },
+    {
+      "path": "insights/ins_ceglowski-ai-ended-writing-as-proof-of-effort.md",
+      "id": "ins_ceglowski-ai-ended-writing-as-proof-of-effort",
+      "operator": "Maciej Cegłowski",
+      "operator_role": "Writer, Idle Words",
+      "co_operators": [],
+      "source_url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source_type": "essay",
+      "source_title": "Notes From Atop the AI Summit",
+      "source_date": "2026-12-16",
+      "captured_date": "2026-12-21",
+      "domain": [
+        "ai-native",
+        "future-of-work"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 3, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "AI ended writing as proof of effort, so text-gated institutions lose their filter"
+    },
+    {
+      "path": "insights/ins_ceglowski-code-text-divide-splits-ai-belief.md",
+      "id": "ins_ceglowski-code-text-divide-splits-ai-belief",
+      "operator": "Maciej Cegłowski",
+      "operator_role": "Writer, Idle Words",
+      "co_operators": [],
+      "source_url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source_type": "essay",
+      "source_title": "Notes From Atop the AI Summit",
+      "source_date": "2026-12-16",
+      "captured_date": "2026-12-21",
+      "domain": [
+        "ai-native",
+        "future-of-work"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 3, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "People who use AI for code are convinced, and people who only see its text are not"
+    },
+    {
+      "path": "insights/ins_ceglowski-personal-vouching-replaces-documents.md",
+      "id": "ins_ceglowski-personal-vouching-replaces-documents",
+      "operator": "Maciej Cegłowski",
+      "operator_role": "Writer, Idle Words",
+      "co_operators": [],
+      "source_url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source_type": "essay",
+      "source_title": "Notes From Atop the AI Summit",
+      "source_date": "2026-12-16",
+      "captured_date": "2026-12-21",
+      "domain": [
+        "ai-native",
+        "future-of-work"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 3, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "When text can be faked, trust moves to people who vouch for other people"
     },
     {
       "path": "insights/ins_changing-everything-faster-than-most.md",
@@ -47930,6 +48002,23 @@
       "title": "Lorelei Whitman"
     },
     {
+      "path": "operators/maciej-ce-owski/README.md",
+      "name": "Maciej Cegłowski",
+      "slug": "maciej-ce-owski",
+      "roles": [
+        "Writer, Idle Words"
+      ],
+      "domains_active": [
+        "ai-native",
+        "future-of-work"
+      ],
+      "captured_first": "2026-12-21",
+      "external": {
+        "website": "https://idlewords.com"
+      },
+      "title": "Maciej Cegłowski"
+    },
+    {
       "path": "operators/maddy-hirshan/README.md",
       "name": "Maddy Hirshan",
       "slug": "maddy-hirshan",
@@ -58354,6 +58443,26 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-21.md",
+      "date": "2026-12-21",
+      "title": "AI splits believers from skeptics by what they touch, and strips the price from text",
+      "summary": "Three cards from one December 16 essay by Maciej Cegłowski. People who use AI for code are convinced, people who meet it through text are not. Writing no longer proves effort. Trust may move to people who vouch for people.",
+      "sources": [
+        "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+      ],
+      "insights_added": [
+        "ins_ceglowski-code-text-divide-splits-ai-belief",
+        "ins_ceglowski-ai-ended-writing-as-proof-of-effort",
+        "ins_ceglowski-personal-vouching-replaces-documents"
+      ],
+      "operators_added": [
+        "maciej-ce-owski"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-20.md",
       "date": "2026-12-20",

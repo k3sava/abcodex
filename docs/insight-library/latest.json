@@ -1,32 +1,46 @@
 {
-  "generated_at": "2026-12-20T01:33:17.762Z",
+  "generated_at": "2026-12-21T01:33:45.498Z",
   "latest_daily": {
-    "path": "daily/2026-12-20.md",
-    "date": "2026-12-20",
-    "title": "Public benchmarks need an audit, and AI tools hand you too much to start",
-    "summary": "Five cards from December 13 to December 18 sources. Hamel Husain and Simon Willison say distrust public benchmark scores. Shreya Shankar prunes before calling the model. Armin Ronacher uses a running program as a test oracle. Hang Xu says AI design tools make subtraction the job.",
+    "path": "daily/2026-12-21.md",
+    "date": "2026-12-21",
+    "title": "AI splits believers from skeptics by what they touch, and strips the price from text",
+    "summary": "Three cards from one December 16 essay by Maciej Cegłowski. People who use AI for code are convinced, people who meet it through text are not. Writing no longer proves effort. Trust may move to people who vouch for people.",
     "sources": [
-      "https://hamel.dev/blog/posts/benchmarks/",
-      "https://spoken.md/episode/simon-willison-ai-agents-made-me-more-productive-so-1000807642062",
-      "https://content.delphi.co/hamel/how-to-analyze-agent-traces-at-e3ee173de7f9",
-      "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "https://simonwillison.net/2026/Dec/18/hang-xu/"
+      "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
     ],
     "insights_added": [
-      "ins_husain-read-benchmark-traces-before-trusting-score",
-      "ins_willison-build-your-own-benchmark",
-      "ins_shankar-prune-with-sql-before-ai-functions",
-      "ins_ronacher-running-program-is-a-test-oracle",
-      "ins_xu-ai-design-tools-start-broad-then-cut"
+      "ins_ceglowski-code-text-divide-splits-ai-belief",
+      "ins_ceglowski-ai-ended-writing-as-proof-of-effort",
+      "ins_ceglowski-personal-vouching-replaces-documents"
     ],
     "operators_added": [
-      "hang-xu"
+      "maciej-ce-owski"
     ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-21.md",
+      "date": "2026-12-21",
+      "title": "AI splits believers from skeptics by what they touch, and strips the price from text",
+      "summary": "Three cards from one December 16 essay by Maciej Cegłowski. People who use AI for code are convinced, people who meet it through text are not. Writing no longer proves effort. Trust may move to people who vouch for people.",
+      "sources": [
+        "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+      ],
+      "insights_added": [
+        "ins_ceglowski-code-text-divide-splits-ai-belief",
+        "ins_ceglowski-ai-ended-writing-as-proof-of-effort",
+        "ins_ceglowski-personal-vouching-replaces-documents"
+      ],
+      "operators_added": [
+        "maciej-ce-owski"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-20.md",
       "date": "2026-12-20",
@@ -621,27 +635,6 @@
         "ins_willison-python-browser-service-worker"
       ],
       "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-21.md",
-      "date": "2026-11-21",
-      "title": "Agent clones vs. living projects, and two measurement gaps in AI search attribution",
-      "summary": "Three cards, one new operator. Daniel Stenberg on why an AI-generated code clone accumulates no maintenance. Kevin Indig's Q4 2026 AI search meta-analysis yields two new measurement findings: a third of AI search citations appear only in fan-out sub-queries that standard monitoring tools never see, and more than 6 in 10 AI search domain appearances name no brand at all.",
-      "sources": [
-        "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
-        "https://www.growth-memo.com/p/ai-search-meta-analysis-q4-2026"
-      ],
-      "insights_added": [
-        "ins_stenberg-agent-clone-maintenance-gap",
-        "ins_indig-fanout-citation-blind-spot",
-        "ins_indig-ghost-citation-brand-gap"
-      ],
-      "operators_added": [
-        "daniel-stenberg"
-      ],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []
