@@ -4,7 +4,7 @@
 
 The codex is a structured corpus of cross-domain operator wisdom across product, PMM, GTM, AI-native, design, engineering, leadership, sales, growth, research, and founder craft. Every claim traces back to its primary source. Insights carry mechanism, conditions, evidence, signals, counter-evidence, and cross-references.
 
-Counts: 1465 insights · 592 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 365 tier-A claims.
+Counts: 1469 insights · 592 operators · 46 synthesis patterns · 11 contradictions · 28 playbooks · 365 tier-A claims.
 
 ## Index
 
@@ -26,9 +26,9 @@ Counts: 1465 insights · 592 operators · 46 synthesis patterns · 11 contradict
 
 Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged with one or more domains.
 
-- [ai-native](https://abcodex.iamkesava.com/d/ai-native/) — 568 insights
+- [ai-native](https://abcodex.iamkesava.com/d/ai-native/) — 572 insights
 - [pmm](https://abcodex.iamkesava.com/d/pmm/) — 490 insights
-- [engineering](https://abcodex.iamkesava.com/d/engineering/) — 281 insights
+- [engineering](https://abcodex.iamkesava.com/d/engineering/) — 283 insights
 - [growth-demand](https://abcodex.iamkesava.com/d/growth-demand/) — 208 insights
 - [gtm](https://abcodex.iamkesava.com/d/gtm/) — 183 insights
 - [leadership](https://abcodex.iamkesava.com/d/leadership/) — 163 insights
@@ -49,7 +49,7 @@ Each domain is a CollectionPage with DefinedTerm schema. Insights are tagged wit
 - [sales-cs](https://abcodex.iamkesava.com/d/sales-cs/) — 38 insights
 - [design](https://abcodex.iamkesava.com/d/design/) — 37 insights
 - [research-discovery](https://abcodex.iamkesava.com/d/research-discovery/) — 29 insights
-- [leadership-org](https://abcodex.iamkesava.com/d/leadership-org/) — 26 insights
+- [leadership-org](https://abcodex.iamkesava.com/d/leadership-org/) — 28 insights
 - [aeo-llm-search](https://abcodex.iamkesava.com/d/aeo-llm-search/) — 25 insights
 - [content-strategy](https://abcodex.iamkesava.com/d/content-strategy/) — 25 insights
 - [agent-frameworks](https://abcodex.iamkesava.com/d/agent-frameworks/) — 16 insights
@@ -162,4 +162,4 @@ Every page emits Schema.org @graph: Article + BreadcrumbList + FAQPage + Speakab
 
 - [GitHub repository](https://github.com/k3sava/abcodex): MIT licensed. Insights are open source; raw sources retain original copyright.
 
-Last updated: 2026-12-21.
+Last updated: 2026-12-22.
