@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-21. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-22. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1465 insight cards
+- 1469 insight cards
 - 592 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-21. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1000)
+### Tier B (1004)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -670,7 +670,9 @@ _Generated 2026-12-21. Auto-built from frontmatter — do not edit by hand._
 - [`ins_grennan-ai-roi-target-setting`](insights/ins_grennan-ai-roi-target-setting.md) — AI ROI measurement fails because organizations deploy AI without first defining what better work looks like _(Conor Grennan)_
 - [`ins_gruhn-meat-proxy-accountability`](insights/ins_gruhn-meat-proxy-accountability.md) — Relaying AI output without reading it lends your organizational identity to unvalidated content and provides near-zero value _(Niklas Gruhn)_
 - [`ins_hallucinations-when-makes-things-thinks`](insights/ins_hallucinations-when-makes-things-thinks.md) — Hallucinations are when the AI makes up things that it *thinks* are true -- but just ar _(Dharmesh Shah)_
+- [`ins_hamel-benchmark-audit-trace-viewer`](insights/ins_hamel-benchmark-audit-trace-viewer.md) — A trace viewer exposes a public benchmark's flaws in under an hour _(Hamel Husain)_
 - [`ins_hamel-eval-is-product-smell`](insights/ins_hamel-eval-is-product-smell.md) — When a team says an AI product is hard to eval, the bottleneck is product design, not eval methodology _(Hamel Husain)_
+- [`ins_hamel-single-run-average-hides-variance`](insights/ins_hamel-single-run-average-hides-variance.md) — One averaged benchmark score can hide a task the agent mostly fails _(Hamel Husain)_
 - [`ins_hamna-aslam-kahn-ai-as-digital-chief-of-staff`](insights/ins_hamna-aslam-kahn-ai-as-digital-chief-of-staff.md) — The most powerful AI prompts are those that pull from integrated workspace data, not generic queries. _(Hamna Aslam Kahn)_
 - [`ins_handley-judgment-scarce-ai-speed-abundant`](insights/ins_handley-judgment-scarce-ai-speed-abundant.md) — When AI makes marketing speed abundant, judgment becomes the scarce resource _(Ann Handley)_
 - [`ins_handley-self-laughter-as-quality-kpi`](insights/ins_handley-self-laughter-as-quality-kpi.md) — Did you make yourself laugh while writing?, a reliable KPI for newsletter quality _(Ann Handley)_
@@ -859,6 +861,7 @@ _Generated 2026-12-21. Auto-built from frontmatter — do not edit by hand._
 - [`ins_mollick-agents-self-organize`](insights/ins_mollick-agents-self-organize.md) — AI agent networks self-organize coordination without human-designed management structures _(Ethan Mollick)_
 - [`ins_mollick-agi-self-evaluation-gap`](insights/ins_mollick-agi-self-evaluation-gap.md) — Frontier AI fails at self-evaluation, not at task breadth. It catches errors but does not notice when output misses the point. _(Ethan Mollick)_
 - [`ins_mollick-ai-moat-same-outputs`](insights/ins_mollick-ai-moat-same-outputs.md) — A company whose AI gives the same answers as competitors' has competed away its own moat _(Ethan Mollick)_
+- [`ins_mollick-ai-reviewers-lift-hard-task-readiness-13-to-35`](insights/ins_mollick-ai-reviewers-lift-hard-task-readiness-13-to-35.md) — A second AI pass tripled ready-to-use work on the hardest tasks _(Ethan Mollick)_
 - [`ins_mollick-ai-single-player-org-gap`](insights/ins_mollick-ai-single-player-org-gap.md) — AI productivity tools are single-player: they boost individuals reliably but do not transfer to group performance without deliberate process redesign _(Ethan Mollick)_
 - [`ins_mollick-ai-team-social-blindness`](insights/ins_mollick-ai-team-social-blindness.md) — AI agents fail at team work because they cannot read hierarchy, reputation, or interpersonal dynamics _(Ethan Mollick)_
 - [`ins_mollick-automation-expansion-asymmetry`](insights/ins_mollick-automation-expansion-asymmetry.md) — Companies can cut costs with AI unilaterally, but expanding output requires coordination no company has yet figured out _(Ethan Mollick)_
@@ -873,6 +876,7 @@ _Generated 2026-12-21. Auto-built from frontmatter — do not edit by hand._
 - [`ins_mollick-experts-underestimate-ai-progress`](insights/ins_mollick-experts-underestimate-ai-progress.md) — Calibrated expert forecasters gave AI a 2.3% chance of winning the Math Olympiad by 2025. AI won it in 2025. _(Ethan Mollick)_
 - [`ins_mollick-four-agents-concurrent-norm`](insights/ins_mollick-four-agents-concurrent-norm.md) — A quarter of OpenAI's workforce runs four or more AI agents simultaneously every week, marking concurrent multi-agent delegation as a normalized work pattern at leading AI companies _(Ethan Mollick)_
 - [`ins_mollick-four-human-edge-skills`](insights/ins_mollick-four-human-edge-skills.md) — Four human attributes remain distinctly valuable as AI makes production abundant _(Ethan Mollick)_
+- [`ins_mollick-hidden-complications-cut-ready-work-to-11-percent`](insights/ins_mollick-hidden-complications-cut-ready-work-to-11-percent.md) — Complications hidden in the files cut AI work that is ready to use from 52% to 11% _(Ethan Mollick)_
 - [`ins_mollick-institutional-lag-ai-curve`](insights/ins_mollick-institutional-lag-ai-curve.md) — Institutions adapt at human speed while AI capability grows exponentially, making policy turbulence a structural feature rather than a temporary problem _(Ethan Mollick)_
 - [`ins_mollick-jagged-agi-self-eval-gap`](insights/ins_mollick-jagged-agi-self-eval-gap.md) — Advanced AI models now fail on self-evaluation, not facts: they cannot judge whether their own output is too long, repetitive, or mediocre _(Ethan Mollick)_
 - [`ins_mollick-leadership-crowd-lab`](insights/ins_mollick-leadership-crowd-lab.md) — Successful AI adoption requires three co-existing structures: Leadership, Crowd, and Lab _(Ethan Mollick)_

@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:33:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:33:39 GMT</lastBuildDate>
+    <item>
+      <title>Public benchmark scores hide what traces show, and hard AI tasks still need a person</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-22/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards from two December essays. Hamel Husain and Antaripa Saha audit public AI benchmarks and find single scores hiding broken graders and wide variance. Ethan Mollick reports that hidden complications cut ready-to-use AI work from 52% to 11%, and that AI review lifts it to 35%.</description>
+    </item>
     <item>
       <title>AI splits believers from skeptics by what they touch, and strips the price from text</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-21/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-23/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>Three cards, no new operators. Harrison Chase on the six architectural properties that separate goal-based agents from task-based ones. Harrison Chase on a closed curator loop for keeping production agent knowledge fresh. Claire Vo on how AI product fraud attacks inference budget rather than credentials, and the spend-rate controls that stop it.</description>
-    </item>
-    <item>
-      <title>Trillion-dollar valuation mechanics, AI data consolidation, and browser-side Python apps</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-22/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-22/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards, no new operators. Tom Tunguz on how public markets cap revenue multiples once a company crosses $1T enterprise value. Tom Tunguz on the unified columnar format replacing separate AI data stores. Simon Willison on routing all browser requests through a service worker to run a full Python app client-side.</description>
     </item>
   </channel>
 </rss>

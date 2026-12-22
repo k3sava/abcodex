@@ -1,26 +1,46 @@
 {
-  "generated_at": "2026-12-21T01:33:45.498Z",
+  "generated_at": "2026-12-22T01:33:36.280Z",
   "latest_daily": {
-    "path": "daily/2026-12-21.md",
-    "date": "2026-12-21",
-    "title": "AI splits believers from skeptics by what they touch, and strips the price from text",
-    "summary": "Three cards from one December 16 essay by Maciej Cegłowski. People who use AI for code are convinced, people who meet it through text are not. Writing no longer proves effort. Trust may move to people who vouch for people.",
+    "path": "daily/2026-12-22.md",
+    "date": "2026-12-22",
+    "title": "Public benchmark scores hide what traces show, and hard AI tasks still need a person",
+    "summary": "Four cards from two December essays. Hamel Husain and Antaripa Saha audit public AI benchmarks and find single scores hiding broken graders and wide variance. Ethan Mollick reports that hidden complications cut ready-to-use AI work from 52% to 11%, and that AI review lifts it to 35%.",
     "sources": [
-      "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+      "https://hamel.dev/blog/posts/benchmarks/",
+      "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
     ],
     "insights_added": [
-      "ins_ceglowski-code-text-divide-splits-ai-belief",
-      "ins_ceglowski-ai-ended-writing-as-proof-of-effort",
-      "ins_ceglowski-personal-vouching-replaces-documents"
+      "ins_hamel-benchmark-audit-trace-viewer",
+      "ins_hamel-single-run-average-hides-variance",
+      "ins_mollick-hidden-complications-cut-ready-work-to-11-percent",
+      "ins_mollick-ai-reviewers-lift-hard-task-readiness-13-to-35"
     ],
-    "operators_added": [
-      "maciej-ce-owski"
-    ],
+    "operators_added": [],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-22.md",
+      "date": "2026-12-22",
+      "title": "Public benchmark scores hide what traces show, and hard AI tasks still need a person",
+      "summary": "Four cards from two December essays. Hamel Husain and Antaripa Saha audit public AI benchmarks and find single scores hiding broken graders and wide variance. Ethan Mollick reports that hidden complications cut ready-to-use AI work from 52% to 11%, and that AI review lifts it to 35%.",
+      "sources": [
+        "https://hamel.dev/blog/posts/benchmarks/",
+        "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+      ],
+      "insights_added": [
+        "ins_hamel-benchmark-audit-trace-viewer",
+        "ins_hamel-single-run-average-hides-variance",
+        "ins_mollick-hidden-complications-cut-ready-work-to-11-percent",
+        "ins_mollick-ai-reviewers-lift-hard-task-readiness-13-to-35"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-21.md",
       "date": "2026-12-21",
@@ -613,26 +633,6 @@
         "ins_chase-goal-driven-agent-architecture",
         "ins_chase-knowledge-factory-curation-loop",
         "ins_vo-ai-compute-not-seat-fraud"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-22.md",
-      "date": "2026-11-22",
-      "title": "Trillion-dollar valuation mechanics, AI data consolidation, and browser-side Python apps",
-      "summary": "Three cards, no new operators. Tom Tunguz on how public markets cap revenue multiples once a company crosses $1T enterprise value. Tom Tunguz on the unified columnar format replacing separate AI data stores. Simon Willison on routing all browser requests through a service worker to run a full Python app client-side.",
-      "sources": [
-        "https://tomtunguz.com/the-10x-wall/",
-        "https://tomtunguz.com/the-lakehouse-for-ai/",
-        "https://simonwillison.net/2026/Nov/17/datasette-lite/"
-      ],
-      "insights_added": [
-        "ins_tunguz-10x-wall-earnings-cap",
-        "ins_tunguz-lakehouse-ai",
-        "ins_willison-python-browser-service-worker"
       ],
       "operators_added": [],
       "patterns_added": [],

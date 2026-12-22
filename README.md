@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-21 · 3 insights · 1 operator
+### Latest · 2026-12-22 · 4 insights
 
-**AI splits believers from skeptics by what they touch, and strips the price from text.** Three cards from one December 16 essay by Maciej Cegłowski. People who use AI for code are convinced, people who meet it through text are not. Writing no longer proves effort. Trust may move to people who vouch for people.
+**Public benchmark scores hide what traces show, and hard AI tasks still need a person.** Four cards from two December essays. Hamel Husain and Antaripa Saha audit public AI benchmarks and find single scores hiding broken graders and wide variance. Ethan Mollick reports that hidden complications cut ready-to-use AI work from 52% to 11%, and that AI review lifts it to 35%.
 
-[Read what landed →](insight-library/daily/2026-12-21.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-22.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1465** insight cards
+- **1469** insight cards
 - **592** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
