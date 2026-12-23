@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-22T01:33:36.280Z",
+  "generated_at": "2026-12-23T01:32:39.221Z",
   "latest_daily": {
-    "path": "daily/2026-12-22.md",
-    "date": "2026-12-22",
-    "title": "Public benchmark scores hide what traces show, and hard AI tasks still need a person",
-    "summary": "Four cards from two December essays. Hamel Husain and Antaripa Saha audit public AI benchmarks and find single scores hiding broken graders and wide variance. Ethan Mollick reports that hidden complications cut ready-to-use AI work from 52% to 11%, and that AI review lifts it to 35%.",
+    "path": "daily/2026-12-23.md",
+    "date": "2026-12-23",
+    "title": "Three ways to audit a benchmark before you trust its score",
+    "summary": "Three more cards from Hamel Husain and Antaripa Saha on reading public benchmarks: read the failures first when scores are high, hunt for unstated grader rules, and check how the leaderboard ranks.",
     "sources": [
-      "https://hamel.dev/blog/posts/benchmarks/",
-      "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+      "https://hamel.dev/blog/posts/benchmarks/"
     ],
     "insights_added": [
-      "ins_hamel-benchmark-audit-trace-viewer",
-      "ins_hamel-single-run-average-hides-variance",
-      "ins_mollick-hidden-complications-cut-ready-work-to-11-percent",
-      "ins_mollick-ai-reviewers-lift-hard-task-readiness-13-to-35"
+      "ins_hamel-saturated-benchmark-read-failures-first",
+      "ins_hamel-grader-checks-unstated-rules",
+      "ins_hamel-leaderboard-ranking-math-reshuffles"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -21,6 +19,24 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-23.md",
+      "date": "2026-12-23",
+      "title": "Three ways to audit a benchmark before you trust its score",
+      "summary": "Three more cards from Hamel Husain and Antaripa Saha on reading public benchmarks: read the failures first when scores are high, hunt for unstated grader rules, and check how the leaderboard ranks.",
+      "sources": [
+        "https://hamel.dev/blog/posts/benchmarks/"
+      ],
+      "insights_added": [
+        "ins_hamel-saturated-benchmark-read-failures-first",
+        "ins_hamel-grader-checks-unstated-rules",
+        "ins_hamel-leaderboard-ranking-math-reshuffles"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-22.md",
       "date": "2026-12-22",
@@ -613,26 +629,6 @@
         "ins_ray-real-people-ai-search-footprint",
         "ins_evans-ai-diffusion-not-transformation",
         "ins_evans-agent-inertia-moat-erosion"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-23.md",
-      "date": "2026-11-23",
-      "title": "Goal-driven agent architecture, knowledge factory curation loops, and AI product fraud economics",
-      "summary": "Three cards, no new operators. Harrison Chase on the six architectural properties that separate goal-based agents from task-based ones. Harrison Chase on a closed curator loop for keeping production agent knowledge fresh. Claire Vo on how AI product fraud attacks inference budget rather than credentials, and the spend-rate controls that stop it.",
-      "sources": [
-        "https://www.langchain.com/blog/from-tasks-to-goals",
-        "https://www.langchain.com/blog/knowledge-factory",
-        "https://www.chatprd.ai/how-i-ai/token-fraud-is-eating-ai-margins-here-s-how-claire-vo-is-fighting-it"
-      ],
-      "insights_added": [
-        "ins_chase-goal-driven-agent-architecture",
-        "ins_chase-knowledge-factory-curation-loop",
-        "ins_vo-ai-compute-not-seat-fraud"
       ],
       "operators_added": [],
       "patterns_added": [],

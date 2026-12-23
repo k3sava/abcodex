@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-22. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-23. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1469 insight cards
+- 1472 insight cards
 - 592 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-22. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1004)
+### Tier B (1007)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -672,6 +672,9 @@ _Generated 2026-12-22. Auto-built from frontmatter — do not edit by hand._
 - [`ins_hallucinations-when-makes-things-thinks`](insights/ins_hallucinations-when-makes-things-thinks.md) — Hallucinations are when the AI makes up things that it *thinks* are true -- but just ar _(Dharmesh Shah)_
 - [`ins_hamel-benchmark-audit-trace-viewer`](insights/ins_hamel-benchmark-audit-trace-viewer.md) — A trace viewer exposes a public benchmark's flaws in under an hour _(Hamel Husain)_
 - [`ins_hamel-eval-is-product-smell`](insights/ins_hamel-eval-is-product-smell.md) — When a team says an AI product is hard to eval, the bottleneck is product design, not eval methodology _(Hamel Husain)_
+- [`ins_hamel-grader-checks-unstated-rules`](insights/ins_hamel-grader-checks-unstated-rules.md) — Look for graders that check rules the prompt never stated _(Hamel Husain)_
+- [`ins_hamel-leaderboard-ranking-math-reshuffles`](insights/ins_hamel-leaderboard-ranking-math-reshuffles.md) — Ranking math can reorder a leaderboard even when every task is clean _(Hamel Husain)_
+- [`ins_hamel-saturated-benchmark-read-failures-first`](insights/ins_hamel-saturated-benchmark-read-failures-first.md) — When a benchmark passes about 75 percent, read the failures before you read the score _(Hamel Husain)_
 - [`ins_hamel-single-run-average-hides-variance`](insights/ins_hamel-single-run-average-hides-variance.md) — One averaged benchmark score can hide a task the agent mostly fails _(Hamel Husain)_
 - [`ins_hamna-aslam-kahn-ai-as-digital-chief-of-staff`](insights/ins_hamna-aslam-kahn-ai-as-digital-chief-of-staff.md) — The most powerful AI prompts are those that pull from integrated workspace data, not generic queries. _(Hamna Aslam Kahn)_
 - [`ins_handley-judgment-scarce-ai-speed-abundant`](insights/ins_handley-judgment-scarce-ai-speed-abundant.md) — When AI makes marketing speed abundant, judgment becomes the scarce resource _(Ann Handley)_
