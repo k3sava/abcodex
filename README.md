@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-22 · 4 insights
+### Latest · 2026-12-23 · 3 insights
 
-**Public benchmark scores hide what traces show, and hard AI tasks still need a person.** Four cards from two December essays. Hamel Husain and Antaripa Saha audit public AI benchmarks and find single scores hiding broken graders and wide variance. Ethan Mollick reports that hidden complications cut ready-to-use AI work from 52% to 11%, and that AI review lifts it to 35%.
+**Three ways to audit a benchmark before you trust its score.** Three more cards from Hamel Husain and Antaripa Saha on reading public benchmarks: read the failures first when scores are high, hunt for unstated grader rules, and check how the leaderboard ranks.
 
-[Read what landed →](insight-library/daily/2026-12-22.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-23.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1469** insight cards
+- **1472** insight cards
 - **592** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

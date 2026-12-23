@@ -1,28 +1,26 @@
 {
-  "generated_at": "2026-12-22T01:33:36.245Z",
+  "generated_at": "2026-12-23T01:32:39.180Z",
   "counts": {
-    "insights": 1469,
+    "insights": 1472,
     "operators": 592,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 205
+    "daily": 206
   },
   "latest_daily": {
-    "path": "daily/2026-12-22.md",
-    "date": "2026-12-22",
-    "title": "Public benchmark scores hide what traces show, and hard AI tasks still need a person",
-    "summary": "Four cards from two December essays. Hamel Husain and Antaripa Saha audit public AI benchmarks and find single scores hiding broken graders and wide variance. Ethan Mollick reports that hidden complications cut ready-to-use AI work from 52% to 11%, and that AI review lifts it to 35%.",
+    "path": "daily/2026-12-23.md",
+    "date": "2026-12-23",
+    "title": "Three ways to audit a benchmark before you trust its score",
+    "summary": "Three more cards from Hamel Husain and Antaripa Saha on reading public benchmarks: read the failures first when scores are high, hunt for unstated grader rules, and check how the leaderboard ranks.",
     "sources": [
-      "https://hamel.dev/blog/posts/benchmarks/",
-      "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+      "https://hamel.dev/blog/posts/benchmarks/"
     ],
     "insights_added": [
-      "ins_hamel-benchmark-audit-trace-viewer",
-      "ins_hamel-single-run-average-hides-variance",
-      "ins_mollick-hidden-complications-cut-ready-work-to-11-percent",
-      "ins_mollick-ai-reviewers-lift-hard-task-readiness-13-to-35"
+      "ins_hamel-saturated-benchmark-read-failures-first",
+      "ins_hamel-grader-checks-unstated-rules",
+      "ins_hamel-leaderboard-ranking-math-reshuffles"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -12012,6 +12010,96 @@
       ],
       "raw_ref": "",
       "title": "When a team says an AI product is hard to eval, the bottleneck is product design, not eval methodology"
+    },
+    {
+      "path": "insights/ins_hamel-grader-checks-unstated-rules.md",
+      "id": "ins_hamel-grader-checks-unstated-rules",
+      "operator": "Hamel Husain",
+      "operator_role": "Independent AI engineer and researcher",
+      "co_operators": [
+        "Antaripa Saha"
+      ],
+      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source_type": "essay",
+      "source_title": "Lies, Damned Lies, and AI Benchmarks",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-23",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "playbook",
+      "score": "{ originality: 3, specificity: 4, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_hamel-benchmark-audit-trace-viewer"
+      ],
+      "raw_ref": "",
+      "title": "Look for graders that check rules the prompt never stated"
+    },
+    {
+      "path": "insights/ins_hamel-leaderboard-ranking-math-reshuffles.md",
+      "id": "ins_hamel-leaderboard-ranking-math-reshuffles",
+      "operator": "Hamel Husain",
+      "operator_role": "Independent AI engineer and researcher",
+      "co_operators": [
+        "Antaripa Saha"
+      ],
+      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source_type": "essay",
+      "source_title": "Lies, Damned Lies, and AI Benchmarks",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-23",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 3, specificity: 4, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_hamel-benchmark-audit-trace-viewer"
+      ],
+      "raw_ref": "",
+      "title": "Ranking math can reorder a leaderboard even when every task is clean"
+    },
+    {
+      "path": "insights/ins_hamel-saturated-benchmark-read-failures-first.md",
+      "id": "ins_hamel-saturated-benchmark-read-failures-first",
+      "operator": "Hamel Husain",
+      "operator_role": "Independent AI engineer and researcher",
+      "co_operators": [
+        "Antaripa Saha"
+      ],
+      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source_type": "essay",
+      "source_title": "Lies, Damned Lies, and AI Benchmarks",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-23",
+      "domain": [
+        "engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "playbook",
+      "score": "{ originality: 3, specificity: 4, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_hamel-benchmark-audit-trace-viewer"
+      ],
+      "raw_ref": "",
+      "title": "When a benchmark passes about 75 percent, read the failures before you read the score"
     },
     {
       "path": "insights/ins_hamel-single-run-average-hides-variance.md",
@@ -58559,6 +58647,24 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-23.md",
+      "date": "2026-12-23",
+      "title": "Three ways to audit a benchmark before you trust its score",
+      "summary": "Three more cards from Hamel Husain and Antaripa Saha on reading public benchmarks: read the failures first when scores are high, hunt for unstated grader rules, and check how the leaderboard ranks.",
+      "sources": [
+        "https://hamel.dev/blog/posts/benchmarks/"
+      ],
+      "insights_added": [
+        "ins_hamel-saturated-benchmark-read-failures-first",
+        "ins_hamel-grader-checks-unstated-rules",
+        "ins_hamel-leaderboard-ranking-math-reshuffles"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-22.md",
       "date": "2026-12-22",
