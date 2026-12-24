@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-23. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-24. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1472 insight cards
+- 1477 insight cards
 - 592 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-23. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1007)
+### Tier B (1012)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -733,9 +733,11 @@ _Generated 2026-12-23. Auto-built from frontmatter — do not edit by hand._
 - [`ins_indig-benchmark-citation-structure`](insights/ins_indig-benchmark-citation-structure.md) — Primary research earns 3.3x more AI citations than ordinary pages but only when structured as a comparison benchmark, not as narrative analysis _(Kevin Indig)_
 - [`ins_indig-brand-trust-overrides-ai-rank`](insights/ins_indig-brand-trust-overrides-ai-rank.md) — In AI search, trusted brands win regardless of recommendation position; rank is irrelevant when a known brand appears anywhere on the shortlist _(Kevin Indig)_
 - [`ins_indig-category-decline-ai-repricing`](insights/ins_indig-category-decline-ai-repricing.md) — When every brand in a content category declines together in AI search, the platform is repricing the category, not re-ranking competitors _(Kevin Indig)_
+- [`ins_indig-chatgpt-product-pages-now-most-cited`](insights/ins_indig-chatgpt-product-pages-now-most-cited.md) — ChatGPT now cites product pages most, so put prices and specs there in plain text _(Kevin Indig)_
 - [`ins_indig-citation-churn-mentions-trend-line`](insights/ins_indig-citation-churn-mentions-trend-line.md) — Track brand mentions as the AI search trend line and treat citation swings as engine changes _(Kevin Indig)_
 - [`ins_indig-citation-share-not-raw-count`](insights/ins_indig-citation-share-not-raw-count.md) — AI citation counts mislead because model updates inflate the denominator, not your standing _(Kevin Indig)_
 - [`ins_indig-citation-vs-mention-depth-breadth`](insights/ins_indig-citation-vs-mention-depth-breadth.md) — AI search citations and brand recommendations respond to different inputs; depth drives recommendations while breadth tolerates citations _(Kevin Indig)_
+- [`ins_indig-compare-ai-referrals-on-the-same-weekday`](insights/ins_indig-compare-ai-referrals-on-the-same-weekday.md) — Compare AI referral traffic on the same weekday, because clicks follow the work week _(Kevin Indig)_
 - [`ins_indig-content-substitutability-audit`](insights/ins_indig-content-substitutability-audit.md) — Google's demotion signal is content replaceability, not format or AI-generation volume _(Kevin Indig)_
 - [`ins_indig-email-owned-channel-floor`](insights/ins_indig-email-owned-channel-floor.md) — Email is a floor channel because owned relationships hold when organic search drops _(Kevin Indig)_
 - [`ins_indig-executive-ai-mandate-gap`](insights/ins_indig-executive-ai-mandate-gap.md) — Executives mandate AI adoption while using it minimally themselves; documented hour tallies beat opinion when managing upward _(Kevin Indig)_
@@ -1234,8 +1236,11 @@ _Generated 2026-12-23. Auto-built from frontmatter — do not edit by hand._
 - [`ins_varia-makagonova-workplace-messaging-rules`](insights/ins_varia-makagonova-workplace-messaging-rules.md) — Customer advocacy is the brand-awareness program your team didn't know it needed _(Varia Makagonova)_
 - [`ins_veena-ramakrishnan-fixing-the-follow-up-gap`](insights/ins_veena-ramakrishnan-fixing-the-follow-up-gap.md) — The biggest sales gap isn't outbound, it's missing the callback. _(Veena Ramakrishnan)_
 - [`ins_verna-agency-not-agents`](insights/ins_verna-agency-not-agents.md) — Organizational bureaucracy, not tool availability, is the binding constraint on AI-driven velocity _(Elena Verna)_
+- [`ins_verna-agent-work-concentrates-decisions-on-one-person`](insights/ins_verna-agent-work-concentrates-decisions-on-one-person.md) — Automating busywork leaves one person holding every decision, which caps the workday _(Elena Verna)_
+- [`ins_verna-ai-adoption-gap-makes-services-a-revenue-line`](insights/ins_verna-ai-adoption-gap-makes-services-a-revenue-line.md) — Technology moves faster than customers can adopt it, so AI vendors end up selling people with the product _(Elena Verna)_
 - [`ins_verna-ai-overclaiming-three-failure-modes`](insights/ins_verna-ai-overclaiming-three-failure-modes.md) — AI overclaiming creates three compounding failure modes that make genuine adoption harder than if no claims had been made at all _(Elena Verna)_
 - [`ins_verna-ai-pricing-arcade-money`](insights/ins_verna-ai-pricing-arcade-money.md) — AI credit pricing works like arcade money: costs feel less real until mass-market buyers stop tolerating it _(Elena Verna)_
+- [`ins_verna-declining-dau-may-mean-agents-do-the-work`](insights/ins_verna-declining-dau-may-mean-agents-do-the-work.md) — Falling logins can mean agents are doing the work, so read usage and human engagement separately _(Elena Verna)_
 - [`ins_verna-high-impact-ic-era`](insights/ins_verna-high-impact-ic-era.md) — AI lets individual contributors complete end-to-end workflows that previously required teams. The constraint shifts from headcount to decision authority and information access. _(Elena Verna)_
 - [`ins_verna-plg-enterprise-resource-cannibalization`](insights/ins_verna-plg-enterprise-resource-cannibalization.md) — PLG companies that redirect resources from self-serve to enterprise sales destroy both channels because PLG creates the enterprise prospect pipeline _(Elena Verna)_
 - [`ins_verrilli-dri-eliminates-pm-layer`](insights/ins_verrilli-dri-eliminates-pm-layer.md) — Fixed PM pods produce alignment theater; rotating problem-centric DRI assignments restore judgment to the people doing the work _(Tom Verrilli)_

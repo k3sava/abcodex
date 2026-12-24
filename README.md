@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-23 · 3 insights
+### Latest · 2026-12-24 · 5 insights
 
-**Three ways to audit a benchmark before you trust its score.** Three more cards from Hamel Husain and Antaripa Saha on reading public benchmarks: read the failures first when scores are high, hunt for unstated grader rules, and check how the leaderboard ranks.
+**AI search shifts the pages, and agents shift the users.** Five cards from Kevin Indig and Elena Verna: ChatGPT now cites product pages most, AI referrals follow the work week, falling logins may mean agents are working, services sell adoption, and agent supervision piles decisions on one person.
 
-[Read what landed →](insight-library/daily/2026-12-23.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-24.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1472** insight cards
+- **1477** insight cards
 - **592** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

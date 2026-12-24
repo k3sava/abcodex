@@ -1,26 +1,29 @@
 {
-  "generated_at": "2026-12-23T01:32:39.180Z",
+  "generated_at": "2026-12-24T01:33:25.182Z",
   "counts": {
-    "insights": 1472,
+    "insights": 1477,
     "operators": 592,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 206
+    "daily": 207
   },
   "latest_daily": {
-    "path": "daily/2026-12-23.md",
-    "date": "2026-12-23",
-    "title": "Three ways to audit a benchmark before you trust its score",
-    "summary": "Three more cards from Hamel Husain and Antaripa Saha on reading public benchmarks: read the failures first when scores are high, hunt for unstated grader rules, and check how the leaderboard ranks.",
+    "path": "daily/2026-12-24.md",
+    "date": "2026-12-24",
+    "title": "AI search shifts the pages, and agents shift the users",
+    "summary": "Five cards from Kevin Indig and Elena Verna: ChatGPT now cites product pages most, AI referrals follow the work week, falling logins may mean agents are working, services sell adoption, and agent supervision piles decisions on one person.",
     "sources": [
-      "https://hamel.dev/blog/posts/benchmarks/"
+      "https://www.growth-memo.com/p/citation-churn",
+      "https://elenaverna.com/p/my-predictions-for-b2b-in-2027"
     ],
     "insights_added": [
-      "ins_hamel-saturated-benchmark-read-failures-first",
-      "ins_hamel-grader-checks-unstated-rules",
-      "ins_hamel-leaderboard-ranking-math-reshuffles"
+      "ins_indig-chatgpt-product-pages-now-most-cited",
+      "ins_indig-compare-ai-referrals-on-the-same-weekday",
+      "ins_verna-declining-dau-may-mean-agents-do-the-work",
+      "ins_verna-ai-adoption-gap-makes-services-a-revenue-line",
+      "ins_verna-agent-work-concentrates-decisions-on-one-person"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -14531,6 +14534,35 @@
       "title": "When every brand in a content category declines together in AI search, the platform is repricing the category, not re-ranking competitors"
     },
     {
+      "path": "insights/ins_indig-chatgpt-product-pages-now-most-cited.md",
+      "id": "ins_indig-chatgpt-product-pages-now-most-cited",
+      "operator": "Kevin Indig",
+      "operator_role": "Growth advisor, author of the Growth Memo",
+      "co_operators": [],
+      "source_url": "https://www.growth-memo.com/p/citation-churn",
+      "source_type": "essay",
+      "source_title": "Citation churn",
+      "source_date": "2026-12-21",
+      "captured_date": "2026-12-24",
+      "domain": [
+        "aeo",
+        "growth-demand"
+      ],
+      "lifecycle": [
+        "measurement"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-citation-churn-mentions-trend-line",
+        "ins_indig-fanout-citation-blind-spot"
+      ],
+      "raw_ref": "",
+      "title": "ChatGPT now cites product pages most, so put prices and specs there in plain text"
+    },
+    {
       "path": "insights/ins_indig-citation-churn-mentions-trend-line.md",
       "id": "ins_indig-citation-churn-mentions-trend-line",
       "operator": "Kevin Indig",
@@ -14619,6 +14651,34 @@
       ],
       "raw_ref": "",
       "title": "AI search citations and brand recommendations respond to different inputs; depth drives recommendations while breadth tolerates citations"
+    },
+    {
+      "path": "insights/ins_indig-compare-ai-referrals-on-the-same-weekday.md",
+      "id": "ins_indig-compare-ai-referrals-on-the-same-weekday",
+      "operator": "Kevin Indig",
+      "operator_role": "Growth advisor, author of the Growth Memo",
+      "co_operators": [],
+      "source_url": "https://www.growth-memo.com/p/citation-churn",
+      "source_type": "essay",
+      "source_title": "Citation churn",
+      "source_date": "2026-12-21",
+      "captured_date": "2026-12-24",
+      "domain": [
+        "aeo",
+        "growth-demand"
+      ],
+      "lifecycle": [
+        "measurement"
+      ],
+      "maturity": "applied",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-citation-churn-mentions-trend-line"
+      ],
+      "raw_ref": "",
+      "title": "Compare AI referral traffic on the same weekday, because clicks follow the work week"
     },
     {
       "path": "insights/ins_indig-content-substitutability-audit.md",
@@ -36710,6 +36770,63 @@
       "title": "Organizational bureaucracy, not tool availability, is the binding constraint on AI-driven velocity"
     },
     {
+      "path": "insights/ins_verna-agent-work-concentrates-decisions-on-one-person.md",
+      "id": "ins_verna-agent-work-concentrates-decisions-on-one-person",
+      "operator": "Elena Verna",
+      "operator_role": "Growth operator, Elena's Growth Scoop (previously Lovable, Miro, SurveyMonkey, Amplitude, Dropbox)",
+      "co_operators": [],
+      "source_url": "https://elenaverna.com/p/my-predictions-for-b2b-in-2027",
+      "source_type": "essay",
+      "source_title": "My predictions for B2B in 2027",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-24",
+      "domain": [
+        "leadership-org",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 3, evidence: 2, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_verna-high-impact-ic-era"
+      ],
+      "raw_ref": "",
+      "title": "Automating busywork leaves one person holding every decision, which caps the workday"
+    },
+    {
+      "path": "insights/ins_verna-ai-adoption-gap-makes-services-a-revenue-line.md",
+      "id": "ins_verna-ai-adoption-gap-makes-services-a-revenue-line",
+      "operator": "Elena Verna",
+      "operator_role": "Growth operator, Elena's Growth Scoop (previously Lovable, Miro, SurveyMonkey, Amplitude, Dropbox)",
+      "co_operators": [],
+      "source_url": "https://elenaverna.com/p/my-predictions-for-b2b-in-2027",
+      "source_type": "essay",
+      "source_title": "My predictions for B2B in 2027",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-24",
+      "domain": [
+        "gtm",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "strategy",
+        "onboarding-activation"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-fde-deployment-moat"
+      ],
+      "raw_ref": "",
+      "title": "Technology moves faster than customers can adopt it, so AI vendors end up selling people with the product"
+    },
+    {
       "path": "insights/ins_verna-ai-overclaiming-three-failure-modes.md",
       "id": "ins_verna-ai-overclaiming-three-failure-modes",
       "operator": "Elena Verna",
@@ -36766,6 +36883,35 @@
       "related": [],
       "raw_ref": "",
       "title": "AI credit pricing works like arcade money: costs feel less real until mass-market buyers stop tolerating it"
+    },
+    {
+      "path": "insights/ins_verna-declining-dau-may-mean-agents-do-the-work.md",
+      "id": "ins_verna-declining-dau-may-mean-agents-do-the-work",
+      "operator": "Elena Verna",
+      "operator_role": "Growth operator, Elena's Growth Scoop (previously Lovable, Miro, SurveyMonkey, Amplitude, Dropbox)",
+      "co_operators": [],
+      "source_url": "https://elenaverna.com/p/my-predictions-for-b2b-in-2027",
+      "source_type": "essay",
+      "source_title": "My predictions for B2B in 2027",
+      "source_date": "2026-12-17",
+      "captured_date": "2026-12-24",
+      "domain": [
+        "growth-demand",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "measurement",
+        "retention"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 4, specificity: 3, evidence: 2, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_verna-agency-not-agents"
+      ],
+      "raw_ref": "",
+      "title": "Falling logins can mean agents are doing the work, so read usage and human engagement separately"
     },
     {
       "path": "insights/ins_verna-high-impact-ic-era.md",
@@ -58647,6 +58793,27 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-24.md",
+      "date": "2026-12-24",
+      "title": "AI search shifts the pages, and agents shift the users",
+      "summary": "Five cards from Kevin Indig and Elena Verna: ChatGPT now cites product pages most, AI referrals follow the work week, falling logins may mean agents are working, services sell adoption, and agent supervision piles decisions on one person.",
+      "sources": [
+        "https://www.growth-memo.com/p/citation-churn",
+        "https://elenaverna.com/p/my-predictions-for-b2b-in-2027"
+      ],
+      "insights_added": [
+        "ins_indig-chatgpt-product-pages-now-most-cited",
+        "ins_indig-compare-ai-referrals-on-the-same-weekday",
+        "ins_verna-declining-dau-may-mean-agents-do-the-work",
+        "ins_verna-ai-adoption-gap-makes-services-a-revenue-line",
+        "ins_verna-agent-work-concentrates-decisions-on-one-person"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-23.md",
       "date": "2026-12-23",
