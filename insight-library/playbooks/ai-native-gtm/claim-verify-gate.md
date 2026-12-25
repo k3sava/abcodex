@@ -3,11 +3,12 @@ id: pb_claim-verify-gate
 title: Gate every public claim against the source that backs it
 maintained_by: codex maintainers
 captured_date: 2026-05-01
+updated_date: 2026-12-25
 depth: full
 domain: [ai-native-gtm, substrate, anti-fabrication]
-uses_cards: [ins_kesava-mandiga-anti-fabrication-as-rule, ins_evals-are-data-analysis-on-llm-apps, ins_llm-as-judge-binary-not-likert, ins_error-analysis-highest-leverage-eval-step, ins_make-verification-easy-ai-production, ins_outcomes-grader-agent-evaluation, ins_judgment-vs-understanding, ins_kevin-indig-verification-cost-rising, ins_willison-reliability-erodes-review-discipline, ins_pierri-ai-positioning-needs-human-checkpoints, ins_pierri-batch-transcripts-produce-fabrications, ins_maja-voje-substrate-first-content-engineering, ins_ai-slop-loop, ins_transparency-in-uncertainty, ins_benevolent-dictator-not-committee]
-uses_patterns: [pat_verification-as-human-job, pat_eval-as-data-analysis, pat_substrate-runs-loop-humans-run-alignment, pat_execution-cheap-judgement-scarce]
-originating_operators: [kesava-mandiga, hamel-husain, andrej-karpathy, kevin-indig, simon-willison, anthony-pierri, eugene-yan, anthropic, maja-voje, lily-ray, aishwarya-naresh-reganti]
+uses_cards: [ins_kesava-mandiga-anti-fabrication-as-rule, ins_evals-are-data-analysis-on-llm-apps, ins_llm-as-judge-binary-not-likert, ins_error-analysis-highest-leverage-eval-step, ins_make-verification-easy-ai-production, ins_outcomes-grader-agent-evaluation, ins_judgment-vs-understanding, ins_kevin-indig-verification-cost-rising, ins_willison-reliability-erodes-review-discipline, ins_pierri-ai-positioning-needs-human-checkpoints, ins_pierri-batch-transcripts-produce-fabrications, ins_maja-voje-substrate-first-content-engineering, ins_ai-slop-loop, ins_transparency-in-uncertainty, ins_benevolent-dictator-not-committee, ins_tunguz-production-agents-code-over-prompts, ins_verna-ai-overclaiming-three-failure-modes, ins_tunguz-agentic-basket-value-asymmetry]
+uses_patterns: [pat_verification-as-human-job, pat_eval-as-data-analysis, pat_substrate-runs-loop-humans-run-alignment, pat_execution-cheap-judgement-scarce, pat_adopt-ai-one-measured-step]
+originating_operators: [kesava-mandiga, hamel-husain, andrej-karpathy, kevin-indig, simon-willison, anthony-pierri, eugene-yan, anthropic, maja-voje, lily-ray, aishwarya-naresh-reganti, tomasz-tunguz, elena-verna]
 ---
 
 # Gate every public claim against the source that backs it
@@ -80,9 +81,21 @@ Write the match rules down before you run them, so the gate is falsifiable and n
 
 What does not count: a claim cited to a file that does not contain the value, even if the value is plausible. A claim whose value contradicts substrate (the asset says 70%, substrate says 65.1%, outside the 5% tolerance, flagged). A claim citing a path that does not exist, which cite-check catches earlier.
 
-### 6. Build the judge as binary, one judge per failure mode.
+Two claim types need their own rule.
 
-The claim-verify check is an LLM-as-judge. Build it the way eval practitioners build judges that earn trust: binary pass/fail per failure mode, not a 1-to-5 score. A graded scale is a way of avoiding the decision. A binary judge forces a callable answer and a falsifiable accuracy number you can validate against human labels. `ins_llm-as-judge-binary-not-likert`
+A claim about what AI did for you names the step and the measured time. "The team now runs on AI" has no value to match, so it fails. "This step saves 20 minutes daily" can be traced. Calling narrow automation an organisation-wide change costs you the next claim too. `ins_verna-ai-overclaiming-three-failure-modes` `pat_adopt-ai-one-measured-step`
+
+A match proves the asset repeats its source, not that the source is right. When the source gives a number without saying where it came from, carry that with the number or leave it out. One example in this library: a Black Friday 2026 agent basket figure ($230 against $104 for people) reported with no panel or provider named. `ins_tunguz-agentic-basket-value-asymmetry`
+
+### 6. Check exact values in code, then judge what is left as binary, one judge per failure mode.
+
+Since October 2026 this step starts with code. An ID, a date, a currency figure or a percentage within tolerance has a right answer, so a script compares it. A production inbound workflow at Vercel grew one prompt from 125 to 1,000 lines, then replaced the routing logic with 14 explicit rules. That case is lead routing, not claim checking, but the test carries over: if the decision has a categorical answer, do not ask a model. `ins_tunguz-production-agents-code-over-prompts`
+
+> "The model shouldn't get to decide, we just want that to occur. So now actually, our inbound is 14 rules."
+> · quoted by Tomasz Tunguz, How to Automate Inbound, 2026-10-06
+> `ins_tunguz-production-agents-code-over-prompts`
+
+What remains is meaning: does the cited passage support the sentence written about it? That part is an LLM-as-judge. Build it the way eval practitioners build judges that earn trust: binary pass/fail per failure mode, not a 1-to-5 score. A graded scale is a way of avoiding the decision. A binary judge forces a callable answer and a falsifiable accuracy number you can validate against human labels. `ins_llm-as-judge-binary-not-likert`
 
 > "1-2-3-4-5 is a weasel way of not making a decision."
 > · Hamel Husain, Lenny's Podcast, 2026-04-28
@@ -163,6 +176,9 @@ Add a periodic brand-protection sweep to the cadence: query the AI surfaces for 
 ## Check your work
 
 - The trace-or-stop rule is stated and a person owns it, not just the tool. `ins_kesava-mandiga-anti-fabrication-as-rule`
+- Exact values are compared by code; the model judges only whether the passage supports the sentence. `ins_tunguz-production-agents-code-over-prompts`
+- Claims about AI results name the step and the measured time. `ins_verna-ai-overclaiming-three-failure-modes`
+- A number whose source names no provider is labelled or dropped.
 - Cite-check runs before claim-verify, and a cite-check PASS is never read as VERIFIED-TRUE.
 - Match rules are written down: exact for IDs, dates, and entities; 5% tolerance for percentages.
 - The judge is binary per failure mode and validated against human labels with a confusion matrix, not a single agreement number. `ins_llm-as-judge-binary-not-likert`
@@ -175,6 +191,8 @@ Add a periodic brand-protection sweep to the cadence: query the AI surfaces for 
 ## What goes wrong
 
 - **Cited read as true.** "PASS at cite-check" interpreted as "VERIFIED-TRUE." Cited is not the same as true. Run claim-verify too.
+- **AI results claimed at org scale.** One automated step written up as a changed organisation. Name the step and the minutes. `pat_adopt-ai-one-measured-step`
+- **Faithful copy of a weak source.** The gate passes and the number is still unsupported at origin. `ins_tunguz-agentic-basket-value-asymmetry`
 - **Round numbers with no ID.** A clean-looking figure with no source-system ID anywhere in substrate. Treat the missing ID as a fail, not a rounding nicety. `ins_kesava-mandiga-anti-fabrication-as-rule`
 - **Substrate-evolution drift.** The cite was true 90 days ago, the substrate has been refreshed, the asset still claims the old value. The gate has to re-verify on substrate change, not just at first publish.
 - **Treating Gate 7 as a fact-checker.** It is a narrow substrate-fidelity check (does the claim match the cite), not a full fact pipeline. Scope it honestly.
@@ -190,7 +208,7 @@ Add a periodic brand-protection sweep to the cadence: query the AI surfaces for 
 1. A trace-or-stop rule, stated in one line, with a named owner.
 2. Two composed gates: cite-check for uncited claims, claim-verify for cited-but-wrong claims.
 3. Written match rules: exact for IDs, dates, and entities; 5% tolerance for percentages.
-4. A binary LLM judge per failure mode, validated against human labels with a confusion matrix.
+4. Code checks for exact values, and a binary LLM judge per remaining failure mode, validated against human labels with a confusion matrix.
 5. An error-analysis pass on a real failure sample, with the top failure modes named.
 6. A grader running in its own context window, output and cited substrate only.
 7. A per-mismatch report: line, claim, cited path, what substrate actually says, with a PASS/FAIL summary.
