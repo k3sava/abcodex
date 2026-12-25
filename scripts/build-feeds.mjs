@@ -27,6 +27,8 @@ async function main(){
   push(`${SITE_URL}/patterns/`, today, 0.8, "weekly");
   push(`${SITE_URL}/playbooks/`, today, 0.7, "weekly");
   push(`${SITE_URL}/today/`, today, 0.9, "daily");
+  push(`${SITE_URL}/search/`, today, 0.5, "weekly");
+  push(`${SITE_URL}/about/`, today, 0.5, "monthly");
   for (const i of INDEX.insights){
     push(`${SITE_URL}/ins/${i.id}/`, i.captured_date || i.source_date, 0.7, "monthly");
   }
@@ -314,11 +316,11 @@ Counts: ${INDEX.insights.length} insights · ${INDEX.operators.length} operators
 
 ## Browse
 
-- [Home](${SITE_URL}/): Tier A claims, domain index.
+- [Home](${SITE_URL}/): The playbooks, grouped by the job to be done, and what landed today.
 - [All operators](${SITE_URL}/operators/)
 - [Synthesis patterns](${SITE_URL}/patterns/): Where 3+ operators converge on the same claim.
 - [Methodology playbooks](${SITE_URL}/playbooks/): Each carries HowTo schema with explicit steps.
-- [Timeline](${SITE_URL}/#/timeline): All insights by source date, density-scaled.
+- [Search](${SITE_URL}/search/): Every record, filtered by kind, tier and domain.
 - [Release log](${SITE_URL}/today/): What's new in the corpus, newest first.
 
 ## Domains
@@ -408,6 +410,25 @@ Last updated: ${today}.
     searchIndex.push({ type: "release", id: d.date, title: d.title || `release ${d.date}`, date: d.date, url: `/today/${d.date}/`, appUrl: `/#/today#r-${d.date}` });
   }
   await writeFile(join(DOCS, "search-index.json"), JSON.stringify(searchIndex));
+
+  // === s.json: the small index the site's own search loads on first use ===
+  // { d: [domain names], r: [[kind, id, title, by, [domain indexes], tier, date]] }
+  // kind: p playbook, t pattern, c contradiction, i insight, o operator, d day.
+  {
+    const doms = [], di = d => { let k = doms.indexOf(d); if (k < 0) k = doms.push(d) - 1; return k; };
+    const arr = v => Array.isArray(v) ? v : v ? [v] : [];
+    const slug = s => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const cardCount = new Map();
+    for (const i of INDEX.insights) for (const s of new Set([i.operator, ...(i.co_operators || [])].map(slug).filter(Boolean))) cardCount.set(s, (cardCount.get(s) || 0) + 1);
+    const r = [];
+    for (const p of (INDEX.playbooks || [])) if (p.id) r.push(["p", p.id, p.title || p.id, `${(p.uses_cards || []).length} cards`, arr(p.domain).map(di), "", p.captured_date || ""]);
+    for (const p of INDEX.patterns) if (p.id) r.push(["t", p.id, p.title || p.id, p.convergence_count ? `${p.convergence_count} operators` : "", arr(p.domains).map(di), p.tier || "", p.captured_date || ""]);
+    for (const c of (INDEX.contradictions || [])) if (c.id) r.push(["c", c.id, c.title || c.id, "both sides", [], "", c.captured_date || ""]);
+    for (const i of INDEX.insights) r.push(["i", i.id, i.title || i.id, i.operator || "", arr(i.domain).map(di), i.tier || "C", i.source_date || ""]);
+    for (const o of INDEX.operators) r.push(["o", o.slug, o.name || o.slug, `${cardCount.get(o.slug) || 0} cards`, arr(o.domains_active).map(di), "", o.captured_first || ""]);
+    for (const d of (INDEX.daily || [])) r.push(["d", d.date, d.title || `release ${d.date}`, "", [], "", d.date]);
+    await writeFile(join(DOCS, "s.json"), JSON.stringify({ d: doms, r }));
+  }
 
   console.log(`build-feeds: sitemap (${urls.length} urls), robots.txt, agent-permissions.json, rss.xml (${dailySorted.length} items), search-index.json (${searchIndex.length} entries).`);
 }

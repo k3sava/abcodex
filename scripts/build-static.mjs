@@ -1,46 +1,38 @@
 #!/usr/bin/env node
-// build-static.mjs — generate per-route static HTML for crawler / AEO surface.
+// build-static.mjs: writes every page of the site into docs/ as plain HTML.
 //
-// SPAs that hash-route are invisible to most crawlers and unreliably parsed by
-// AI-search agents. This script emits a real HTML file for every canonical
-// resource (insight, operator, pattern, contradiction, playbook, daily entry,
-// list pages). Each page contains:
-//   - Full content rendered as static HTML (no JS required to read it).
-//   - Schema.org JSON-LD structured data — Article for insights, Person for
-//     operators, generic for the rest.
-//   - Per-route <title>, meta description, canonical URL, og:* and twitter:*.
-//   - A redirect script that takes JS-enabled clients to the SPA hash route
-//     for the rich interactive view.
+// One template (page()), one stylesheet (docs/style.css), one script (docs/app.js).
+// Every page reads with scripts off and carries its own title, description, canonical
+// address, share picture and Schema.org graph, so crawlers and AI agents get the whole text.
 //
-// The static file lives at the path a crawler would expect, e.g.
-//   docs/ins/<id>/index.html
-//   docs/o/<slug>/index.html
-//   docs/pat/<id>/index.html
-//   docs/con/<id>/index.html
-//   docs/play/<id>/index.html
-//   docs/today/<date>/index.html
+//   /                      contents: jobs, their playbooks, what landed today
+//   /play/<id>/            playbook (+ /play/<slug>/ alias)      /playbooks/
+//   /pat/<id>/  /con/<id>/ pattern, contradiction                /patterns/
+//   /ins/<id>/             insight card
+//   /o/<slug>/             operator                              /operators/
+//   /d/<domain>/           domain
+//   /today/<date>/         one day                               /today/
+//   /search/ (/browse/)    search and filters                    /about/  /404.html
 //
-// Run after build-index.mjs so INDEX.json is current.
+// Run after build-index.mjs so INDEX.json is current. Design rules: design/BRIEF.md.
 
-import { readdir, readFile, writeFile, mkdir, stat, copyFile } from "node:fs/promises";
-import { existsSync } from "node:fs";
-import { join, basename, dirname, relative } from "node:path";
+import { readFile, writeFile, mkdir, copyFile, readdir } from "node:fs/promises";
+import { existsSync, readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { SITE_URL, escapeHtml, escapeAttr, parseFrontmatter, mdToHtml, splitVisuals, injectBeforeNthStep, makeLinker, liftRefs, opSlug } from "./site-lib.mjs";
 
 const ROOT = join(fileURLToPath(import.meta.url), "..", "..");
 const LIB = join(ROOT, "insight-library");
 const DOCS = join(ROOT, "docs");
-const SITE_URL = "https://abcodex.iamkesava.com";
-
-// Shared Person + Organization references. Every static page's @graph cites
-// these by @id so AI search agents see one canonical entity per author/org
-// across the entire corpus instead of duplicate per-page Person nodes.
 const PERSON_KESAVA_ID = "https://iamkesava.com/#kesava";
 const ORG_CODEX_ID = SITE_URL + "/#org";
-const PUBLISHER_REF = { "@id": ORG_CODEX_ID };
+const ORG = { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "founder": { "@id": PERSON_KESAVA_ID } };
+const ORG_FULL = { ...ORG, "logo": { "@type": "ImageObject", "url": `${SITE_URL}/og.png` } };
+const crumbsLd = (...items) => ({ "@type": "BreadcrumbList", "itemListElement": [["abcodex", "/"], ...items].map(([name, path], i) => ({ "@type": "ListItem", "position": i + 1, "name": name, "item": SITE_URL + path })) });
 
 // JTBD H1 + lede per domain. Falls back to "operator insights tagged X" so
-// new domains don't ship as blank slates. Keep these short — they front the
+// new domains don't ship as blank slates. Keep these short; they front the
 // page above the index, and they read in voice search.
 const DOMAIN_TITLES = {
   "pmm": "Position B2B products so the buyer self-selects",
@@ -109,292 +101,58 @@ const DOMAIN_LEDES = {
   "ai-engineering": "Engineering AI systems: retrieval, evals, agents, observability, safety.",
 };
 
-const escapeHtml = s => (s || "").toString().replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-// YAML scalar decoder — single quotes use '' to escape ', double quotes use
-// backslash escapes. Apply once per value so frontmatter strings render as
-// the author wrote them (e.g. "can't" instead of "can''t").
-function unyaml(v){
-  if (typeof v !== "string") return v;
-  if (v.length >= 2 && v.startsWith("'") && v.endsWith("'")) return v.slice(1, -1).replace(/''/g, "'");
-  if (v.length >= 2 && v.startsWith('"') && v.endsWith('"')) return v.slice(1, -1).replace(/\\(["\\\/bfnrt])/g, (_, c) => ({n:"\n",t:"\t",r:"\r",b:"\b",f:"\f","\\":"\\","\"":"\"","\/":"/"}[c] || c));
-  return v;
-}
-function parseFrontmatter(text){
-  if (!text.startsWith("---\n")) return { fm: {}, body: text };
-  const end = text.indexOf("\n---", 4);
-  if (end < 0) return { fm: {}, body: text };
-  const fm = text.slice(4, end);
-  const body = text.slice(end + 4).trimStart();
-  const obj = {};
-  let lastKey = null;
-  for (const line of fm.split("\n")){
-    if (line.trim() === "") continue;
-    const top = line.match(/^([a-zA-Z_][\w-]*):\s*(.*)$/);
-    if (top){
-      const [, k, vRaw] = top;
-      lastKey = k;
-      const v = vRaw.trim();
-      if (v === ""){ obj[k] = []; continue; }
-      if (v.startsWith("[") && v.endsWith("]")){
-        obj[k] = v.slice(1, -1).split(",").map(s => unyaml(s.trim())).filter(Boolean);
-      } else {
-        obj[k] = unyaml(v);
-      }
-      continue;
-    }
-    if (line.startsWith("  - ") && lastKey){
-      const item = unyaml(line.slice(4).trim());
-      if (!Array.isArray(obj[lastKey])) obj[lastKey] = [];
-      obj[lastKey].push(item);
-    }
-  }
-  return { fm: obj, body };
-}
+// ── small helpers ──
+const e = escapeHtml;
+const n = x => Number(x).toLocaleString("en-US");
+const plural = (c, w) => `${n(c)} ${w}${Number(c) === 1 ? "" : "s"}`;
+const dateLong = d => /^\d{4}-\d\d-\d\d$/.test(d || "") ? new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : (d || "undated");
+const arr = v => Array.isArray(v) ? v : v ? [v] : [];
+const strip = md => md.replace(/\*\*/g, "").replace(/\*([^*]+)\*/g, "$1").replace(/`[^`]+`/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
 
-// Minimal markdown → HTML for static pages. Handles headings, lists, blockquotes,
-// tables, code blocks, inline bold/code/links. Tables are converted to responsive
-// <div class="md-table-wrap"><table> structures.
-function mdToHtml(md){
-  const lines = md.split("\n");
-  const out = [];
-  let inList = false, inOl = false, inQuote = false, inCode = false, codeLang = "", codeBuf = [];
-  let inTable = false, tableBuf = [];
-  const inline = s => s
-    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
-    .replace(/(^|[\s({\[])\*([^*]+)\*/g, "$1<em>$2</em>")
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, t, u) => `<a href="${escapeAttr(u)}">${t}</a>`);
-  const slugify = t => t.toLowerCase().replace(/[^\w\s-]/g,"").trim().replace(/[\s_]+/g,"-").replace(/^-+|-+$/g,"");
-  const usedIds = new Set();
-  const makeId = text => {
-    let id = slugify(text.replace(/\*\*/g,"").replace(/`[^`]+`/g,""));
-    if (!id) id = "section";
-    if (usedIds.has(id)){ let n=2; while(usedIds.has(id+"-"+n)) n++; id=id+"-"+n; }
-    usedIds.add(id); return id;
-  };
-  const flushTable = () => {
-    if (!tableBuf.length){ inTable=false; return; }
-    const rows = tableBuf.map(r => r.replace(/^\||\|$/g,"").split("|").map(c=>c.trim()));
-    const sepIdx = rows.findIndex(r => r.every(c => /^[:\- ]+$/.test(c)));
-    if (sepIdx < 0){ for(const r of tableBuf) out.push(`<p>${inline(r)}</p>`); tableBuf=[]; inTable=false; return; }
-    const head = rows.slice(0, sepIdx), body = rows.slice(sepIdx+1);
-    let h = `<div class="md-table-wrap"><table class="md-table">`;
-    if (head.length) h += "<thead>"+head.map(r=>"<tr>"+r.map(c=>`<th>${inline(c)}</th>`).join("")+"</tr>").join("")+"</thead>";
-    h += "<tbody>"+body.map(r=>"<tr>"+r.map(c=>`<td>${inline(c)}</td>`).join("")+"</tr>").join("")+"</tbody>";
-    h += "</table></div>"; out.push(h); tableBuf=[]; inTable=false;
-  };
-  const closeQuote = () => {
-    if (!inQuote) return;
-    out.push("</blockquote>"); inQuote = false;
-  };
-  for (const line of lines){
-    if (line.startsWith("```")){
-      if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} closeQuote(); flushTable();
-      if(!inCode){ codeLang=line.replace(/^```/,"").trim(); codeBuf=[]; inCode=true; }
-      else { out.push(`<pre><code${codeLang?` class="language-${escapeHtml(codeLang)}"`:""} >${escapeHtml(codeBuf.join("\n"))}</code></pre>`); codeBuf=[]; codeLang=""; inCode=false; }
-      continue;
-    }
-    if(inCode){ codeBuf.push(line); continue; }
-    if (/^\|/.test(line)){
-      if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} closeQuote();
-      tableBuf.push(line); inTable=true; continue;
-    }
-    if(inTable && !/^\|/.test(line)) flushTable();
-    if (/^#\s+/.test(line)){ if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} closeQuote(); flushTable(); const t=line.replace(/^#\s+/,""); out.push(`<h1 id="${makeId(t)}">${inline(t)}</h1>`); continue; }
-    if (/^##\s+/.test(line)){ if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} closeQuote(); flushTable(); const t=line.replace(/^##\s+/,""); out.push(`<h2 id="${makeId(t)}">${inline(t)}</h2>`); continue; }
-    if (/^###\s+/.test(line)){
-      if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} closeQuote(); flushTable();
-      const t=line.replace(/^###\s+/,"");
-      const stepM=t.match(/^(\d+)\.\s+(.+)/);
-      if(stepM){const num=String(stepM[1]).padStart(2,"0");out.push(`<h3 id="step-${num}"><span class='step-num-badge'>${num}</span> ${inline(stepM[2])}</h3>`);}
-      else{out.push(`<h3 id="${makeId(t)}">${inline(t)}</h3>`);}
-      continue;
-    }
-    if (/^>\s?/.test(line)){
-      if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} flushTable();
-      if(!inQuote){ out.push("<blockquote>"); inQuote=true; }
-      out.push(`<p>${inline(line.replace(/^>\s?/,""))}</p>`); continue;
-    }
-    if(inQuote && line.trim()===""){ closeQuote(); continue; }
-    if(!inQuote && line.trim()===""){ if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} flushTable(); out.push(""); continue; }
-    if (/^[-*]\s+/.test(line)){
-      if(inOl){out.push("</ol>");inOl=false;} closeQuote(); flushTable();
-      if(!inList){out.push("<ul>");inList=true;} out.push(`<li>${inline(line.replace(/^[-*]\s+/,""))}</li>`); continue;
-    }
-    if (/^\d+\.\s+/.test(line)){
-      if(inList){out.push("</ul>");inList=false;} closeQuote(); flushTable();
-      if(!inOl){out.push("<ol>");inOl=true;} out.push(`<li>${inline(line.replace(/^\d+\.\s+/,""))}</li>`); continue;
-    }
-    if (/^---+$/.test(line.trim())){ if(inList){out.push("</ul>");inList=false;} if(inOl){out.push("</ol>");inOl=false;} closeQuote(); flushTable(); out.push("<hr>"); continue; }
-    if(!inQuote) out.push(`<p>${inline(line)}</p>`);
-  }
-  if (inList) out.push("</ul>");
-  if (inOl) out.push("</ol>");
-  if (inQuote) out.push("</blockquote>");
-  flushTable();
-  return out.join("\n");
-}
-function wrapStepContainers(html){
-  // Split at each H2/H3 boundary; wrap numbered-step H3 groups in .pb-step
-  const parts = html.split(/(?=<h[23] )/);
-  return parts.map(p => /^<h3 id="step-\d+"/.test(p) ? `<div class="pb-step">${p}</div>` : p).join("");
-}
-function markOperatorQuotes(html){
-  // Blockquotes whose first paragraph starts with a quotation mark → operator attribution style
-  return html.replace(/<blockquote>(\s*)<p>"/g, '<blockquote class="pb-operator-quote">$1<p>"');
-}
-function mergeQuoteAttributions(html){
-  // In pb-operator-quote blockquotes: merge the attribution <p> and the cross-ref <p>
-  // into one inline line: "— Speaker, Source · "Short title…"" (linked).
-  return html.replace(
-    /(<blockquote class="pb-operator-quote">)([\s\S]*?)(<\/blockquote>)/g,
-    (match, open, inner, close) => {
-      const pBlocks = [];
-      const pRe = /<p>[\s\S]*?<\/p>/g;
-      let pm;
-      while ((pm = pRe.exec(inner)) !== null) pBlocks.push(pm[0]);
-      if (pBlocks.length < 3) return match;
-      const lastP = pBlocks[pBlocks.length - 1];
-      const linkM = lastP.match(/<a class="inline-cross-ref" href="([^"]+)">([^<]+)<\/a>/);
-      if (!linkM) return match;
-      const href = linkM[1];
-      const words = linkM[2].trim().split(/\s+/);
-      const shortTitle = words.length > 4 ? words.slice(0, 4).join(" ") + "…" : linkM[2];
-      const attrP = pBlocks[pBlocks.length - 2];
-      const mergedAttrP = attrP
-        .replace(/^<p>/, '<p class="pb-quote-attr">')
-        .replace(/<\/p>$/, ` · <a class="inline-cross-ref" href="${href}">“${shortTitle}”<\/a><\/p>`);
-      return open + "\n" + pBlocks.slice(0, -2).join("\n") + (pBlocks.length > 2 ? "\n" : "") + mergedAttrP + "\n" + close;
-    }
-  );
-}
-function splitVisuals(html){
-  // Split a visual HTML file into individual <div class="pbv"> blocks.
-  if (!html) return [];
-  const visuals = [];
-  let pos = 0;
-  while (true){
-    const start = html.indexOf('<div class="pbv"', pos);
-    if (start < 0) break;
-    const next = html.indexOf('<div class="pbv"', start + 1);
-    visuals.push(next < 0 ? html.slice(start).trim() : html.slice(start, next).trim());
-    if (next < 0) break;
-    pos = next;
-  }
-  return visuals;
-}
-function injectBeforeNthStep(html, insertion, n){
-  // Insert `insertion` immediately before the nth occurrence of <div class="pb-step">
-  let count = 0;
-  return html.replace(/<div class="pb-step">/g, m => {
-    count++;
-    return count === n ? insertion + m : m;
-  });
-}
-function escapeAttr(s){ return s.replace(/"/g, "&quot;"); }
+// The jobs a reader arrives with, in the order a product marketer meets them. Each maps to
+// folders under insight-library/playbooks/. A folder not named here lands under "More plays".
+const PROBLEMS = [
+  ["Know the buyer", ["jtbd"]], ["Position the product", ["positioning"]], ["Say it clearly", ["messaging", "narrative"]],
+  ["Price it", ["pricing"]], ["Launch it", ["launch"]], ["Get found in AI search", ["aeo"]], ["Write copy that converts", ["copywriting"]],
+  ["Beat the alternative", ["competitive"]], ["Help sales sell", ["sales-discovery", "sales-enablement"]], ["Prove it worked", ["measurement"]],
+  ["Work with AI agents", ["ai-native-gtm"]], ["Design the page and the docs", ["design"]], ["Decide well", ["decision-quality"]],
+];
+const problemOf = folder => (PROBLEMS.find(([, f]) => f.includes(folder)) || ["More plays"])[0];
 
-// Map a markdown-relative path inside body to its canonical SPA route, so links
-// in static pages route to other static pages (via the canonical /<route>/ URL).
-// Also: promote inline <code>ins_X</code> cross-references to clickable links
-// pointing to the relevant static page, with the resource's full title as the
-// link text so readers see meaning, not slugs.
-function rewriteBodyLinks(html, INDEX){
-  // 1. Markdown link href rewriting (path → canonical URL).
-  html = html.replace(/href="([^"]+)"/g, (m, href) => {
-    if (href.startsWith("#") || /^https?:/.test(href) || href.startsWith("mailto:")) return m;
-    const norm = href.replace(/^\.\//, "").replace(/^insight-library\//, "").toLowerCase();
-    const ins = INDEX.insights.find(c => (c.path || "").toLowerCase() === norm);
-    if (ins) return `href="${SITE_URL}/ins/${ins.id}/"`;
-    const op = INDEX.operators.find(o => (o.path || "").toLowerCase() === norm);
-    if (op) return `href="${SITE_URL}/o/${op.slug}/"`;
-    const pat = INDEX.patterns.find(p => (p.path || "").toLowerCase() === norm);
-    if (pat && pat.id) return `href="${SITE_URL}/pat/${pat.id}/"`;
-    const con = INDEX.contradictions.find(c => (c.path || "").toLowerCase() === norm);
-    if (con && con.id) return `href="${SITE_URL}/con/${con.id}/"`;
-    const pb = INDEX.playbooks.find(p => (p.path || "").toLowerCase() === norm);
-    if (pb && pb.id) return `href="${SITE_URL}/play/${pb.id}/"`;
-    return m;
-  });
+// ── the one template ──
+const GLASS = `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.2-1.5 1.5-4.2-4.3A7.5 7.5 0 1 1 10.5 3zm0 2.2a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6z"/></svg>`;
+const MOON = `<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>`;
+const SUN = `<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm-1-6h2v4h-2zm0 18h2v4h-2zM1 11h4v2H1zm18 0h4v2h-4zM5.6 4.2l2.8 2.8L7 8.4 4.200 5.600zm11.400 11.400 2.800 2.800-1.400 1.400-2.800-2.800zM7 15.600 8.400 17l-2.800 2.800-1.400-1.400zM18.400 4.200l1.400 1.400L17 8.400 15.600 7z"/></svg>`;
+const NAV = [["playbooks", "Playbooks"], ["patterns", "Patterns"], ["operators", "Operators"], ["today", "Today"]];
+const DESC = "Playbooks for product marketing and go-to-market, with the evidence under every step: named operators, their words, the source.";
 
-  // 2. Markdown link text rewriting — if the rendered link text matches the
-  //    resource id/slug/filename, replace with the resource's title so
-  //    static-page readers see meaning, not slugs.
-  html = html.replace(/<a href="([^"]+)">([^<]+)<\/a>/g, (m, href, text) => {
-    const t = (text || "").trim().toLowerCase();
-    if (!t) return m;
-    const swap = title => `<a href="${href}">${escapeHtml(title)}</a>`;
-    let mm;
-    if ((mm = href.match(/\/ins\/([^/]+)\/?$/))){
-      const ins = INDEX.insights.find(i => i.id === mm[1]);
-      if (ins && (t === ins.id.toLowerCase() || t === mm[1].toLowerCase())){
-        return swap(ins.title || ins.id);
-      }
-    }
-    if ((mm = href.match(/\/o\/([^/]+)\/?$/))){
-      const op = INDEX.operators.find(o => o.slug === mm[1]);
-      if (op && t === op.slug.toLowerCase()){
-        return swap(op.name || op.slug);
-      }
-    }
-    if ((mm = href.match(/\/pat\/([^/]+)\/?$/))){
-      const p = INDEX.patterns.find(x => x.id === mm[1]);
-      if (p && t === p.id.toLowerCase()){
-        return swap(p.title || p.id);
-      }
-    }
-    return m;
-  });
-
-  // 3. Inline <code>ins_X</code> / <code>pat_X</code> / <code>con_X</code>
-  //    that map to a known resource → wrap in an <a> with the resource title.
-  html = html.replace(/<code>([^<]+)<\/code>/g, (m, text) => {
-    const t = (text || "").trim();
-    const lower = t.toLowerCase();
-    const wrap = (route, title) =>
-      `<a class="inline-cross-ref" href="${route}">${escapeHtml(title)}</a>`;
-    if (lower.startsWith("ins_")){
-      const ins = INDEX.insights.find(i => i.id && i.id.toLowerCase() === lower);
-      if (ins) return wrap(`${SITE_URL}/ins/${ins.id}/`, ins.title || ins.id);
-    } else if (lower.startsWith("pat_")){
-      const p = INDEX.patterns.find(x => x.id && x.id.toLowerCase() === lower);
-      if (p) return wrap(`${SITE_URL}/pat/${p.id}/`, p.title || p.id);
-    } else if (lower.startsWith("con_")){
-      const c = INDEX.contradictions.find(x => x.id && x.id.toLowerCase() === lower);
-      if (c) return wrap(`${SITE_URL}/con/${c.id}/`, c.title || c.id);
-    }
-    return m;
-  });
-
-  return html;
-}
-
-function shell({ title, description, canonical, hashRoute, jsonLd, body, ogImage, hasVisual, extraStyle }){
-  const fullTitle = title ? `${escapeHtml(title)} · a builder's codex` : "a builder's codex";
-  const desc = escapeHtml(description || "A primary-source library of operator insights. Atomic claims, named operators, verifiable sources.");
-  const url = canonical;
-  const og = ogImage || `${SITE_URL}/og.svg`;
-  const ld = jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : "";
+function page({ title, description, canonical, jsonLd, body, ogImage, ogType = "article", cur, visual, noindex }){
+  const full = title ? `${e(title)} · abcodex` : "abcodex · a builder's codex";
+  const desc = e(description || DESC), og = ogImage || `${SITE_URL}/og.png`;
   return `<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${fullTitle}</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>${full}</title>
 <meta name="description" content="${desc}">
-<link rel="canonical" href="${escapeAttr(url)}">
-<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
-<meta property="og:type" content="article">
-<meta property="og:title" content="${fullTitle}">
+<link rel="canonical" href="${escapeAttr(canonical)}">
+<meta name="robots" content="${noindex ? "noindex,follow" : "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"}">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0f1211" media="(prefers-color-scheme:dark)">
+<meta property="og:type" content="${ogType}">
+<meta property="og:title" content="${full}">
 <meta property="og:description" content="${desc}">
-<meta property="og:url" content="${escapeAttr(url)}">
+<meta property="og:url" content="${escapeAttr(canonical)}">
 <meta property="og:image" content="${escapeAttr(og)}">
 <meta property="og:site_name" content="a builder's codex">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${fullTitle}">
+<meta name="twitter:title" content="${full}">
 <meta name="twitter:description" content="${desc}">
 <meta name="twitter:image" content="${escapeAttr(og)}">
-<link rel="alternate" type="application/rss+xml" title="a builder's codex · release log" href="${SITE_URL}/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="abcodex · what landed" href="${SITE_URL}/rss.xml">
 <link rel="service-doc" href="${SITE_URL}/llms.txt">
 <link rel="api-catalog" href="${SITE_URL}/.well-known/api-catalog">
 <link rel="describedby" href="${SITE_URL}/.well-known/agent-permissions.json">
@@ -402,1168 +160,446 @@ function shell({ title, description, canonical, hashRoute, jsonLd, body, ogImage
 <link rel="me" href="https://www.linkedin.com/in/k3sava">
 <link rel="me" href="https://iamkesava.com/">
 <link rel="author" href="https://iamkesava.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-${hasVisual ? '<link rel="stylesheet" href="/assets/css/pb-visuals.css">' : ''}
-<style>
-/* Static page styling — self-contained so the HTML reads cleanly without
-   the SPA's stylesheet (which targets different selectors). Carries the
-   codex typography palette but in a layout tuned for crawlers + readers. */
-:root{--paper:#f3f5ee;--paper-2:#e6ebe0;--ink:#0d1410;--ink-2:#2a3530;--muted:#6b7868;--accent:#1f9d55;--accent-2:#15803d;--line:#0d141022;--line-2:#0d141012}
-*{box-sizing:border-box;margin:0;padding:0}
-*:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
-body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);margin:0;-webkit-font-smoothing:antialiased;line-height:1.55}
-.skip-link{position:fixed;top:-100px;left:8px;z-index:100;padding:10px 14px;background:var(--ink);color:var(--paper);font-family:JetBrains Mono,monospace;font-size:.74rem;text-decoration:none;border-radius:6px;transition:top .15s ease}
-.skip-link:focus{top:8px;outline:2px solid var(--accent);outline-offset:2px}
-main:focus{outline:none}
-.static-topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:1px solid var(--line-2);background:color-mix(in oklab,var(--paper) 92%,transparent);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
-.static-topbar .brand{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:1.05rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
-.static-topbar .brand:hover{color:var(--accent-2)}
-.static-topbar .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px color-mix(in oklab,var(--accent) 60%,transparent)}
-.static-topbar nav{display:flex;gap:18px;font-family:JetBrains Mono,monospace;font-size:.72rem}
-.static-topbar nav a{color:var(--muted);text-decoration:none}
-.static-topbar nav a:hover{color:var(--ink)}
-main.static{max-width:880px;margin:0 auto;padding:48px 24px 120px}
-.static-crumbs{font-family:JetBrains Mono,monospace;font-size:.7rem;color:var(--muted);margin-bottom:18px}
-.static-crumbs a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px;transition:color .2s,border-color .2s}
-.static-crumbs a:hover{color:var(--accent);border-bottom-color:currentColor}
-main.static h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;line-height:1.12;margin-bottom:18px;color:var(--ink)}
-main.static h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:1.5rem;margin:1.8em 0 .5em;line-height:1.25;color:var(--ink);scroll-margin-top:72px}
-main.static h3{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:1.15rem;margin:1.4em 0 .4em;color:var(--ink);scroll-margin-top:72px}
-main.static p{margin:.7em 0;line-height:1.65;max-width:72ch;color:var(--ink-2)}
-main.static a{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px;text-decoration:none;transition:color .2s,border-color .2s}
-main.static a:hover{color:var(--accent);border-bottom-color:currentColor}
-main.static a.inline-cross-ref{font-family:Newsreader,serif}
-main.static ul,main.static ol{padding-left:1.5em;margin:.5em 0 1em 0;display:flex;flex-direction:column;gap:.45em}
-main.static li{padding-left:.15em;color:var(--ink-2);line-height:1.6}
-main.static blockquote{margin:1.6em 0;padding:.6em 0 .6em 20px;border-left:3px solid var(--accent);color:var(--ink-2);font-style:italic;font-family:Newsreader,Georgia,serif;font-size:1.05rem;line-height:1.55}
-main.static strong{color:var(--ink);font-weight:600}
-.md-table-wrap{overflow-x:auto;margin:1.6em 0;border-radius:5px;border:1px solid color-mix(in oklab,var(--accent) 20%,var(--line))}
-.md-table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.5}
-.md-table thead th{background:color-mix(in oklab,var(--accent) 9%,var(--paper));color:var(--ink);font-family:JetBrains Mono,monospace;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;padding:10px 16px;text-align:left;border-bottom:2px solid color-mix(in oklab,var(--accent) 22%,var(--paper))}
-.md-table td{padding:9px 16px;border-bottom:1px solid var(--line-2);color:var(--ink-2);vertical-align:top}
-.md-table tbody tr:last-child td{border-bottom:none}
-.md-table tbody tr:hover{background:color-mix(in oklab,var(--accent) 4%,var(--paper))}
-.md-table th:first-child,.md-table td:first-child{white-space:nowrap}
-.step-num-badge{font-family:JetBrains Mono,monospace;font-size:1.9rem;line-height:1;color:var(--accent);opacity:.5;font-weight:700;flex-shrink:0;min-width:2.6ch;letter-spacing:-.02em}
-.pb-step{padding:28px 0;margin:0;border-top:1px solid var(--line-2)}
-.pb-step:first-of-type{border-top:none;padding-top:0}
-.pb-step h3{display:flex;align-items:baseline;gap:16px;margin-top:0;margin-bottom:.65em;font-size:1.08rem;font-weight:700}
-.pb-step>p:first-of-type{margin-top:0}
-main.static article>h2{margin-top:2.4em}
-main.static article>h2:first-child{margin-top:0}
-main.static article hr{border:none;text-align:center;margin:48px 0;color:var(--muted);font-family:JetBrains Mono,monospace;font-size:.85rem;letter-spacing:.3em}
-main.static article hr::after{content:"· · ·"}
-main.static blockquote.pb-operator-quote{border-left:none;padding:20px 24px;background:color-mix(in oklab,var(--accent) 5%,var(--paper));border-radius:6px;font-style:normal;margin:1.8em 0}
-main.static blockquote.pb-operator-quote p:first-child{font-family:Newsreader,Georgia,serif;font-size:1.1rem;font-style:italic;color:var(--ink);margin-bottom:10px;line-height:1.5}
-main.static blockquote.pb-operator-quote p:not(:first-child),main.static blockquote.pb-operator-quote .pb-quote-attr{font-family:Newsreader,Georgia,serif;font-size:.85rem;font-style:normal;color:var(--muted);margin:.2em 0;line-height:1.4}
-main.static blockquote.pb-operator-quote .pb-quote-attr .inline-cross-ref{font-size:inherit;color:var(--accent);font-family:inherit;border-bottom-color:transparent}
-main.static blockquote.pb-operator-quote .pb-quote-attr .inline-cross-ref:hover{color:var(--accent-2);border-bottom-color:currentColor}
-.pb-insight-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:.4em 0 28px}
-.pb-insight-chips-label{font-family:JetBrains Mono,monospace;font-size:.6rem;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;font-weight:600;margin-right:4px;white-space:nowrap}
-.pb-insight-chip{font-family:Newsreader,Georgia,serif;font-size:.85rem;color:var(--ink-2);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 12px;transition:border-color .15s,color .15s;display:inline-block}
-.pb-insight-chip:hover{color:var(--accent);border-color:var(--accent);border-bottom-color:var(--accent)}
-.pb-toc{margin:0 0 44px;padding:20px 24px;background:var(--paper-2);border-radius:5px;border:1px solid var(--line)}
-.pb-toc-label{font-family:JetBrains Mono,monospace;font-size:.6rem;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;font-weight:600;margin-bottom:14px}
-.pb-toc ol{padding:0;margin:0;list-style:none;display:flex;flex-direction:column;gap:2px;counter-reset:toc}
-.pb-toc li{padding:0;margin:0;display:flex;align-items:baseline;gap:10px}
-.pb-toc li::before{counter-increment:toc;content:counter(toc,decimal-leading-zero);font-family:JetBrains Mono,monospace;font-size:.62rem;color:var(--muted);min-width:20px}
-.pb-toc a{font-family:Newsreader,Georgia,serif;font-size:1rem;color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px;transition:color .15s,border-color .15s;line-height:1.45}
-.pb-toc a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-h2#failure-modes+ul,h2#what-goes-wrong+ul{list-style:none;padding-left:0;margin-top:.8em}
-h2#failure-modes+ul li,h2#what-goes-wrong+ul li{border-top:1px solid var(--line-2);padding:14px 0;padding-left:0;margin:0;color:var(--ink-2);line-height:1.5}
-h2#failure-modes+ul li:first-child,h2#what-goes-wrong+ul li:first-child{border-top:none;padding-top:0}
-h2#failure-modes+ul li strong:first-child,h2#what-goes-wrong+ul li strong:first-child{font-family:JetBrains Mono,monospace;font-size:.7rem;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;font-weight:600;display:block;margin-bottom:2px}
-h2#outputs+ol,h2#what-you-get+ol{list-style:none;padding-left:0;counter-reset:outputs;margin-top:.8em}
-h2#outputs+ol li,h2#what-you-get+ol li{counter-increment:outputs;display:flex;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line-2);color:var(--ink-2);line-height:1.6;margin:0}
-h2#outputs+ol li:first-child,h2#what-you-get+ol li:first-child{border-top:none;padding-top:0}
-h2#outputs+ol li::before,h2#what-you-get+ol li::before{content:counter(outputs,decimal-leading-zero);font-family:JetBrains Mono,monospace;font-size:.7rem;color:var(--accent);opacity:.7;min-width:20px;flex-shrink:0}
-.pb-layout{display:block}
-.pb-article-col{display:block}
-.pb-sidebar{display:none}
-main.static code{font-family:JetBrains Mono,monospace;font-size:.85em;background:color-mix(in oklab,var(--ink) 6%,transparent);padding:1px 6px;border-radius:3px}
-main.static pre{background:color-mix(in oklab,var(--ink) 4%,transparent);padding:14px 16px;border-radius:6px;overflow-x:auto;margin:1em 0}
-main.static pre code{background:transparent;padding:0}
-.static-meta{font-family:JetBrains Mono,monospace;font-size:.78rem;color:var(--muted);margin:0 0 8px;padding:8px 0;border-bottom:1px solid var(--line-2)}
-.static-meta a{font-family:inherit;color:var(--ink-2);border-bottom:0}
-.static-meta a:hover{color:var(--accent)}
-.static-tldr{margin:28px 0 32px;padding:20px 24px;border-left:3px solid var(--accent);background:var(--paper-2);border-radius:0 8px 8px 0}
-.static-tldr-label{font-family:JetBrains Mono,monospace;font-size:.62rem;letter-spacing:.12em;color:var(--accent-2);text-transform:uppercase;margin-bottom:10px;font-weight:600}
-.static-tldr-claim{font-family:Newsreader,serif;font-size:1.2rem;line-height:1.4;color:var(--ink);font-weight:500}
-.static-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
-.static-actions a,.static-actions button{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);text-decoration:none;font-family:JetBrains Mono,monospace;font-size:.72rem;background:transparent;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
-.static-actions a:hover,.static-actions button:hover{border-color:var(--accent);color:var(--accent-2);background:color-mix(in oklab,var(--accent) 8%,transparent)}
-.static-actions .primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.static-actions .primary:hover{background:var(--accent-2);border-color:var(--accent-2);color:#fff}
-.static-cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:18px 0}
-.static-card{padding:14px 16px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
-.static-card:hover{border-color:var(--accent);transform:translateY(-1px)}
-.static-card .tier{font-family:JetBrains Mono,monospace;font-size:.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
-.static-card-title{font-family:Newsreader,serif;font-size:1rem;line-height:1.3}
-.static-eyebrow{font-family:JetBrains Mono,monospace;font-size:.7rem;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:14px}
-.static-lede{font-family:Newsreader,Georgia,serif;font-size:1.2rem;line-height:1.55;color:var(--ink-2);margin:0 0 28px;max-width:60ch}
-.static-lede a{color:var(--accent-2)}
-.static-op-index{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 16px}
-.static-op-index li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:4px 0}
-.static-op-index .static-op-count{font-family:JetBrains Mono,monospace;font-size:.68rem;color:var(--muted)}
-.static-pat-list{list-style:none;padding:0;display:flex;flex-direction:column;gap:8px}
-.static-pat-list li{padding:8px 12px;border-radius:6px;background:color-mix(in oklab,var(--paper-2) 50%,transparent);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.static-pat-list .static-pat-count{font-family:JetBrains Mono,monospace;font-size:.68rem;color:var(--muted);white-space:nowrap}
-.static-rel-list{list-style:none;padding:0;display:flex;flex-direction:column;gap:6px}
-.static-rel-list li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid var(--line-2)}
-.static-rel-list li:last-child{border-bottom:0}
-.static-rel-list a{display:flex;gap:16px;align-items:baseline;flex:1;border:0}
-.static-rel-list a:hover .static-rel-title{color:var(--accent-2)}
-.static-rel-date{font-family:JetBrains Mono,monospace;font-size:.78rem;color:var(--muted);min-width:90px}
-.static-rel-title{font-family:Newsreader,serif;font-size:1.05rem;color:var(--ink)}
-.static-rel-counts{font-family:JetBrains Mono,monospace;font-size:.68rem;color:var(--muted);white-space:nowrap}
-.static-related{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
-.static-related h2{font-family:Newsreader,serif;font-weight:500;font-size:1.35rem;line-height:1.25;margin:0 0 22px}
-.static-related-group{margin-bottom:28px}
-.static-related-group:last-child{margin-bottom:0}
-.static-related-label{font-family:JetBrains Mono,monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:600}
-.static-domains{display:flex;flex-wrap:wrap;gap:8px 10px;font-family:JetBrains Mono,monospace;font-size:.74rem;margin:0;padding:0}
-.static-domains a{color:var(--ink-2);text-decoration:none;padding:4px 12px;border:1px solid var(--line);border-radius:999px;transition:border-color .12s,color .12s,background .12s}
-.static-domains a:hover{border-color:var(--accent);color:var(--accent-2);background:color-mix(in oklab,var(--accent) 8%,transparent)}
-.static-footer{max-width:880px;margin:0 auto;padding:32px 24px 64px;border-top:1px solid var(--line-2);font-family:JetBrains Mono,monospace;font-size:.72rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
-.static-footer a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent}
-.static-footer a:hover{color:var(--accent);border-bottom-color:currentColor}
-@media (prefers-color-scheme:dark){
-  :root{--paper:#0a0e0a;--paper-2:#0d1410;--ink:#e6ecdf;--ink-2:#c5cbbe;--muted:#7a8174;--accent:#3aaf6d;--accent-2:#52c084;--line:#ffffff22;--line-2:#ffffff10}
-}
-@media (max-width:680px){
-  .static-topbar nav{display:none}
-  main.static{padding:32px 18px 80px}
-  .static-actions{flex-direction:column;align-items:stretch}
-  .static-actions a,.static-actions button{justify-content:center}
-}
-@media print{
-  .static-topbar,.static-footer,.static-actions,.skip-link{display:none !important}
-  main.static{max-width:none;padding:0}
-  main.static h1{font-size:1.8rem}
-  main.static h2{font-size:1.2rem;page-break-after:avoid}
-  main.static a{color:#000;border-bottom:none}
-  main.static a[href^="http"]::after{content:" (" attr(href) ")";font-size:.78em;color:#555}
-  .static-related-group{break-inside:avoid}
-  .static-card{break-inside:avoid}
-}
-${extraStyle || ""}
-</style>
-${ld}
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2314171a'/%3E%3Ccircle cx='8' cy='8' r='3' fill='%2362d08c'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=${VERSION}">${visual ? `\n<link rel="stylesheet" href="/assets/css/pb-visuals.css?v=${VERSION}">` : ""}
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("codex-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch(e){}</script>
+<script src="/app.js?v=${VERSION}" defer></script>${visual ? `\n<script src="/assets/js/pb-visuals.js?v=${VERSION}" defer></script>` : ""}
+${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, "\\u003c")}</script>` : ""}
 </head>
 <body>
-<a class="skip-link" href="#main">skip to content</a>
-<header class="static-topbar">
-  <a class="brand" href="${SITE_URL}/"><span class="dot" aria-hidden="true"></span>a builder's codex</a>
-  <nav aria-label="Primary">
-    <a href="${SITE_URL}/operators/">operators</a>
-    <a href="${SITE_URL}/patterns/">patterns</a>
-    <a href="${SITE_URL}/playbooks/">playbooks</a>
-    <a href="${SITE_URL}/today/">today</a>
-    <a href="${SITE_URL}/#/about">about</a>
-  </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd">
+<a class="wm" href="/" aria-label="abcodex, contents">abcodex</a>
+<nav aria-label="Primary">${NAV.map(([p, l]) => `<a href="/${p}/"${cur === p ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>
+<form class="find" action="/search/" role="search">${GLASS}<input id="q" name="q" type="search" placeholder="Search the codex" aria-label="Search the codex" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></form>
+<button class="key" id="theme" type="button" aria-label="Dark mode">${MOON}${SUN}</button>
 </header>
-<main class="static" id="main" tabindex="-1">
+${cur === "search" ? "" : `<section id="r" hidden aria-label="Search results"></section>\n`}<main id="main" tabindex="-1">
 ${body}
 </main>
-${hasVisual ? '<script src="/assets/js/pb-visuals.js" defer></script>' : ''}
-<footer class="static-footer">
-  <div class="static-feeds"><a href="${SITE_URL}/llms.txt" rel="noopener">llms.txt</a> · <a href="${SITE_URL}/sitemap.xml" rel="noopener">sitemap</a> · <a href="${SITE_URL}/rss.xml" rel="noopener">rss</a> · <a href="${SITE_URL}/insight-library/INDEX.json" rel="noopener">index.json</a></div>
-  <nav aria-label="Sister sites" class="static-sister"><a href="https://apps.iamkesava.com/">apps</a> · <a href="https://tools.iamkesava.com/">tools</a> · <a href="https://toys.iamkesava.com/">toys</a> · <span aria-current="page">codex</span></nav>
-  <div>made by <a href="https://iamkesava.com" rel="noopener author">kesava</a> · <a href="https://github.com/k3sava/abcodex" rel="noopener">github</a></div>
+<footer class="ft">
+<a href="/about/">About</a><a href="/search/">Search</a><a href="/rss.xml">RSS</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="/insight-library/INDEX.json">INDEX.json</a><a href="https://github.com/k3sava/abcodex" rel="noopener">GitHub</a>
+<span>Made by <a href="https://iamkesava.com" rel="noopener author">Kesava</a> · <a href="https://apps.iamkesava.com/">apps</a> · <a href="https://tools.iamkesava.com/">tools</a> · <a href="https://toys.iamkesava.com/">toys</a> · v${VERSION}</span>
 </footer>
 </body>
-</html>`;
+</html>
+`;
 }
 
-function tldrFor(card){
-  return `<div class="static-tldr">
-    <div class="static-tldr-label">Tier ${escapeHtml(card.tier || "C")} · TL;DR</div>
-    <div class="static-tldr-claim">${escapeHtml(card.claim || card.title || card.id)}</div>
-  </div>`;
-}
+// Page parts shared by every reading page.
+const crumb = (...items) => `<p class="crumb">${items.map(([l, h]) => h ? `<a href="${h}">${e(l)}</a>` : e(l)).join(" / ")}</p>`;
+const KEYS = `<button type="button" data-do="listen" aria-pressed="false" title="Read this page aloud (l)">Listen</button><button type="button" data-do="share" title="Share this page (s)">Share</button>`;
+const head = ({ h1, lead = "", by = "", facts = [], keys = KEYS }) => {
+  const f = facts.filter(Boolean).map(x => `<span>${x}</span>`).join("");
+  return `<header class="ph"><h1>${e(h1)}</h1>${lead ? `<p class="lead">${lead}</p>` : ""}${by ? `<p class="by">${by}</p>` : ""}${f || keys ? `<div class="facts">${f}${keys}${keys ? `<span id="say" role="status"></span>` : ""}</div>` : ""}</header>`;
+};
+const cols = (side, text, cls = "", pre = "") => `<div class="cols">${side || "<div></div>"}${pre ? `<div class="txt pre">${pre}</div>` : ""}<article class="txt${cls ? " " + cls : ""}">${text}</article></div>`;
+const dl = pairs => `<aside class="side"><dl>${pairs.filter(p => p && p[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></aside>`;
+const rows = items => items.length ? `<ul class="rows">${items.join("")}</ul>` : "";
+const group = (label, items) => items.length ? `<h4>${label}</h4>${rows(items)}` : "";
+const domainLinks = ds => arr(ds).map(d => `<a href="/d/${d}/">${e(d)}</a>`).join(", ");
+
+// Operator quotes in a playbook: quote, "· who, where, when", then the card it comes from.
+const quotes = html => html.replace(/<blockquote>\s*((?:<p>(?:(?!<\/p>)[\s\S])*<\/p>\s*)+?)<p>· ((?:(?!<\/p>)[\s\S])+)<\/p>\s*(?:<p class="ev-only"><a class="x" href="([^"]+)">(?:(?!<\/a>)[\s\S])*<\/a><\/p>\s*)?<\/blockquote>/g,
+  (m, q, who, href) => `<figure class="q"><blockquote>${q.trim()}</blockquote><figcaption>${href ? `<a href="${href}">${who}</a>` : who}</figcaption></figure>`);
+
+const VERSION = (() => { const d = new Date(); return `${d.getUTCFullYear()}.${d.getUTCMonth() + 1}.${d.getUTCDate()}`; })();
 
 async function ensureDir(p){ await mkdir(p, { recursive: true }); }
-
-async function loadVisual(playbook_id){
-  const p = join(ROOT, "assets/visuals", playbook_id, "animated.html");
-  if (!existsSync(p)) return "";
-  return await readFile(p, "utf8");
-}
-
-async function copySocialOg(playbook_id){
-  const src = join(ROOT, "assets/visuals", playbook_id, "social.png");
+async function loadVisual(id){ const p = join(ROOT, "assets/visuals", id, "animated.html"); return existsSync(p) ? await readFile(p, "utf8") : ""; }
+async function copySocialOg(id){
+  const src = join(ROOT, "assets/visuals", id, "social.png");
   if (!existsSync(src)) return null;
-  const dest = join(DOCS, "og", "play", `${playbook_id}.png`);
-  await ensureDir(dirname(dest));
-  await copyFile(src, dest);
-  return `${SITE_URL}/og/play/${playbook_id}.png`;
+  const dest = join(DOCS, "og", "play", `${id}.png`);
+  await ensureDir(dirname(dest)); await copyFile(src, dest);
+  return `${SITE_URL}/og/play/${id}.png`;
 }
-
-async function copyVisualImages(playbook_id){
-  const dir = join(ROOT, "assets/visuals", playbook_id);
-  let entries;
-  try { entries = await readdir(dir); } catch { return; }
+async function copyVisualImages(id){
+  const dir = join(ROOT, "assets/visuals", id);
+  let entries; try { entries = await readdir(dir); } catch { return; }
   const imgs = entries.filter(f => /\.(png|jpg|webp|svg)$/.test(f) && f !== "social.png");
   if (!imgs.length) return;
-  const destDir = join(DOCS, "assets", "visuals", playbook_id);
+  const destDir = join(DOCS, "assets", "visuals", id);
   await ensureDir(destDir);
   for (const f of imgs) await copyFile(join(dir, f), join(destDir, f));
 }
 
 async function main(){
-  // Read INDEX.json (must be built first).
   const INDEX = JSON.parse(await readFile(join(LIB, "INDEX.json"), "utf8"));
-  // Normalise. Patterns and contradictions store their title in `title`.
-  // Operators are keyed by `slug`.
+  const link = makeLinker(INDEX);
   let count = 0;
+  const write = async (path, opts) => { const out = join(DOCS, path); await ensureDir(dirname(out)); await writeFile(out, typeof opts === "string" ? opts : page(opts)); count++; };
+  const bodyOf = async rec => {
+    const { fm, body } = parseFrontmatter(await readFile(join(LIB, rec.path), "utf8"));
+    const md = body.replace(/^#\s+[^\n]+\n+/, "");
+    return { fm, md, html: quotes(liftRefs(link(mdToHtml(md)))) };
+  };
 
-  // Reverse-lookup maps (built once). Power the "Where this connects" footer
-  // on insight, operator, pattern, and playbook pages. The ≥6-outbound-link
-  // floor lives or dies here.
-  const opSlugify = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  // ── lookups ──
   const cardById = new Map(INDEX.insights.map(x => [x.id, x]));
-  const patternsForCard = new Map();
-  for (const p of INDEX.patterns) for (const cid of (p.uses_cards || [])) {
-    if (!patternsForCard.has(cid)) patternsForCard.set(cid, []);
-    patternsForCard.get(cid).push(p);
-  }
-  const playbooksForCard = new Map();
-  for (const pb of INDEX.playbooks) for (const cid of (pb.uses_cards || [])) {
-    if (!playbooksForCard.has(cid)) playbooksForCard.set(cid, []);
-    playbooksForCard.get(cid).push(pb);
-  }
-  const cardsForOperator = new Map();
-  const patternsForOperator = new Map();
-  const playbooksForOperator = new Map();
-  for (const ins of INDEX.insights) {
-    const opSlugs = new Set();
-    const primary = opSlugify(ins.operator);
-    if (primary) opSlugs.add(primary);
-    for (const co of (ins.co_operators || [])) {
-      const s = opSlugify(co);
-      if (s) opSlugs.add(s);
-    }
-    for (const s of opSlugs) {
-      if (!cardsForOperator.has(s)) cardsForOperator.set(s, []);
-      cardsForOperator.get(s).push(ins);
-    }
-  }
-  // Patterns + playbooks the operator contributes to (transitively, via their cards).
-  for (const p of INDEX.patterns) {
-    const ops = new Set();
-    for (const cid of (p.uses_cards || [])) {
-      const c = cardById.get(cid);
-      if (!c) continue;
-      const s = opSlugify(c.operator);
-      if (s) ops.add(s);
-      for (const co of (c.co_operators || [])) {
-        const cs = opSlugify(co);
-        if (cs) ops.add(cs);
-      }
-    }
-    for (const s of ops) {
-      if (!patternsForOperator.has(s)) patternsForOperator.set(s, []);
-      patternsForOperator.get(s).push(p);
-    }
-  }
-  for (const pb of INDEX.playbooks) {
-    const ops = new Set();
-    for (const cid of (pb.uses_cards || [])) {
-      const c = cardById.get(cid);
-      if (!c) continue;
-      const s = opSlugify(c.operator);
-      if (s) ops.add(s);
-      for (const co of (c.co_operators || [])) {
-        const cs = opSlugify(co);
-        if (cs) ops.add(cs);
-      }
-    }
-    // Also: originating_operators (named on the playbook frontmatter).
-    for (const name of (pb.originating_operators || [])) {
-      const s = opSlugify(name);
-      if (s) ops.add(s);
-    }
-    for (const s of ops) {
-      if (!playbooksForOperator.has(s)) playbooksForOperator.set(s, []);
-      playbooksForOperator.get(s).push(pb);
-    }
-  }
+  const opBySlug = new Map(INDEX.operators.map(o => [o.slug, o]));
+  const patById = new Map(INDEX.patterns.map(p => [p.id, p]));
+  const conById = new Map((INDEX.contradictions || []).map(c => [c.id, c]));
+  const push = (map, k, v) => { if (!map.has(k)) map.set(k, []); map.get(k).push(v); };
+  const opsOf = c => [...new Set([c.operator, ...(c.co_operators || [])].map(opSlug).filter(Boolean))];
+  const patternsForCard = new Map(), playbooksForCard = new Map(), cardsForOperator = new Map(), patternsForOperator = new Map(), playbooksForOperator = new Map(), playbooksForPattern = new Map();
+  for (const p of INDEX.patterns) for (const cid of (p.uses_cards || [])) push(patternsForCard, cid, p);
+  for (const pb of INDEX.playbooks) for (const cid of (pb.uses_cards || [])) push(playbooksForCard, cid, pb);
+  for (const ins of INDEX.insights) for (const s of opsOf(ins)) push(cardsForOperator, s, ins);
+  for (const p of INDEX.patterns) for (const s of new Set((p.uses_cards || []).map(id => cardById.get(id)).filter(Boolean).flatMap(opsOf))) push(patternsForOperator, s, p);
 
-  // Render helpers for the "Where this connects" block. Same tile shape across
-  // primitive types so the visual grammar reads as one thing.
-  const cardTile = (c) => `<a class="static-card" href="${SITE_URL}/ins/${c.id}/"><div class="tier">Tier ${escapeHtml(c.tier || "C")} · ${escapeHtml((c.domain||[]).slice(0,2).join(" · ") || "·")}</div><div class="static-card-title">${escapeHtml(c.title || c.id)}</div></a>`;
-  const patternTile = (p) => `<a class="static-card" href="${SITE_URL}/pat/${p.id}/"><div class="tier">Pattern · ${escapeHtml((p.domains||[]).slice(0,2).join(" · ") || "·")}</div><div class="static-card-title">${escapeHtml(p.title || p.id)}</div></a>`;
-  const playbookTile = (pb) => `<a class="static-card" href="${SITE_URL}/play/${pb.id}/"><div class="tier">Playbook · ${escapeHtml((Array.isArray(pb.domain) ? pb.domain : (pb.domain ? [pb.domain] : [])).slice(0,2).join(" · ") || "·")}</div><div class="static-card-title">${escapeHtml(pb.title || pb.id)}</div></a>`;
-  const operatorTile = (op, count) => `<a class="static-card" href="${SITE_URL}/o/${op.slug}/"><div class="tier">Operator · ${count} insight${count === 1 ? "" : "s"}</div><div class="static-card-title">${escapeHtml(op.name || op.slug)}</div></a>`;
-  const relatedGroup = (label, htmlItems) => htmlItems
-    ? `<div class="static-related-group"><div class="static-related-label">${label}</div><div class="static-cards-grid">${htmlItems}</div></div>`
-    : "";
-  const domainStrip = (domains) => {
-    const ds = (domains || []).slice(0, 6);
-    if (!ds.length) return "";
-    const links = ds.map(d => `<a href="${SITE_URL}/d/${d}/">${escapeHtml(d)}</a>`).join(" · ");
-    return `<div class="static-related-group"><div class="static-related-label">Domains</div><p class="static-domains">${links}</p></div>`;
-  };
-
-  // Helper to write static HTML for a markdown file at canonical URL.
-  const writeOne = async ({ outPath, title, description, canonical, hashRoute, jsonLd, body, ogImage, hasVisual, extraStyle }) => {
-    const html = shell({ title, description, canonical, hashRoute, jsonLd, body, ogImage, hasVisual, extraStyle });
-    await ensureDir(dirname(outPath));
-    await writeFile(outPath, html);
-    count++;
-  };
-
-  // === insights ===
-  for (const i of INDEX.insights){
-    const filePath = join(LIB, i.path);
-    if (!existsSync(filePath)) continue;
-    const text = await readFile(filePath, "utf8");
-    const { body } = parseFrontmatter(text);
-    // Strip leading H1 (we render our own header).
-    const cleaned = body.replace(/^#\s+[^\n]+\n+/, "");
-    const renderedBody = rewriteBodyLinks(mdToHtml(cleaned), INDEX);
-    const tldr = tldrFor({ tier: i.tier, claim: i.title || i.id });
-    const opName = i.operator || "unknown";
-    const opSlug = (opName || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const sourceLink = i.source_url ? `<a href="${escapeAttr(i.source_url)}" rel="external nofollow">${escapeHtml(i.source_title || i.source_url)}</a>` : "·";
-    // Co-authors as a "with X, Y" line in the byline.
-    const coAuthors = (Array.isArray(i.co_operators) && i.co_operators.length)
-      ? ` with ${i.co_operators.map(co => `<a href="${SITE_URL}/o/${(co||"").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}/">${escapeHtml(co)}</a>`).join(", ")}`
-      : "";
-    const meta = `<p class="static-meta">By <a href="${SITE_URL}/o/${opSlug}/">${escapeHtml(opName)}</a>${coAuthors}${i.operator_role ? ` · ${escapeHtml(i.operator_role)}` : ""} · ${escapeHtml(i.source_date || "undated")} · ${escapeHtml(i.source_type || "source")} · ${sourceLink}</p>`;
-    // Action row — interactive view + cite + view source. Mirrors SPA actions
-    // and applies the corpus's own UX-bridge guidance (Osmani Layer 6).
-    const cta = `<div class="static-actions">
-      <a class="primary" href="${SITE_URL}/#/ins/${i.id}">Open the interactive view →</a>
-      <a href="${escapeAttr(i.source_url || "#")}" rel="external nofollow">View original source →</a>
-      <a href="https://raw.githubusercontent.com/k3sava/abcodex/main/insight-library/${i.path}" rel="noopener">Markdown source →</a>
-    </div>`;
-    const crumbs = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · <a href="${SITE_URL}/operators/">operators</a> · <a href="${SITE_URL}/o/${opSlug}/">${escapeHtml(opName)}</a> · ${i.id}</div>`;
-    // Pull ## Section bodies out of the markdown for FAQPage extraction.
-    // Treats the card as Q (section name) + A (section body) so AI search /
-    // Google FAQ rich snippets can lift Mechanism, Conditions, Evidence, etc.
-    const sectionsForFaq = ["Mechanism", "Conditions", "Evidence", "Signals", "Counter-evidence"];
-    const faqEntries = [];
-    for (const sec of sectionsForFaq){
-      const re = new RegExp(`(^|\\n)##\\s+${sec}\\s*\\n([\\s\\S]+?)(?=\\n##\\s+|$)`, "m");
-      const m = body.match(re);
-      if (m && m[2]){
-        // Strip markdown markup for clean schema text + cap length.
-        const answer = m[2].trim()
-          .replace(/^[-*]\s+/gm, "")
-          .replace(/\*\*([^*]+)\*\*/g, "$1")
-          .replace(/`([^`]+)`/g, "$1")
-          .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-          .replace(/\s+/g, " ")
-          .slice(0, 1200);
-        if (answer.length > 40){
-          faqEntries.push({ "@type": "Question", "name": sec, "acceptedAnswer": { "@type": "Answer", "text": answer } });
-        }
-      }
-    }
-    // Schema.org graph: Article + BreadcrumbList + FAQPage (when sections exist) +
-    // Speakable so voice assistants pick up the title and the claim section first.
-    // Authors are referenced by stable @id (operator page anchor) so a graph
-    // crawler can cluster every card by one operator without de-duping by name.
-    const authorRefs = [
-      { "@type": "Person", "@id": `${SITE_URL}/o/${opSlug}/#person`, "name": opName, "url": `${SITE_URL}/o/${opSlug}/`, ...(i.operator_role ? { "jobTitle": i.operator_role } : {}) },
-      ...(Array.isArray(i.co_operators) ? i.co_operators.map(co => {
-        const cs = opSlugify(co);
-        return { "@type": "Person", "@id": `${SITE_URL}/o/${cs}/#person`, "name": co, "url": `${SITE_URL}/o/${cs}/` };
-      }) : []),
-    ];
-    const isBasedOnObj = i.source_url ? {
-      "@type": "CreativeWork",
-      "url": i.source_url,
-      ...(i.source_title ? { "name": i.source_title } : {}),
-      ...(i.source_type ? { "encodingFormat": i.source_type } : {}),
-      ...(i.source_date ? { "datePublished": i.source_date } : {}),
-    } : undefined;
-    const jsonLd = {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "@id": `${SITE_URL}/ins/${i.id}/#article`,
-          "headline": i.title || i.id,
-          "datePublished": i.source_date || undefined,
-          "dateModified": i.captured_date || i.source_date || undefined,
-          "author": authorRefs,
-          ...(isBasedOnObj ? { "isBasedOn": isBasedOnObj } : {}),
-          "publisher": { "@id": ORG_CODEX_ID },
-          "url": `${SITE_URL}/ins/${i.id}/`,
-          "mainEntityOfPage": `${SITE_URL}/ins/${i.id}/`,
-          "keywords": (i.domain || []).join(", "),
-          "license": "https://opensource.org/licenses/MIT",
-          "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".static-tldr-claim"] },
-          ...(i.tier ? { "additionalType": `${SITE_URL}/tier/${i.tier}` } : {}),
-        },
-        { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "logo": { "@type": "ImageObject", "url": `${SITE_URL}/og.png` }, "founder": { "@id": PERSON_KESAVA_ID } },
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "abcodex", "item": SITE_URL + "/" },
-            { "@type": "ListItem", "position": 2, "name": "operators", "item": SITE_URL + "/operators/" },
-            { "@type": "ListItem", "position": 3, "name": opName, "item": `${SITE_URL}/o/${opSlug}/` },
-            { "@type": "ListItem", "position": 4, "name": i.title || i.id, "item": `${SITE_URL}/ins/${i.id}/` },
-          ],
-        },
-        ...(faqEntries.length ? [{ "@type": "FAQPage", "mainEntity": faqEntries }] : []),
-      ],
-    };
-    // Related block. Domain links + same-operator siblings + patterns + playbooks
-    // + frontmatter `related`. Drives ≥6 outbound links per insight page.
-    const siblingCards = (cardsForOperator.get(opSlug) || [])
-      .filter(c => c.id !== i.id)
-      .slice(0, 6);
-    const patternsHere = (patternsForCard.get(i.id) || []).slice(0, 6);
-    const playbooksHere = (playbooksForCard.get(i.id) || []).slice(0, 6);
-    const relatedCards = (Array.isArray(i.related) ? i.related : [])
-      .map(rid => cardById.get(rid))
-      .filter(Boolean)
-      .filter(c => c.id !== i.id)
-      .slice(0, 6);
-    const relatedBlock = `<section class="static-related"><h2>Where this connects</h2>
-${domainStrip(i.domain)}
-${relatedGroup(`More from ${escapeHtml(opName)}`, siblingCards.map(cardTile).join(""))}
-${relatedGroup("Where this converges", patternsHere.map(patternTile).join(""))}
-${relatedGroup("Playbooks using this card", playbooksHere.map(playbookTile).join(""))}
-${relatedGroup("Related insights", relatedCards.map(cardTile).join(""))}
-</section>`;
-    await writeOne({
-      outPath: join(DOCS, "ins", i.id, "index.html"),
-      title: i.title || i.id,
-      description: `${opName}: "${i.title}" (${i.source_type || "source"}, ${i.source_date || "undated"}).`,
-      canonical: `${SITE_URL}/ins/${i.id}/`,
-      hashRoute: `#/ins/${i.id}`,
-      jsonLd,
-      ogImage: `${SITE_URL}/og/ins/${i.id}.svg`,
-      body: `${crumbs}<h1>${escapeHtml(i.title || i.id)}</h1>${meta}${tldr}<article>${renderedBody}</article>${relatedBlock}${cta}`,
-    });
-  }
-
-  // === operators ===
-  for (const op of INDEX.operators){
-    const filePath = join(LIB, op.path);
-    if (!existsSync(filePath)) continue;
-    const text = await readFile(filePath, "utf8");
-    const { body } = parseFrontmatter(text);
-    const cleaned = body.replace(/^#\s+[^\n]+\n+/, "");
-    const renderedBody = rewriteBodyLinks(mdToHtml(cleaned), INDEX);
-    const cards = cardsForOperator.get(op.slug) || [];
-    // Cards by this operator (primary + co-author) as an a11y-friendly grid.
-    const cardsList = cards.length ? `<h2>Insights · ${cards.length}</h2><div class="static-cards-grid">${cards.map(cardTile).join("")}</div>` : "";
-    // Reverse lookups. Patterns and playbooks the operator contributes to,
-    // transitively via their cards (plus playbook frontmatter originating_operators).
-    const opPatterns = (patternsForOperator.get(op.slug) || []).slice(0, 12);
-    const opPlaybooks = (playbooksForOperator.get(op.slug) || []).slice(0, 12);
-    const domainsForOp = [...new Set(cards.flatMap(c => c.domain || []))];
-    const opRelatedBlock = (opPatterns.length || opPlaybooks.length || domainsForOp.length)
-      ? `<section class="static-related"><h2>Where this operator connects</h2>
-${domainStrip(domainsForOp)}
-${relatedGroup("Patterns this operator contributes to", opPatterns.map(patternTile).join(""))}
-${relatedGroup("Playbooks using their cards", opPlaybooks.map(playbookTile).join(""))}
-</section>`
-      : "";
-    const externalLinks = (op.external && typeof op.external === "object")
-      ? Object.entries(op.external).filter(([,v]) => v && typeof v === "string").map(([k,v]) => `<a href="${escapeAttr(v)}" rel="external nofollow">${k}</a>`).join(" · ")
-      : "";
-    const cta = `<div class="static-actions">
-      <a class="primary" href="${SITE_URL}/#/o/${op.slug}">Open the interactive profile →</a>
-      ${externalLinks ? `<span style="font-family:JetBrains Mono,monospace;font-size:.72rem;color:var(--muted);align-self:center">${externalLinks}</span>` : ""}
-    </div>`;
-    const crumbs = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · <a href="${SITE_URL}/operators/">operators</a> · ${escapeHtml(op.name || op.slug)}</div>`;
-    // Person + BreadcrumbList graph. sameAs covers every external profile we have.
-    const sameAs = (op.external && typeof op.external === "object")
-      ? Object.values(op.external).filter(v => typeof v === "string" && /^https?:\/\//.test(v))
-      : [];
-    const jsonLd = {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": `${SITE_URL}/o/${op.slug}/#person`,
-          "name": op.name || op.slug,
-          "url": `${SITE_URL}/o/${op.slug}/`,
-          ...(Array.isArray(op.roles) && op.roles.length ? { "description": op.roles.join("; ") } : {}),
-          ...(sameAs.length ? { "sameAs": sameAs } : {}),
-          "mainEntityOfPage": `${SITE_URL}/o/${op.slug}/`,
-        },
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "abcodex", "item": SITE_URL + "/" },
-            { "@type": "ListItem", "position": 2, "name": "operators", "item": SITE_URL + "/operators/" },
-            { "@type": "ListItem", "position": 3, "name": op.name || op.slug, "item": `${SITE_URL}/o/${op.slug}/` },
-          ],
-        },
-      ],
-    };
-    await writeOne({
-      outPath: join(DOCS, "o", op.slug, "index.html"),
-      title: op.name || op.slug,
-      description: `${op.name || op.slug} on abcodex. Operator profile, insights, primary sources.`,
-      canonical: `${SITE_URL}/o/${op.slug}/`,
-      hashRoute: `#/o/${op.slug}`,
-      jsonLd,
-      ogImage: `${SITE_URL}/og/o/${op.slug}.svg`,
-      body: `${crumbs}<h1>${escapeHtml(op.name || op.slug)}</h1><article>${renderedBody}</article>${cardsList}${opRelatedBlock}${cta}`,
-    });
-  }
-
-  // === patterns ===
-  for (const p of INDEX.patterns){
-    const filePath = join(LIB, p.path);
-    if (!existsSync(filePath)) continue;
-    const text = await readFile(filePath, "utf8");
-    const { body } = parseFrontmatter(text);
-    const cleaned = body.replace(/^#\s+[^\n]+\n+/, "");
-    const renderedBody = rewriteBodyLinks(mdToHtml(cleaned), INDEX);
-    const cta = `<div class="static-actions"><a class="primary" href="${SITE_URL}/#/pat/${p.id}">Open the interactive view →</a></div>`;
-    const crumbs = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · <a href="${SITE_URL}/patterns/">patterns</a> · ${escapeHtml(p.title || p.id)}</div>`;
-    // Convergence cards + the operators who arrived there + adjacent playbooks.
-    const convergenceCards = (p.uses_cards || []).map(cid => cardById.get(cid)).filter(Boolean);
-    const opsInPattern = [...new Set(convergenceCards.flatMap(c => [c.operator, ...(c.co_operators || [])]).filter(Boolean))]
-      .map(name => {
-        const slug = opSlugify(name);
-        const opRec = INDEX.operators.find(o => o.slug === slug);
-        return opRec ? { ...opRec, _cardCount: (cardsForOperator.get(slug) || []).length } : null;
-      })
-      .filter(Boolean)
-      .slice(0, 12);
-    const adjacentPlaybooks = [...new Set(
-      convergenceCards.flatMap(c => (playbooksForCard.get(c.id) || []).map(pb => pb.id))
-    )].map(id => INDEX.playbooks.find(pb => pb.id === id)).filter(Boolean).slice(0, 6);
-    const patRelatedBlock = `<section class="static-related"><h2>Inside this convergence</h2>
-${domainStrip(p.domains)}
-${relatedGroup(`Cards in this pattern (${convergenceCards.length})`, convergenceCards.slice(0, 18).map(cardTile).join(""))}
-${relatedGroup("Operators who arrive here", opsInPattern.map(o => operatorTile(o, o._cardCount)).join(""))}
-${relatedGroup("Playbooks that use these cards", adjacentPlaybooks.map(playbookTile).join(""))}
-</section>`;
-    const patJsonLd = {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "headline": p.title || p.id,
-          "url": `${SITE_URL}/pat/${p.id}/`,
-          "mainEntityOfPage": `${SITE_URL}/pat/${p.id}/`,
-          ...(p.captured_date ? { "datePublished": p.captured_date } : {}),
-          ...(p.last_updated ? { "dateModified": p.last_updated } : {}),
-          "keywords": (p.domains || []).join(", "),
-          "license": "https://opensource.org/licenses/MIT",
-          "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", "article p:first-of-type"] },
-          "publisher": { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "founder": { "@id": PERSON_KESAVA_ID } },
-        },
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "abcodex", "item": SITE_URL + "/" },
-            { "@type": "ListItem", "position": 2, "name": "patterns", "item": SITE_URL + "/patterns/" },
-            { "@type": "ListItem", "position": 3, "name": p.title || p.id, "item": `${SITE_URL}/pat/${p.id}/` },
-          ],
-        },
-        ...(convergenceCards.length ? [{
-          "@type": "ItemList",
-          "name": `Cards in pattern: ${p.title || p.id}`,
-          "numberOfItems": convergenceCards.length,
-          "itemListElement": convergenceCards.map((c, idx) => ({
-            "@type": "ListItem", "position": idx + 1,
-            "url": `${SITE_URL}/ins/${c.id}/`,
-            "name": c.title || c.id,
-          })),
-        }] : []),
-      ],
-    };
-    await writeOne({
-      outPath: join(DOCS, "pat", p.id, "index.html"),
-      title: p.title || p.id,
-      description: `Synthesis pattern: ${p.title || p.id}. Where ${convergenceCards.length} operators converge on the same idea from different angles.`,
-      canonical: `${SITE_URL}/pat/${p.id}/`,
-      hashRoute: `#/pat/${p.id}`,
-      jsonLd: patJsonLd,
-      ogImage: `${SITE_URL}/og/pat/${p.id}.svg`,
-      body: `${crumbs}<h1>${escapeHtml(p.title || p.id)}</h1><article>${renderedBody}</article>${patRelatedBlock}${cta}`,
-    });
-  }
-
-  // === contradictions ===
-  for (const c of (INDEX.contradictions || [])){
-    const filePath = join(LIB, c.path);
-    if (!existsSync(filePath)) continue;
-    const text = await readFile(filePath, "utf8");
-    const { body } = parseFrontmatter(text);
-    const cleaned = body.replace(/^#\s+[^\n]+\n+/, "");
-    const renderedBody = rewriteBodyLinks(mdToHtml(cleaned), INDEX);
-    const cta = `<div class="static-actions"><a class="primary" href="${SITE_URL}/#/con/${c.id}">Open the interactive view →</a></div>`;
-    const crumbs = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · <a href="${SITE_URL}/patterns/">patterns</a> · ${escapeHtml(c.title || c.id)}</div>`;
-    // Contradictions store side A / side B card IDs in uses_cards arrays.
-    const conCardIds = [
-      ...(Array.isArray(c.uses_cards) ? c.uses_cards : []),
-      ...(Array.isArray(c.side_a_cards) ? c.side_a_cards : []),
-      ...(Array.isArray(c.side_b_cards) ? c.side_b_cards : []),
-    ];
-    const conCards = [...new Set(conCardIds)].map(id => cardById.get(id)).filter(Boolean);
-    const conRelatedBlock = conCards.length
-      ? `<section class="static-related"><h2>Where the disagreement lives</h2>
-${domainStrip(c.domains)}
-${relatedGroup("Cards on both sides", conCards.slice(0, 12).map(cardTile).join(""))}
-</section>`
-      : "";
-    const conJsonLd = {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "headline": c.title || c.id,
-          "url": `${SITE_URL}/con/${c.id}/`,
-          "mainEntityOfPage": `${SITE_URL}/con/${c.id}/`,
-          ...(c.captured_date ? { "datePublished": c.captured_date } : {}),
-          "license": "https://opensource.org/licenses/MIT",
-          "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", "article p:first-of-type"] },
-          "publisher": { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "founder": { "@id": PERSON_KESAVA_ID } },
-        },
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "abcodex", "item": SITE_URL + "/" },
-            { "@type": "ListItem", "position": 2, "name": "patterns", "item": SITE_URL + "/patterns/" },
-            { "@type": "ListItem", "position": 3, "name": c.title || c.id, "item": `${SITE_URL}/con/${c.id}/` },
-          ],
-        },
-      ],
-    };
-    await writeOne({
-      outPath: join(DOCS, "con", c.id, "index.html"),
-      title: c.title || c.id,
-      description: `Contradiction: ${c.title || c.id}. Where operators disagree on the same question.`,
-      canonical: `${SITE_URL}/con/${c.id}/`,
-      hashRoute: `#/con/${c.id}`,
-      jsonLd: conJsonLd,
-      body: `${crumbs}<h1>${escapeHtml(c.title || c.id)}</h1><article>${renderedBody}</article>${conRelatedBlock}${cta}`,
-    });
-  }
-
-  // === playbooks ===
+  // playbooks: read each once (steps, the patterns and contradictions it stands on)
+  const plays = [];
   for (const p of (INDEX.playbooks || [])){
-    if (!p.id) continue;
-    const filePath = join(LIB, p.path);
-    if (!existsSync(filePath)) continue;
-    const text = await readFile(filePath, "utf8");
-    const { body } = parseFrontmatter(text);
-    const cleaned = body.replace(/^#\s+[^\n]+\n+/, "");
-    const renderedBody = rewriteBodyLinks(mdToHtml(cleaned), INDEX);
-    const processedBody = wrapStepContainers(mergeQuoteAttributions(markOperatorQuotes(renderedBody)));
-    // Split intro paragraph(s) (before first H2) from the rest of the body
-    const h2idx = processedBody.indexOf("<h2 ");
-    const introHtml = h2idx > 0 ? processedBody.slice(0, h2idx).trim() : "";
-    const mainBody = h2idx > 0 ? processedBody.slice(h2idx) : processedBody;
-    const cta = `<div class="static-actions"><a class="primary" href="${SITE_URL}/#/play/${p.id}">Open the interactive view →</a></div>`;
-    const crumbs = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · <a href="${SITE_URL}/playbooks/">playbooks</a> · ${escapeHtml(p.title || p.id)}</div>`;
+    if (!p.id || !existsSync(join(LIB, p.path))) continue;
+    const b = await bodyOf(p);
+    const steps = [...b.md.matchAll(/^###\s+(\d+)\.\s+(.+?)\s*$/gm)].map(m => ({ num: +m[1], name: strip(m[2]) }));
+    const folder = p.path.split("/")[1];
+    const ops = new Set((p.uses_cards || []).map(id => cardById.get(id)).filter(Boolean).flatMap(opsOf));
+    for (const name of arr(b.fm.originating_operators)) ops.add(opSlug(name));
+    for (const s of ops) push(playbooksForOperator, s, p);
+    const pl = { ...p, ...b, steps, folder, problem: problemOf(folder), cards: (p.uses_cards || []).map(id => cardById.get(id)).filter(Boolean),
+      pats: arr(b.fm.uses_patterns).map(id => patById.get(id)).filter(Boolean), cons: arr(b.fm.uses_contradictions).map(id => conById.get(id)).filter(Boolean), opCount: arr(b.fm.originating_operators).length };
+    for (const pt of pl.pats) push(playbooksForPattern, pt.id, pl);
+    plays.push(pl);
+  }
+  const playMeta = p => [p.steps.length && plural(p.steps.length, "step"), plural(p.cards.length, "card")].filter(Boolean).join(" · ");
+
+  // ── rows ──
+  const rowIns = c => `<li data-title="${e((c.title || c.id).toLowerCase())}" data-date="${e(c.source_date || "")}" data-tier="${e(c.tier || "C")}"><a href="/ins/${c.id}/">${e(c.title || c.id)}</a><span>${e([c.operator, (c.source_date || "").slice(0, 4), c.tier && "tier " + c.tier].filter(Boolean).join(" · "))}</span></li>`;
+  const rowPat = p => `<li><a href="/pat/${p.id}/">${e(p.title || p.id)}</a><span>${p.convergence_count ? plural(p.convergence_count, "operator") : "pattern"}</span></li>`;
+  const rowCon = c => `<li><a href="/con/${c.id}/">${e(c.title || c.id)}</a><span>both sides</span></li>`;
+  const rowPlay = p => `<li><a href="/play/${p.id}/">${e(p.title || p.id)}</a><span>${playMeta(p) || "playbook"}</span></li>`;
+  const rowOp = o => `<li><a href="/o/${o.slug}/">${e(o.name || o.slug)}</a><span>${plural((cardsForOperator.get(o.slug) || []).length, "card")}</span></li>`;
+  const rowDay = d => `<li><a href="/today/${d.date}/">${e(d.title || "release")}</a><span>${e(dateLong(d.date))}${(d.insights_added || []).length ? ` · ${plural(d.insights_added.length, "card")}` : ""}</span></li>`;
+  const playRec = id => plays.find(p => p.id === id);
+
+  const groupsOfPlays = [...PROBLEMS.map(([label]) => label), "More plays"].map(label => ({ label, plays: plays.filter(p => p.problem === label) })).filter(g => g.plays.length);
+  const toc = `<ol class="toc">${groupsOfPlays.map((g, i) => `<li><h2><i>${String(i + 1).padStart(2, "0")}</i>${g.label}</h2><ol>${g.plays.map(p => `<li><a href="/play/${p.id}/">${e(p.title)}</a><span>${playMeta(p)}</span></li>`).join("")}</ol></li>`).join("")}</ol>`;
+  const daily = [...(INDEX.daily || [])].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  const C = { cards: INDEX.insights.length, ops: INDEX.operators.length, pats: INDEX.patterns.length, cons: (INDEX.contradictions || []).length, plays: plays.length,
+    tierA: INDEX.insights.filter(c => c.tier === "A").length, domains: new Set(INDEX.insights.flatMap(c => c.domain || [])).size };
+
+  // ── home ──
+  {
+    const t = daily[0], tc = t ? (t.insights_added || []).map(id => cardById.get(id)).filter(Boolean) : [];
+    const ld = JSON.parse(readFileSync(join(ROOT, "scripts/site-home-ld.json"), "utf8"));
+    ld["@graph"].push({ "@type": "ItemList", "name": "Playbooks", "numberOfItems": plays.length, "itemListElement": plays.map((p, i) => ({ "@type": "ListItem", "position": i + 1, "url": `${SITE_URL}/play/${p.id}/`, "name": p.title })) });
+    await write("index.html", {
+      title: "", canonical: `${SITE_URL}/`, ogType: "website", jsonLd: ld,
+      body: `<script>(function(){var h=location.hash;if(h.indexOf("#/")==0&&h.length>2){var s=h.slice(2).split("#")[0].split("/"),m={browse:"search",timeline:"search",flash:"search",map:"patterns"};location.replace("/"+(m[s[0]]||s[0])+"/"+(s[1]?s[1]+"/":""))}})()</script>
+<section class="hero"><h1>What are you working on this week?</h1><p class="lead">Pick the job. You get the play, step by step, and under each step the evidence: a named operator, their words, the source.</p></section>
+${toc}
+${t ? `<section class="new"><h2>New today<small>${dateLong(t.date)}</small></h2><div><h3><a href="/today/${t.date}/">${e(t.title || "What landed")}</a></h3>${t.summary ? `<p>${e(t.summary)}</p>` : ""}${rows(tc.map(rowIns))}</div></section>` : ""}
+<p class="lib">Under the plays: <a href="/search/?k=i">${n(C.cards)} insights</a> from <a href="/operators/">${n(C.ops)} operators</a>, <a href="/patterns/">${C.pats} patterns</a> where they agree and <a href="/patterns/#contradictions">${C.cons} places</a> where they do not.</p>`,
+    });
+  }
+
+  // ── playbooks ──
+  for (const p of plays){
     const visualHtml = await loadVisual(p.id);
     const socialOgUrl = await copySocialOg(p.id);
     await copyVisualImages(p.id);
-    // Extract numbered H3 steps (### N. Title) as HowToStep schema objects with
-    // correct #step-NN anchor URLs. Falls back to H2 sections for playbooks
-    // without the numbered-step structure.
+    const [v1, v2, v3, v4] = splitVisuals(visualHtml);
+    let html = p.html;
+    const after = (id, ins) => { const re = new RegExp(`(<h2 [^>]*id="${id}"[^>]*>[^<]*</h2>)`); if (!re.test(html)) return false; html = html.replace(re, `$1${ins}`); return true; };
+    if (v1 && !after("how-to-use", v1) && !after("steps", v1)){ const i = html.indexOf("<h2 "); html = i < 0 ? html + v1 : html.slice(0, i) + v1 + html.slice(i); }
+    if (v2){ let k = 0; html = html.replace(/<h3 id="step-\d+"/g, m => ++k === 6 ? v2 + m : m); }
+    if (v3 || v4) after("compare-honestly", [v3, v4].filter(Boolean).join("\n"));
+    const lines = p.md.split("\n");
+    const introText = strip(lines.slice(0, lines.findIndex(l => /^#+\s/.test(l)) >>> 0).filter(l => l.trim()).slice(0, 3).join(" ")).slice(0, 400);
+    // HowTo steps for the schema: numbered H3s, else H2 sections
     const steps = [];
-    const lines = cleaned.split("\n");
-    // Capture intro paragraph (before first heading) for description + meta.
-    const introTextBuf = [];
-    for (const l of lines){
-      if (/^#+/.test(l) || /^---+$/.test(l.trim())) break;
-      const t = l.trim();
-      if (t) introTextBuf.push(t);
-      if (introTextBuf.length >= 3) break;
-    }
-    const introText = introTextBuf.join(" ").replace(/\*\*/g,"").replace(/\*([^*]+)\*/g,"$1").replace(/`[^`]+`/g,"").slice(0, 400);
     for (let i = 0; i < lines.length; i++){
-      const m = lines[i].match(/^###\s+(\d+)\.\s+(.+?)\s*$/);
-      if (!m) continue;
-      const stepNum = String(parseInt(m[1], 10)).padStart(2, "0");
-      const name = m[2].trim().replace(/\*\*/g,"").replace(/`([^`]+)`/g,"$1");
+      const m = lines[i].match(/^###\s+(\d+)\.\s+(.+?)\s*$/); if (!m) continue;
       const buf = [];
-      for (let j = i + 1; j < lines.length; j++){
-        if (/^#+/.test(lines[j])) break;
-        if (/^---+$/.test(lines[j].trim())) break;
-        if (/^[>|]/.test(lines[j])) continue;
-        if (/^[-*]\s/.test(lines[j])) continue;
-        const t = lines[j].trim();
-        if (t) buf.push(t);
-        if (buf.length >= 3) break;
-      }
-      const text = buf.join(" ").replace(/\*\*/g,"").replace(/\*([^*]+)\*/g,"$1").replace(/`[^`]+`/g,"").slice(0, 500);
-      steps.push({ "@type": "HowToStep", "position": parseInt(m[1], 10), "name": name, "text": text || name, "url": `${SITE_URL}/play/${p.id}/#step-${stepNum}` });
+      for (let j = i + 1; j < lines.length && buf.length < 3; j++){ if (/^#+/.test(lines[j]) || /^---+$/.test(lines[j].trim())) break; if (/^[>|]/.test(lines[j]) || /^[-*]\s/.test(lines[j])) continue; if (lines[j].trim()) buf.push(lines[j].trim()); }
+      steps.push({ "@type": "HowToStep", "position": +m[1], "name": strip(m[2]), "text": strip(buf.join(" ")).slice(0, 500) || strip(m[2]), "url": `${SITE_URL}/play/${p.id}/#step-${String(+m[1]).padStart(2, "0")}` });
     }
-    // Fallback: H2 sections when no numbered steps present
-    if (!steps.length){
-      const skipSteps = new Set(["references", "sources", "links", "see also"]);
-      for (let i = 0; i < lines.length; i++){
-        const m = lines[i].match(/^##\s+(.+?)\s*$/);
-        if (!m) continue;
-        const name = m[1].trim();
-        if (skipSteps.has(name.toLowerCase())) continue;
-        const buf = [];
-        for (let j = i + 1; j < lines.length; j++){
-          if (/^##/.test(lines[j])) break;
-          if (lines[j].trim()) buf.push(lines[j].trim());
-          if (buf.length >= 4) break;
-        }
-        const text = buf.join(" ").slice(0, 400);
-        const slugH2 = name.toLowerCase().replace(/[^\w\s-]/g,"").trim().replace(/\s+/g,"-").replace(/^-+|-+$/g,"");
-        if (text) steps.push({ "@type": "HowToStep", "position": steps.length + 1, "name": name, "text": text, "url": `${SITE_URL}/play/${p.id}/#${slugH2}` });
-      }
-    }
-    // Build in-article TOC from H2 headings (shown when ≥3 sections)
-    const slugifyToc = t => t.toLowerCase().replace(/\*\*/g,"").replace(/`[^`]+`/g,"").replace(/[^\w\s-]/g,"").trim().replace(/[\s_]+/g,"-").replace(/^-+|-+$/g,"");
-    const h2s = cleaned.split("\n").filter(l => /^##\s+/.test(l)).map(l => l.replace(/^##\s+/,"").trim()).filter(Boolean);
-    const tocItems = h2s.map(h => `<li><a href="#${slugifyToc(h)}">${escapeHtml(h)}</a></li>`).join("");
-    // Mobile TOC: inline, hidden on wide screens when sidebar is present
-    const mobileTocHtml = h2s.length >= 3
-      ? `<nav class="pb-toc pb-toc-mobile"><p class="pb-toc-label">In this playbook</p><ol>${tocItems}</ol></nav>`
-      : "";
-    // Sidebar TOC: sticky, shown only on wide screens (≥1160px)
-    const sidebarTocHtml = h2s.length >= 3
-      ? `<aside class="pb-sidebar"><nav class="pb-toc"><p class="pb-toc-label">Contents</p><ol>${tocItems}</ol></nav></aside>`
-      : "";
-    const cardsForPlaybook = (p.uses_cards || []).slice(0, 8).map(cid => INDEX.insights.find(i => i.id === cid)).filter(Boolean);
-    const opsForPlaybook = [...new Set((p.originating_operators || []).concat(cardsForPlaybook.map(c => c.operator).filter(Boolean)))];
-    // Insight chips — operator + year, full title as tooltip
-    const seenChipLabels = new Set();
-    const insightChips = cardsForPlaybook.length
-      ? `<div class="pb-insight-chips"><span class="pb-insight-chips-label">Insights used</span>${cardsForPlaybook.map(c=>{const yr=(c.source_date||"").slice(0,4);const label=`${c.operator||c.id}${yr?" · "+yr:""}`;if(seenChipLabels.has(label))return"";seenChipLabels.add(label);return`<a class="pb-insight-chip" href="${SITE_URL}/ins/${c.id}/" title="${escapeHtml(c.title||c.id)}">${escapeHtml(label)}</a>`;}).filter(Boolean).join("")}</div>`
-      : "";
-    // Split visual file into individual pbv blocks and inject each at the right position.
-    const [visual1, visual2, visual3, visual4] = splitVisuals(visualHtml);
-    let mainBodyWithVisual = mainBody;
-    if (visual1) {
-      mainBodyWithVisual = mainBodyWithVisual.match(/<h2 [^>]*id="how-to-use"[^>]*>[^<]*<\/h2>/)
-        ? mainBodyWithVisual.replace(/(<h2 [^>]*id="how-to-use"[^>]*>[^<]*<\/h2>)/, `$1${visual1}`)
-        : mainBodyWithVisual.match(/<h2 [^>]*id="steps"[^>]*>[^<]*<\/h2>/)
-          ? mainBodyWithVisual.replace(/(<h2 [^>]*id="steps"[^>]*>[^<]*<\/h2>)/, `$1${visual1}`)
-          : visual1 + mainBodyWithVisual;
-    }
-    if (visual2) {
-      mainBodyWithVisual = injectBeforeNthStep(mainBodyWithVisual, visual2, 6);
-    }
-    // visual3 = comparison page template pipeline, visual4 = annotated real example
-    const compareBlock = [visual3, visual4].filter(Boolean).join("\n");
-    if (compareBlock) {
-      mainBodyWithVisual = mainBodyWithVisual.replace(
-        /(<h2 [^>]*id="compare-honestly"[^>]*>[^<]*<\/h2>)/,
-        `$1${compareBlock}`
-      );
-    }
-    const howTo = {
-      "@type": "HowTo",
-      "name": p.title || p.id,
-      "description": introText || `Playbook bundling operator-attributed insights from ${opsForPlaybook.slice(0, 6).join(", ")}.`,
-      "url": `${SITE_URL}/play/${p.id}/`,
-      ...(steps.length ? { "step": steps } : {}),
-      "publisher": { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "founder": { "@id": PERSON_KESAVA_ID } },
-    };
-    const jsonLd = {
-      "@context": "https://schema.org",
-      "@graph": [
-        howTo,
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "abcodex", "item": SITE_URL + "/" },
-            { "@type": "ListItem", "position": 2, "name": "playbooks", "item": SITE_URL + "/playbooks/" },
-            { "@type": "ListItem", "position": 3, "name": p.title || p.id, "item": `${SITE_URL}/play/${p.id}/` },
-          ],
-        },
-        ...(cardsForPlaybook.length ? [{ "@type": "ItemList", "name": "Insights this playbook builds on", "itemListElement": cardsForPlaybook.map((c, i) => ({ "@type": "ListItem", "position": i + 1, "url": `${SITE_URL}/ins/${c.id}/`, "name": c.title || c.id })) }] : []),
-        {
-          "@type": "WebPage",
-          "@id": `${SITE_URL}/play/${p.id}/#webpage`,
-          "url": `${SITE_URL}/play/${p.id}/`,
-          "name": p.title || p.id,
-          "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".pb-step h3", ".pb-operator-quote p:first-child"] },
-          "isPartOf": { "@id": ORG_CODEX_ID },
-        },
-      ],
-    };
-    // Wide layout (sidebar TOC) is added as per-playbook extra CSS only when there are sections
-    const extraStyle = h2s.length >= 3
-      ? `@media(min-width:1160px){main.static{max-width:1100px}.pb-layout{display:grid;grid-template-columns:1fr 196px;gap:56px;align-items:start}.pb-toc-mobile{display:none}.pb-sidebar{display:block;position:sticky;top:72px;max-height:calc(100vh - 90px);overflow-y:auto}.pb-sidebar .pb-toc{margin:0;background:transparent;border:none;padding:0 0 0 14px;border-left:2px solid var(--line)}.pb-sidebar .pb-toc li::before{display:none}.pb-sidebar .pb-toc a{font-size:.82rem;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:182px}}`
-      : "";
-    await writeOne({
-      outPath: join(DOCS, "play", p.id, "index.html"),
-      title: p.title || p.id,
-      description: introText ? `${p.title || p.id}: ${introText.slice(0, 155)}` : `Playbook: ${p.title || p.id}. ${opsForPlaybook.slice(0, 4).join(", ")}.`,
-      canonical: `${SITE_URL}/play/${p.id}/`,
-      hashRoute: `#/play/${p.id}`,
-      jsonLd,
-      ogImage: socialOgUrl || `${SITE_URL}/og/play/${p.id}.svg`,
-      hasVisual: !!(visual1 || visual2),
-      extraStyle,
-      body: `${crumbs}<h1>${escapeHtml(p.title || p.id)}</h1>${introHtml}${insightChips}<div class="pb-layout"><div class="pb-article-col">${mobileTocHtml}<article>${mainBodyWithVisual}</article>${cta}</div>${sidebarTocHtml}</div>`,
+    const h2s = [...html.matchAll(/<h2 id="([^"]+)">((?:(?!<\/h2>)[\s\S])*)<\/h2>/g)].map(m => ({ id: m[1], name: m[2].replace(/<[^>]+>/g, "") }));
+    if (!steps.length) for (const h of h2s) if (!/^(references|sources|links|see also)$/i.test(h.name)) steps.push({ "@type": "HowToStep", "position": steps.length + 1, "name": h.name, "text": h.name, "url": `${SITE_URL}/play/${p.id}/#${h.id}` });
+    // the side list: sections, with the numbered steps under the section that holds them
+    const sideItems = [...html.matchAll(/<h2 id="([^"]+)">((?:(?!<\/h2>)[\s\S])*)<\/h2>|<h3 id="(step-(\d+))"><span class="n">\d+<\/span>((?:(?!<\/h3>)[\s\S])*)<\/h3>/g)]
+      .map(m => m[1] ? `<li><a href="#${m[1]}">${m[2].replace(/<[^>]+>/g, "")}</a></li>` : `<li><a href="#${m[3]}"><i>${+m[4]}</i>${m[5].replace(/<[^>]+>/g, "").split(". ")[0].replace(/\.$/, "")}</a></li>`);
+    const under = (p.pats.length || p.cons.length || p.cards.length)
+      ? `<h2 id="evidence">The evidence under this play</h2>${group("Where operators agree", p.pats.map(rowPat))}${group("Where they disagree", p.cons.map(rowCon))}${group("The cards, each with its source", p.cards.map(rowIns))}` : "";
+    if (under) sideItems.push(`<li><a href="#evidence">The evidence</a></li>`);
+    const side = sideItems.length >= 3 ? `<nav class="side" aria-label="In this playbook"><b>${p.steps.length ? "The steps" : "In this play"}</b><ol>${sideItems.join("")}</ol></nav>` : "";
+    const opNames = [...new Set(arr(p.fm.originating_operators).map(s => (opBySlug.get(opSlug(s)) || {}).name || s).concat(p.cards.map(c => c.operator).filter(Boolean)))];
+    await write(`play/${p.id}/index.html`, {
+      title: p.title, cur: "playbooks", visual: !!visualHtml,
+      description: introText ? `${p.title}: ${introText.slice(0, 155)}` : `Playbook: ${p.title}. ${opNames.slice(0, 4).join(", ")}.`,
+      canonical: `${SITE_URL}/play/${p.id}/`, ogImage: socialOgUrl || `${SITE_URL}/og/play/${p.id}.svg`,
+      jsonLd: { "@context": "https://schema.org", "@graph": [
+        { "@type": "HowTo", "name": p.title, "description": introText || `Playbook built on operator insights from ${opNames.slice(0, 6).join(", ")}.`, "url": `${SITE_URL}/play/${p.id}/`, ...(steps.length ? { "step": steps } : {}), "publisher": ORG },
+        crumbsLd(["playbooks", "/playbooks/"], [p.title, `/play/${p.id}/`]),
+        ...(p.cards.length ? [{ "@type": "ItemList", "name": "Insights this playbook builds on", "itemListElement": p.cards.map((c, i) => ({ "@type": "ListItem", "position": i + 1, "url": `${SITE_URL}/ins/${c.id}/`, "name": c.title || c.id })) }] : []),
+        { "@type": "WebPage", "@id": `${SITE_URL}/play/${p.id}/#webpage`, "url": `${SITE_URL}/play/${p.id}/`, "name": p.title, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", "article h3", ".q blockquote"] }, "isPartOf": { "@id": ORG_CODEX_ID } },
+      ] },
+      body: `${crumb(["Playbooks", "/playbooks/"], [p.problem])}${head({ h1: p.title, facts: [p.steps.length && plural(p.steps.length, "step"), `<a href="#evidence">${plural(p.cards.length, "card")}</a>`, p.opCount && plural(p.opCount, "operator")] })}${(() => { const k = html.indexOf("<h2 "); return k > 0 && side ? cols(side, html.slice(k) + under, "play", html.slice(0, k)) : cols(side, html + under, "play"); })()}`,
     });
-
-    // Emit a stripped-slug alias for stranger-cold-click. /play/competitive-analysis/
-    // would 404 because the canonical lives at /play/pb_competitive-analysis/. The
-    // alias is a same-origin HTML redirect with rel=canonical pointing at the real page
-    // so search engines treat it as a 301 equivalent.
-    if (p.id && p.id.startsWith("pb_")){
-      const aliasSlug = p.id.replace(/^pb_/, "");
-      const aliasPath = join(DOCS, "play", aliasSlug, "index.html");
+    if (p.id.startsWith("pb_")){
       const canonical = `${SITE_URL}/play/${p.id}/`;
-      const aliasHtml = `<!doctype html><html lang="en"><head>
-<meta charset="utf-8">
-<title>${escapeHtml(p.title || p.id)} · abcodex</title>
-<link rel="canonical" href="${canonical}">
-<meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0; url=${canonical}">
-<meta property="og:url" content="${canonical}">
-<style>body{font-family:system-ui,sans-serif;background:#f3f5ee;color:#0d1410;margin:0;padding:48px 24px;text-align:center}a{color:#1f9d55}</style>
-</head><body>
-<p>Redirecting to <a href="${canonical}">${escapeHtml(p.title || p.id)}</a>.</p>
-<script>location.replace(${JSON.stringify(canonical)});</script>
-</body></html>`;
-      await ensureDir(dirname(aliasPath));
-      await writeFile(aliasPath, aliasHtml);
-      count++;
+      await write(`play/${p.id.replace(/^pb_/, "")}/index.html`, redirect(p.title, canonical, `/play/${p.id}/`));
     }
   }
 
-  // === daily / release log ===
-  for (const d of (INDEX.daily || [])){
-    const filePath = join(LIB, d.path);
-    if (!existsSync(filePath)) continue;
-    const text = await readFile(filePath, "utf8");
-    const { body } = parseFrontmatter(text);
-    const cleaned = body.replace(/^#\s+[^\n]+\n+/, "");
-    const renderedBody = rewriteBodyLinks(mdToHtml(cleaned), INDEX);
-    const cta = `<div class="static-actions"><a class="primary" href="${SITE_URL}/#/today">Open the full release log →</a></div>`;
-    const crumbs = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · <a href="${SITE_URL}/today/">release log</a> · ${escapeHtml(d.date || "")}</div>`;
-    // Counts pill row matching the SPA's release-log style.
-    const ia = (d.insights_added || []).length;
-    const oa = (d.operators_added || []).length;
-    const pa = (d.patterns_added || []).length;
-    const pba = (d.playbooks_added || []).length;
-    const counts = [];
-    if (ia) counts.push(`+${ia} insight${ia===1?"":"s"}`);
-    if (oa) counts.push(`+${oa} operator${oa===1?"":"s"}`);
-    if (pa) counts.push(`+${pa} pattern${pa===1?"":"s"}`);
-    if (pba) counts.push(`+${pba} playbook${pba===1?"":"s"}`);
-    const meta = `<p class="static-meta">${escapeHtml(d.date)}${counts.length ? ` · ${counts.join(" · ")}` : ""}</p>`;
-    await writeOne({
-      outPath: join(DOCS, "today", d.date, "index.html"),
-      title: `${d.title || "release"} (${d.date})`,
-      description: d.summary || `Release notes for ${d.date}.`,
-      canonical: `${SITE_URL}/today/${d.date}/`,
-      hashRoute: `#/today#r-${d.date}`,
-      jsonLd: { "@context": "https://schema.org", "@type": "Article", "headline": d.title || `release ${d.date}`, "datePublished": d.date, "url": `${SITE_URL}/today/${d.date}/`, "publisher": { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "founder": { "@id": PERSON_KESAVA_ID } } },
-      body: `${crumbs}<h1>${escapeHtml(d.title || `release ${d.date}`)}</h1>${meta}<article>${renderedBody}</article>${cta}`,
+  // ── insight cards ──
+  for (const i of INDEX.insights){
+    if (!existsSync(join(LIB, i.path))) continue;
+    const b = await bodyOf(i);
+    const opName = i.operator || "unknown", slug = opSlug(opName), url = `${SITE_URL}/ins/${i.id}/`;
+    const html = b.html.replace(/(<h2 id="claim">Claim<\/h2>\s*)<p>/, '$1<p class="claim">');
+    const co = (i.co_operators || []).map(c => `<a href="/o/${opSlug(c)}/">${e(c)}</a>`).join(", ");
+    const src = i.source_url ? `<a href="${escapeAttr(i.source_url)}" rel="external nofollow noopener">${e(i.source_title || host(i.source_url))}</a>` : e(i.source_title || "");
+    const minutes = Math.max(1, Math.round(b.md.trim().split(/\s+/).length / 225));
+    const cite = `${opName}${(i.co_operators || []).length ? " with " + i.co_operators.join(", ") : ""}, "${i.source_title || i.title}," ${i.source_url || ""}, ${i.source_date || "n.d."}. ${url}`;
+    const sibs = [...(cardsForOperator.get(slug) || [])].sort((a, c) => (c.source_date || "").localeCompare(a.source_date || "") || a.id.localeCompare(c.id));
+    const at = sibs.findIndex(c => c.id === i.id), prev = sibs[at - 1], next = sibs[at + 1];
+    const related = arr(i.related).map(id => cardById.get(id)).filter(c => c && c.id !== i.id).slice(0, 6);
+    const connects = [group("Playbooks that use this card", (playbooksForCard.get(i.id) || []).map(p => playRec(p.id)).filter(Boolean).slice(0, 6).map(rowPlay)),
+      group("Patterns it belongs to", (patternsForCard.get(i.id) || []).slice(0, 6).map(rowPat)), group("Related cards", related.map(rowIns)),
+      group(`More from ${e(opName)}`, sibs.filter(c => c.id !== i.id && !related.includes(c)).slice(0, 6).map(rowIns))].join("");
+    const faq = [];
+    for (const sec of ["Mechanism", "Conditions", "Evidence", "Signals", "Counter-evidence"]){
+      const m = b.md.match(new RegExp(`(^|\\n)##\\s+${sec}\\s*\\n([\\s\\S]+?)(?=\\n##\\s+|$)`));
+      const answer = m ? strip(m[2].trim().replace(/^[-*]\s+/gm, "")).replace(/\s+/g, " ").slice(0, 1200) : "";
+      if (answer.length > 40) faq.push({ "@type": "Question", "name": sec, "acceptedAnswer": { "@type": "Answer", "text": answer } });
+    }
+    await write(`ins/${i.id}/index.html`, {
+      title: i.title || i.id, cur: "operators",
+      description: `${opName}: "${i.title}" (${i.source_type || "source"}, ${i.source_date || "undated"}).`,
+      canonical: url, ogImage: `${SITE_URL}/og/ins/${i.id}.svg`,
+      jsonLd: { "@context": "https://schema.org", "@graph": [
+        { "@type": "Article", "@id": `${url}#article`, "headline": i.title || i.id, "datePublished": i.source_date || undefined, "dateModified": i.captured_date || i.source_date || undefined,
+          "author": [{ "@type": "Person", "@id": `${SITE_URL}/o/${slug}/#person`, "name": opName, "url": `${SITE_URL}/o/${slug}/`, ...(i.operator_role ? { "jobTitle": i.operator_role } : {}) },
+            ...(i.co_operators || []).map(c => ({ "@type": "Person", "@id": `${SITE_URL}/o/${opSlug(c)}/#person`, "name": c, "url": `${SITE_URL}/o/${opSlug(c)}/` }))],
+          ...(i.source_url ? { "isBasedOn": { "@type": "CreativeWork", "url": i.source_url, ...(i.source_title ? { "name": i.source_title } : {}), ...(i.source_type ? { "encodingFormat": i.source_type } : {}), ...(i.source_date ? { "datePublished": i.source_date } : {}) } } : {}),
+          "publisher": { "@id": ORG_CODEX_ID }, "url": url, "mainEntityOfPage": url, "keywords": (i.domain || []).join(", "), "license": "https://opensource.org/licenses/MIT",
+          "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".claim"] }, ...(i.tier ? { "additionalType": `${SITE_URL}/tier/${i.tier}` } : {}) },
+        ORG_FULL, crumbsLd(["operators", "/operators/"], [opName, `/o/${slug}/`], [i.title || i.id, `/ins/${i.id}/`]),
+        ...(faq.length ? [{ "@type": "FAQPage", "mainEntity": faq }] : []),
+      ] },
+      body: `${crumb(["Operators", "/operators/"], [opName, `/o/${slug}/`])}${head({ h1: i.title || i.id,
+        by: `<a href="/o/${slug}/">${e(opName)}</a>${co ? ` with ${co}` : ""}${i.operator_role ? `, ${e(i.operator_role)}` : ""}`,
+        facts: [`${minutes} min read`],
+        keys: `${KEYS}<button type="button" data-do="cite" data-cite="${e(cite)}" title="Copy a citation (c)">Copy citation</button><button type="button" data-do="md" data-md="/insight-library/${e(i.path)}" title="Copy this card as markdown (m)">Copy markdown</button>${i.source_url ? `<a href="${escapeAttr(i.source_url)}" rel="external nofollow noopener">Original source</a>` : ""}<a href="https://raw.githubusercontent.com/k3sava/abcodex/main/insight-library/${e(i.path)}" rel="noopener">Raw file</a>` })}${cols(
+        dl([["Source", src], ["Published", `${e(dateLong(i.source_date))}${i.source_type ? `, ${e(i.source_type)}` : ""}`], ["Tier", e(i.tier || "C")], ["Domains", domainLinks(i.domain)], ["Lifecycle", e(arr(i.lifecycle).join(", "))]]),
+        `${html}${connects ? `<h2 id="connects">Where this connects</h2>${connects}` : ""}${prev || next ? `<nav class="pn" aria-label="More from ${e(opName)}">${prev ? `<a rel="prev" href="/ins/${prev.id}/"><small>Newer from ${e(opName)} (k)</small>${e(prev.title)}</a>` : ""}${next ? `<a rel="next" href="/ins/${next.id}/"><small>Older from ${e(opName)} (j)</small>${e(next.title)}</a>` : ""}</nav>` : ""}`, "card")}`,
     });
   }
 
-  // === list pages — operators, patterns, playbooks, today ===
-  // These are crawler entry points. The SPA already handles them, but a static
-  // version with full link lists makes the corpus walkable without JS.
-  const listShell = (path, title, description, body) => writeOne({
-    outPath: join(DOCS, path, "index.html"),
-    title, description,
-    canonical: `${SITE_URL}/${path}/`,
-    hashRoute: path === "" ? "" : `#/${path === "today" ? "today" : path}`,
-    jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": `${SITE_URL}/${path}/`, "publisher": { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "founder": { "@id": PERSON_KESAVA_ID } } },
-    body,
-  });
+  // ── operators ──
+  for (const op of INDEX.operators){
+    if (!existsSync(join(LIB, op.path))) continue;
+    const b = await bodyOf(op), name = op.name || op.slug, url = `${SITE_URL}/o/${op.slug}/`;
+    const cards = [...(cardsForOperator.get(op.slug) || [])].sort((a, c) => (a.tier || "C").localeCompare(c.tier || "C") || (c.source_date || "").localeCompare(a.source_date || ""));
+    const ext = op.external && typeof op.external === "object" ? Object.entries(op.external).filter(([, v]) => typeof v === "string" && /^https?:\/\//.test(v)) : [];
+    const doms = [...new Set(cards.flatMap(c => c.domain || []))].slice(0, 8);
+    const sorter = cards.length > 2 ? `<div class="flt"><div class="sel" role="group" aria-label="Sort insights" data-sorts="#opc"><button type="button" data-by="tier" aria-pressed="true">Tier</button><button type="button" data-by="date" data-desc aria-pressed="false">Newest</button><button type="button" data-by="title" aria-pressed="false">A to Z</button></div></div>` : "";
+    await write(`o/${op.slug}/index.html`, {
+      title: name, cur: "operators", description: `${name} on abcodex. Operator profile, insights, primary sources.`, canonical: url, ogImage: `${SITE_URL}/og/o/${op.slug}.svg`,
+      jsonLd: { "@context": "https://schema.org", "@graph": [
+        { "@type": "Person", "@id": `${url}#person`, "name": name, "url": url, ...(arr(op.roles).length ? { "description": arr(op.roles).join("; ") } : {}), ...(ext.length ? { "sameAs": ext.map(x => x[1]) } : {}), "mainEntityOfPage": url },
+        crumbsLd(["operators", "/operators/"], [name, `/o/${op.slug}/`]) ] },
+      body: `${crumb(["Operators", "/operators/"])}${head({ h1: name, lead: e(arr(op.roles).join("; ")), facts: [plural(cards.length, "insight")] })}${cols(
+        dl([["Elsewhere", ext.map(([k, v]) => `<a href="${escapeAttr(v)}" rel="external nofollow noopener">${e(k)}</a>`).join(", ")], ["Domains", domainLinks(doms)], ["First captured", e(dateLong(op.captured_first))]]),
+        `${cards.length ? b.html.replace(/<h2[^>]*>(?:Cards|Insights)<\/h2>(?:(?!<h2)[\s\S])*/, "") : b.html}${cards.length ? `<h2 id="insights">${plural(cards.length, "insight")}</h2>${sorter}<ul class="rows" id="opc">${cards.map(c => rowIns({ ...c, operator: "" })).join("")}</ul>` : ""}${group("Patterns this operator is part of", (patternsForOperator.get(op.slug) || []).slice(0, 12).map(rowPat))}${group("Playbooks that use their cards", (playbooksForOperator.get(op.slug) || []).map(p => playRec(p.id)).filter(Boolean).slice(0, 12).map(rowPlay))}`, "sm")}`,
+    });
+  }
 
-  // Operators index. JTBD H1, domain-counts row, then A–Z sections.
+  // ── patterns ──
+  for (const p of INDEX.patterns){
+    if (!p.id || !existsSync(join(LIB, p.path))) continue;
+    const b = await bodyOf(p), url = `${SITE_URL}/pat/${p.id}/`;
+    const cards = (p.uses_cards || []).map(id => cardById.get(id)).filter(Boolean);
+    const ops = [...new Set(cards.flatMap(opsOf))].map(s => opBySlug.get(s)).filter(Boolean).slice(0, 12);
+    const pbs = [...new Set([...(playbooksForPattern.get(p.id) || []), ...cards.flatMap(c => (playbooksForCard.get(c.id) || []).map(x => playRec(x.id)).filter(Boolean))])].slice(0, 6);
+    await write(`pat/${p.id}/index.html`, {
+      title: p.title || p.id, cur: "patterns", description: `Synthesis pattern: ${p.title || p.id}. Where ${cards.length} operators converge on the same idea from different angles.`, canonical: url, ogImage: `${SITE_URL}/og/pat/${p.id}.svg`,
+      jsonLd: { "@context": "https://schema.org", "@graph": [
+        { "@type": "Article", "headline": p.title || p.id, "url": url, "mainEntityOfPage": url, ...(p.captured_date ? { "datePublished": p.captured_date } : {}), ...(p.last_updated ? { "dateModified": p.last_updated } : {}), "keywords": (p.domains || []).join(", "), "license": "https://opensource.org/licenses/MIT", "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", "article p:first-of-type"] }, "publisher": ORG },
+        crumbsLd(["patterns", "/patterns/"], [p.title || p.id, `/pat/${p.id}/`]),
+        ...(cards.length ? [{ "@type": "ItemList", "name": `Cards in pattern: ${p.title || p.id}`, "numberOfItems": cards.length, "itemListElement": cards.map((c, i) => ({ "@type": "ListItem", "position": i + 1, "url": `${SITE_URL}/ins/${c.id}/`, "name": c.title || c.id })) }] : []) ] },
+      body: `${crumb(["Patterns", "/patterns/"])}${head({ h1: p.title || p.id, facts: [p.convergence_count && `${plural(p.convergence_count, "operator")} agree`, plural(cards.length, "card")] })}${cols(
+        dl([["Tier", e(p.tier || "")], ["Domains", domainLinks(p.domains)], ["Captured", p.captured_date && e(dateLong(p.captured_date))], ["Updated", p.last_updated && e(dateLong(p.last_updated))]]),
+        `${b.html}<h2 id="inside">Inside this pattern</h2>${group("Playbooks that stand on it", pbs.map(rowPlay))}${group("The cards", cards.map(rowIns))}${group("The operators", ops.map(rowOp))}`, "sm")}`,
+    });
+  }
+
+  // ── contradictions ──
+  for (const c of (INDEX.contradictions || [])){
+    if (!c.id || !existsSync(join(LIB, c.path))) continue;
+    const b = await bodyOf(c), url = `${SITE_URL}/con/${c.id}/`;
+    const ids = new Set([...arr(c.uses_cards), ...arr(c.side_a_cards), ...arr(c.side_b_cards), ...[...b.md.matchAll(/`(ins_[^`]+)`/g)].map(m => m[1])]);
+    const cards = [...ids].map(id => cardById.get(id)).filter(Boolean);
+    const pbs = plays.filter(p => p.cons.some(x => x.id === c.id));
+    await write(`con/${c.id}/index.html`, {
+      title: c.title || c.id, cur: "patterns", description: `Contradiction: ${c.title || c.id}. Where operators disagree on the same question.`, canonical: url,
+      jsonLd: { "@context": "https://schema.org", "@graph": [
+        { "@type": "Article", "headline": c.title || c.id, "url": url, "mainEntityOfPage": url, ...(c.captured_date ? { "datePublished": c.captured_date } : {}), "license": "https://opensource.org/licenses/MIT", "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", "article p:first-of-type"] }, "publisher": ORG },
+        crumbsLd(["patterns", "/patterns/"], [c.title || c.id, `/con/${c.id}/`]) ] },
+      body: `${crumb(["Patterns", "/patterns/"], ["Where operators disagree", "/patterns/#contradictions"])}${head({ h1: c.title || c.id, facts: ["Both sides, and the conditions that decide", cards.length && plural(cards.length, "card")] })}${cols(
+        dl([["Captured", c.captured_date && e(dateLong(c.captured_date))], ["Domains", domainLinks(c.domains)]]),
+        `${b.html}${cards.length || pbs.length ? `<h2 id="inside">Where the disagreement lives</h2>${group("Playbooks that weigh it", pbs.map(rowPlay))}${group("Cards on both sides", cards.map(rowIns))}` : ""}`, "sm")}`,
+    });
+  }
+
+  // ── days ──
+  const counts = d => [["insights_added", "card"], ["operators_added", "operator"], ["patterns_added", "pattern"], ["playbooks_added", "playbook"]].map(([k, w]) => (d[k] || []).length ? `${plural(d[k].length, w)} added` : "").filter(Boolean);
+  const dayText = async d => {
+    const b = await bodyOf(d), cards = (d.insights_added || []).map(id => cardById.get(id)).filter(Boolean);
+    return `${d.summary ? `<p>${e(d.summary)}</p>` : ""}${b.html}${group("Cards added", cards.map(rowIns))}${group("Sources read", arr(d.sources).filter(s => /^https?:/.test(s)).map(s => `<li><a href="${escapeAttr(s)}" rel="external nofollow noopener">${e(host(s))}</a><span>${e(s.replace(/^https?:\/\/[^/]+/, "").slice(0, 60))}</span></li>`))}`;
+  };
+  const daySide = d => dl([["Date", e(dateLong(d.date))], ["Added", counts(d).map(c => c.replace(" added", "")).join("<br>")], ["Feed", `<a href="/rss.xml">RSS</a>`]]);
+  for (const [k, d] of daily.entries()){
+    if (!existsSync(join(LIB, d.path))) continue;
+    const newer = daily[k - 1], older = daily[k + 1];
+    await write(`today/${d.date}/index.html`, {
+      title: `${d.title || "release"} (${d.date})`, cur: "today", description: d.summary || `Release notes for ${d.date}.`, canonical: `${SITE_URL}/today/${d.date}/`,
+      jsonLd: { "@context": "https://schema.org", "@type": "Article", "headline": d.title || `release ${d.date}`, "datePublished": d.date, "url": `${SITE_URL}/today/${d.date}/`, "publisher": ORG },
+      body: `${crumb(["Today", "/today/"])}${head({ h1: d.title || `Release ${d.date}`, facts: [e(dateLong(d.date))] })}${cols(daySide(d), `${await dayText(d)}<nav class="pn" aria-label="Other days">${newer ? `<a rel="prev" href="/today/${newer.date}/"><small>${e(dateLong(newer.date))} (k)</small>${e(newer.title || "release")}</a>` : ""}${older ? `<a rel="next" href="/today/${older.date}/"><small>${e(dateLong(older.date))} (j)</small>${e(older.title || "release")}</a>` : ""}</nav>`, "sm")}`,
+    });
+  }
+
+  // ── list pages ──
+  const list = (path, { title, h1, lead, description, body, facts = [], cls = "sm", side = "" }) => write(`${path}/index.html`, {
+    title, cur: path, description, canonical: `${SITE_URL}/${path}/`,
+    jsonLd: { "@context": "https://schema.org", "@graph": [{ "@type": "CollectionPage", "name": title, "url": `${SITE_URL}/${path}/`, "publisher": ORG }, crumbsLd([path, `/${path}/`])] },
+    body: `${head({ h1, lead, facts, keys: "" })}${body}`,
+  });
+  await list("playbooks", { title: "Run the play the operators ran · playbooks", h1: "Run the play the operators ran", lead: `${plays.length} playbooks, sorted by the job you have. Each one is a set of steps, and under each step the operators and sources it stands on.`,
+    description: `${plays.length} methodology playbooks in abcodex, grouped by the job to be done. Each carries named operators, step-by-step workflow, and HowTo schema.`, body: toc.replace('class="toc"', 'class="toc" style="border-top:0"') + `<div style="height:var(--s8)"></div>` });
+  {
+    const pats = [...INDEX.patterns].filter(p => p.id).sort((a, b) => (b.convergence_count || 0) - (a.convergence_count || 0) || (a.title || a.id).localeCompare(b.title || b.id));
+    const byDom = new Map(); for (const p of pats) push(byDom, (p.domains && p.domains[0]) || "other", p);
+    const groups = [...byDom.entries()].sort((a, b) => b[1].length - a[1].length);
+    await list("patterns", { title: "See where operators converge on the same answer · patterns", h1: "See where operators agree, and where they do not",
+      lead: `${pats.length} patterns, each one an idea that three or more operators reached from different directions. And <a href="#contradictions">${C.cons} disagreements</a>, with both sides and the conditions that decide.`,
+      description: `${pats.length} cross-operator convergences in abcodex. Each pattern names the operators, the cards, and the implication.`,
+      body: cols(`<nav class="side" aria-label="On this page"><b>On this page</b><ol>${groups.map(([d]) => `<li><a href="#d-${e(d)}">${e(d)}</a></li>`).join("")}<li><a href="#contradictions">Where operators disagree</a></li></ol></nav>`,
+        `${groups.map(([d, items]) => `<h2 id="d-${e(d)}">${e(d)}</h2>${rows(items.map(rowPat))}`).join("")}<h2 id="contradictions">Where operators disagree</h2>${rows((INDEX.contradictions || []).filter(c => c.id).map(rowCon))}`, "sm") });
+  }
   {
     const ops = [...INDEX.operators].sort((a, b) => (a.name || a.slug).localeCompare(b.name || b.slug));
-    const groups = new Map();
-    for (const o of ops){
-      const letter = (o.name || o.slug || "").charAt(0).toUpperCase() || "·";
-      const key = /[A-Z]/.test(letter) ? letter : "#";
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(o);
-    }
-    // Attach card count next to each operator so the index reads as a leaderboard,
-    // not an alphabetical wall.
-    const sectionEls = [...groups.entries()].sort(([a],[b]) => a.localeCompare(b)).map(([letter, list]) => `
-      <section><h2>${letter}</h2><ul class="static-op-index">${list.map(o => {
-        const ct = (cardsForOperator.get(o.slug) || []).length;
-        return `<li><a href="${SITE_URL}/o/${o.slug}/">${escapeHtml(o.name || o.slug)}</a>${ct ? `<span class="static-op-count">${ct}</span>` : ""}</li>`;
-      }).join("")}</ul></section>
-    `).join("");
-    const body = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · operators</div>
-      <p class="static-eyebrow">operators</p>
-      <h1>Learn from the people who shipped it</h1>
-      <p class="static-lede">${INDEX.operators.length} named operators across product, PMM, GTM, AI-native, design, engineering, leadership, sales, growth, research, and founder craft. Every claim traces back to one person and one source.</p>
-      ${sectionEls}`;
-    await listShell("operators", "Learn from the people who shipped it · operators", `Index of ${INDEX.operators.length} operator profiles in abcodex. Primary-source, named-author insights across product, PMM, GTM, AI-native, design, engineering, leadership, sales, growth, research, and founder craft.`, body);
+    await list("operators", { title: "Learn from the people who shipped it · operators", h1: "Learn from the people who shipped it",
+      lead: `${n(ops.length)} named operators. Every claim in the codex traces back to one of them and to one source.`,
+      description: `Index of ${ops.length} operator profiles in abcodex. Primary-source, named-author insights across product, PMM, GTM, AI-native, design, engineering, leadership, sales, growth, research, and founder craft.`,
+      body: `<div class="flt"><input id="of" type="search" placeholder="Filter by name" aria-label="Filter operators by name" autocomplete="off"><div class="sel" role="group" aria-label="Sort operators" data-sorts="#ops"><button type="button" data-by="name" aria-pressed="true">A to Z</button><button type="button" data-by="cards" data-desc aria-pressed="false">Most cards</button></div><span class="m" id="ofn" role="status">${ops.length} shown</span></div>
+<ul class="az" id="ops">${ops.map(o => { const ct = (cardsForOperator.get(o.slug) || []).length; return `<li data-name="${e((o.name || o.slug).toLowerCase())}" data-cards="${ct}"><a href="/o/${o.slug}/">${e(o.name || o.slug)}</a><span>${ct || ""}</span></li>`; }).join("")}</ul><div style="height:var(--s8)"></div>` });
+  }
+  if (daily.length){
+    const weekKey = iso => { const d = new Date(iso + "T00:00:00Z"); if (isNaN(d)) return "undated"; return new Date(d.getTime() - ((d.getUTCDay() || 7) - 1) * 86400000).toISOString().slice(0, 10); };
+    const byWeek = new Map(); for (const d of daily.slice(1)) push(byWeek, weekKey(d.date), d);
+    const t = daily[0];
+    await list("today", { title: "See what changed in the codex this week · release log", h1: t.title || "What landed today", facts: [e(dateLong(t.date))],
+      description: `${daily.length} releases in abcodex, newest first. Daily ingests, prompted batches, depth passes. RSS feed available.`,
+      body: cols(daySide(t), `${await dayText(t)}<h2 id="earlier">Earlier</h2>${[...byWeek.entries()].map(([wk, items]) => `<h4>Week of ${e(dateLong(wk))}</h4>${rows(items.map(rowDay))}`).join("")}<p class="m" style="margin-top:var(--s5)">That is every day since ${e(dateLong(daily[daily.length - 1].date))}.</p>`, "sm") });
   }
 
-  // Patterns index. JTBD H1, grouped by primary domain.
-  {
-    const list = [...INDEX.patterns].sort((a, b) => (b.convergence_count || 0) - (a.convergence_count || 0) || (a.title || a.id).localeCompare(b.title || b.id));
-    // Group by primary domain (first listed). Within group, keep convergence_count order.
-    const byDomain = new Map();
-    for (const p of list){
-      const dom = (p.domains && p.domains[0]) || "other";
-      if (!byDomain.has(dom)) byDomain.set(dom, []);
-      byDomain.get(dom).push(p);
-    }
-    const ordered = [...byDomain.entries()].sort((a,b) => b[1].length - a[1].length);
-    const groupEls = ordered.map(([dom, items]) => `
-      <section><h2>${escapeHtml(dom)} · ${items.length}</h2>
-        <ul class="static-pat-list">${items.map(p => `<li><a href="${SITE_URL}/pat/${p.id}/">${escapeHtml(p.title || p.id)}</a>${p.convergence_count ? ` <span class="static-pat-count">${p.convergence_count} ops</span>` : ""}</li>`).join("")}</ul>
-      </section>`).join("");
-    const body = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · patterns</div>
-      <p class="static-eyebrow">patterns</p>
-      <h1>See where operators converge on the same answer</h1>
-      <p class="static-lede">${list.length} cross-operator convergences. When three or more people arrive at the same idea independently, from different angles, it's probably not just a hot take. Each pattern names the operators, the cards, and the implication.</p>
-      ${groupEls}`;
-    await listShell("patterns", "See where operators converge on the same answer · patterns", `${list.length} cross-operator convergences in abcodex. Each pattern names the operators, the cards, and the implication.`, body);
-  }
-
-  // Playbooks index. JTBD H1, taxonomy buckets, one-line "what this gets you" per playbook.
-  if (INDEX.playbooks && INDEX.playbooks.length){
-    const list = [...INDEX.playbooks].filter(p => p.id);
-    // Group by primary domain. "other" catches multi-domain or domain-less.
-    const byDomain = new Map();
-    for (const p of list){
-      const dom = Array.isArray(p.domain) ? (p.domain[0] || "other") : (p.domain || "other");
-      if (!byDomain.has(dom)) byDomain.set(dom, []);
-      byDomain.get(dom).push(p);
-    }
-    const ordered = [...byDomain.entries()].sort((a,b) => b[1].length - a[1].length);
-    const groupEls = ordered.map(([dom, items]) => {
-      const tiles = items.sort((a,b) => (a.title || a.id).localeCompare(b.title || b.id)).map(p => {
-        const ops = (p.originating_operators || []).slice(0, 3).join(", ");
-        const cardCount = (p.uses_cards || []).length;
-        const meta = [];
-        if (ops) meta.push(escapeHtml(ops));
-        if (cardCount) meta.push(`${cardCount} card${cardCount===1?"":"s"}`);
-        return `<a class="static-card" href="${SITE_URL}/play/${p.id}/"><div class="tier">Playbook${meta.length ? " · " + meta.join(" · ") : ""}</div><div class="static-card-title">${escapeHtml(p.title || p.id)}</div></a>`;
-      }).join("");
-      return `<section><h2>${escapeHtml(dom)} · ${items.length}</h2><div class="static-cards-grid">${tiles}</div></section>`;
-    }).join("");
-    const body = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · playbooks</div>
-      <p class="static-eyebrow">playbooks</p>
-      <h1>Run the play the operators ran</h1>
-      <p class="static-lede">${list.length} methodology playbooks distilled across the corpus. Each one ties named operators to a step-by-step workflow you can run on Monday. HowTo schema attached.</p>
-      ${groupEls}`;
-    await listShell("playbooks", "Run the play the operators ran · playbooks", `${list.length} methodology playbooks in abcodex, grouped by domain. Each carries named operators, step-by-step workflow, and HowTo schema.`, body);
-  }
-
-  // Release log index. JTBD H1, weekly grouping.
-  if (INDEX.daily && INDEX.daily.length){
-    const list = [...INDEX.daily].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    // Group by ISO week (Mon-based). Each release is YYYY-MM-DD.
-    const weekKey = (iso) => {
-      if (!iso) return "·";
-      const d = new Date(iso + "T00:00:00Z");
-      // Find the Monday of this ISO week.
-      const day = d.getUTCDay() || 7;
-      const monday = new Date(d.getTime() - (day - 1) * 86400000);
-      return monday.toISOString().slice(0, 10);
-    };
-    const groups = new Map();
-    for (const d of list){
-      const k = weekKey(d.date);
-      if (!groups.has(k)) groups.set(k, []);
-      groups.get(k).push(d);
-    }
-    const ordered = [...groups.entries()].sort(([a],[b]) => b.localeCompare(a));
-    const itemHtml = (d) => {
-      const ia = (d.insights_added||[]).length;
-      const oa = (d.operators_added||[]).length;
-      const pa = (d.patterns_added||[]).length;
-      const pba = (d.playbooks_added||[]).length;
-      const counts = [];
-      if (ia) counts.push(`+${ia} insight${ia===1?"":"s"}`);
-      if (oa) counts.push(`+${oa} operator${oa===1?"":"s"}`);
-      if (pa) counts.push(`+${pa} pattern${pa===1?"":"s"}`);
-      if (pba) counts.push(`+${pba} playbook${pba===1?"":"s"}`);
-      return `<li><a href="${SITE_URL}/today/${d.date}/"><span class="static-rel-date">${escapeHtml(d.date)}</span><span class="static-rel-title">${escapeHtml(d.title || "release")}</span></a>${counts.length ? `<span class="static-rel-counts">${counts.join(" · ")}</span>` : ""}</li>`;
-    };
-    const sectionEls = ordered.map(([wk, items]) => `
-      <section><h2>Week of ${wk}</h2><ul class="static-rel-list">${items.map(itemHtml).join("")}</ul></section>
-    `).join("");
-    const oldestDate = list[list.length-1]?.date || "";
-    const body = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · release log</div>
-      <p class="static-eyebrow">release log</p>
-      <h1>See what changed in the codex this week</h1>
-      <p class="static-lede">${list.length} releases since ${oldestDate}. Daily ingests, prompted batches, depth passes. Subscribe via <a href="${SITE_URL}/rss.xml">RSS</a>.</p>
-      ${sectionEls}`;
-    await listShell("today", "See what changed in the codex this week · release log", `${list.length} releases in abcodex, grouped by week. Daily ingests, prompted batches, depth passes. RSS feed available.`, body);
-  }
-
-  // === static /about/ — crawler-visible mirror of the SPA about route ===
-  // The SPA already serves /#/about but agents that don't execute JS see an
-  // empty body. Static page carries the full prose plus stats baked in at
-  // build time.
-  {
-    const STATS = {
-      cards: INDEX.insights.length,
-      operators: INDEX.operators.length,
-      patterns: INDEX.patterns.length,
-      contradictions: (INDEX.contradictions || []).length,
-      playbooks: (INDEX.playbooks || []).length,
-      tierA: INDEX.insights.filter(c => c.tier === "A").length,
-      domains: new Set(INDEX.insights.flatMap(c => c.domain || [])).size,
-    };
-    const aboutBody = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · about</div>
-      <p class="static-eyebrow">about</p>
-      <h1>About a builder's codex</h1>
-      <p class="static-lede">A library of usable insights from people who shipped something. Every idea attached to the person who said it, the place they said it, and the date.</p>
-
-      <h2>What this is, in one paragraph</h2>
-      <p>You are learning a craft. Product marketing. Growth. Design. Building with AI. The smart move is to read what people who have done it think. The problem is the good thinking is scattered across podcasts, posts, talks, books, and threads. By the time you find a useful idea, you have forgotten where it came from, who said it, and whether it was even theirs. So you cannot go back to verify it. You cannot cite it cleanly. You cannot tell when an idea has been re-said by ten different people (a real signal) versus invented by one (a hot take).</p>
-      <p>This codex fixes that. Every insight is one idea from one named person, with a primary source URL and a date. We add three things the source usually skips. Why it works (mechanism). When it applies (conditions). When it fails (counter-evidence). So you can use it, not just read it.</p>
-
-      <h2>How to read an insight</h2>
-      <p>Every insight has the same shape. <strong>Claim</strong> states the idea in one sentence. <strong>Mechanism</strong> explains why it works. The underlying causal model. <strong>Conditions</strong> says when it applies and when it doesn't. <strong>Evidence</strong> is the operator's quote or example, with the source. <strong>Signals</strong> are the things you'd see in your own work if it's working. <strong>Counter-evidence</strong> is where it fails or who disagrees. <strong>Cross-references</strong> link to related insights.</p>
-      <p>If you only have a minute, read the Claim and skip the rest. If you're considering acting on the idea, read Conditions. If you want to know whether to trust it, read Evidence and Counter-evidence.</p>
-
-      <h2>What you can do here</h2>
-      <ul>
-        <li><strong>Search</strong>. From the interactive view, hit ⌘K or / from anywhere. Type a phrase, an operator's name, or a domain.</li>
-        <li><strong>Find convergence</strong>. The <a href="${SITE_URL}/patterns/">patterns</a> page surfaces ideas where three or more operators independently agree.</li>
-        <li><strong>Run the play</strong>. The <a href="${SITE_URL}/playbooks/">playbooks</a> page distills methodology you can run on Monday. HowTo schema attached.</li>
-        <li><strong>Cite it</strong>. Every insight has copy-citation, copy-as-markdown, and the original source link.</li>
-      </ul>
-
-      <h2>The corpus right now</h2>
-      <ul>
-        <li><strong>${STATS.cards}</strong> insights across <strong>${STATS.domains}</strong> domains</li>
-        <li><strong>${STATS.operators}</strong> operator profiles</li>
-        <li><strong>${STATS.patterns}</strong> synthesis patterns (three or more operator convergences)</li>
-        <li><strong>${STATS.contradictions}</strong> documented contradictions (where operators disagree)</li>
-        <li><strong>${STATS.playbooks}</strong> methodology playbooks</li>
-        <li><strong>${STATS.tierA}</strong> Tier A claims (the highest-confidence, best-attributed)</li>
-      </ul>
-
-      <h2>The discipline</h2>
-      <p>Every claim traces to its primary source. Nothing is paraphrased without attribution. Nothing is invented. If we are not sure of a date, we say "unknown" rather than guess. Where operators disagree, we document the disagreement as a contradiction. Where multiple operators converge, we document the convergence as a synthesis pattern. The codex is opinionated about epistemics so you don't have to be.</p>
-
-      <h2>For agents and other tools</h2>
-      <p>The corpus is built to be readable by AI search engines and other automated tools. <a href="${SITE_URL}/insight-library/INDEX.json">INDEX.json</a> is the canonical machine-readable index. Every record carries id, path, operator, source_url, source_date, domain, lifecycle, and tier. <a href="${SITE_URL}/llms.txt">llms.txt</a> documents the structure. <a href="${SITE_URL}/.well-known/agent-permissions.json">agent-permissions.json</a> declares the licensing terms (MIT, attribution required).</p>
-      <p>Every insight has a static URL at <code>abcodex.iamkesava.com/ins/&lt;id&gt;/</code> with full content plus Schema.org structured data, so crawlers and AI search agents can read the page without executing JavaScript.</p>
-
-      <h2>License</h2>
-      <p>Source on <a href="https://github.com/k3sava/abcodex" rel="noopener">GitHub</a>. Released MIT. Raw sources retain their original copyright. The codex archives short excerpts under fair use, always with attribution and a link to the canonical source.</p>
-
-      <div class="static-actions"><a class="primary" href="${SITE_URL}/#/about">Open the interactive view →</a><a href="${SITE_URL}/operators/">Browse operators →</a><a href="${SITE_URL}/playbooks/">Browse playbooks →</a></div>`;
-    await writeOne({
-      outPath: join(DOCS, "about", "index.html"),
-      title: "About a builder's codex",
-      description: "About a builder's codex. A primary-source library of operator insights. Atomic claims, named operators, verifiable sources. MIT-licensed, AI-readable.",
-      canonical: `${SITE_URL}/about/`,
-      hashRoute: `#/about`,
-      jsonLd: {
-        "@context": "https://schema.org",
-        "@graph": [
-          { "@type": "AboutPage", "name": "About a builder's codex", "url": `${SITE_URL}/about/`, "publisher": { "@id": ORG_CODEX_ID }, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".static-lede"] } },
-          { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "logo": { "@type": "ImageObject", "url": `${SITE_URL}/og.png` }, "founder": { "@id": PERSON_KESAVA_ID } },
-          { "@type": "BreadcrumbList", "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "abcodex", "item": SITE_URL + "/" },
-            { "@type": "ListItem", "position": 2, "name": "about", "item": `${SITE_URL}/about/` },
-          ] },
-        ],
-      },
-      ogImage: `${SITE_URL}/og.png`,
-      body: aboutBody,
+  // ── domains ──
+  const domains = [...new Set(INDEX.insights.flatMap(i => i.domain || []))].sort();
+  for (const dom of domains){
+    const cards = INDEX.insights.filter(i => (i.domain || []).includes(dom));
+    const ops = new Set(cards.map(c => c.operator).filter(Boolean));
+    const pats = INDEX.patterns.filter(p => p.id && (p.domains || []).includes(dom));
+    const adj = new Map(); for (const c of cards) for (const od of (c.domain || [])) if (od !== dom) adj.set(od, (adj.get(od) || 0) + 1);
+    const adjacent = [...adj.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
+    const tierA = cards.filter(c => c.tier === "A");
+    const rest = [...cards].sort((a, b) => (b.source_date || "").localeCompare(a.source_date || "")).slice(0, 60);
+    const lede = DOMAIN_LEDES[dom] || `Operator insights tagged ${dom}, from ${ops.size} named operators with primary sources.`;
+    await write(`d/${dom}/index.html`, {
+      title: dom, cur: "", description: `${cards.length} insights from ${ops.size} operators in the ${dom} domain. Tier-A claims, synthesis patterns, adjacent domains.`,
+      canonical: `${SITE_URL}/d/${dom}/`, ogImage: `${SITE_URL}/og/d/${dom}.svg`,
+      jsonLd: { "@context": "https://schema.org", "@graph": [
+        { "@type": "DefinedTerm", "name": dom, "inDefinedTermSet": `${SITE_URL}/`, "description": `Domain in abcodex. ${cards.length} insights from ${ops.size} operators.`, "url": `${SITE_URL}/d/${dom}/` },
+        { "@type": "CollectionPage", "name": `${dom} · abcodex`, "url": `${SITE_URL}/d/${dom}/`, "about": { "@type": "DefinedTerm", "name": dom }, "publisher": ORG,
+          "hasPart": cards.slice(0, 30).map(c => ({ "@type": "Article", "url": `${SITE_URL}/ins/${c.id}/`, "name": c.title || c.id, "author": { "@type": "Person", "name": c.operator || "unknown" } })) },
+        crumbsLd(["search", "/search/"], [dom, `/d/${dom}/`]) ] },
+      body: `${crumb(["Search", "/search/"], ["Domain"])}${head({ h1: DOMAIN_TITLES[dom] || dom, lead: e(lede), facts: [plural(cards.length, "card"), plural(ops.size, "operator"), `${n(tierA.length)} tier A`, plural(pats.length, "pattern")], keys: "" })}${cols(
+        adjacent.length ? dl([["Domain", e(dom)], ["Next to it", adjacent.map(([od, ct]) => `<a href="/d/${od}/">${e(od)}</a> ${ct}`).join("<br>")]]) : "",
+        `${tierA.length ? `<h2 id="strongest">Strongest claims</h2>${rows(tierA.slice(0, 6).map(rowIns))}` : ""}${pats.length ? `<h2 id="patterns">Patterns</h2>${rows(pats.map(rowPat))}` : ""}<h2 id="cards">${cards.length > 60 ? "Newest 60 of " : ""}${plural(cards.length, "insight")}</h2>${rows(rest.map(rowIns))}${cards.length > 60 ? `<p style="margin-top:var(--s5)"><a href="/search/?k=i&amp;d=${encodeURIComponent(dom)}">All ${n(cards.length)} in ${e(dom)}, with filters</a></p>` : ""}`, "sm")}`,
     });
   }
 
-  // === domain pages — one per unique domain across the corpus ===
-  // Each is a CollectionPage + DefinedTerm so AI agents and crawlers can
-  // resolve domain names to definitions and a curated list of insights.
-  {
-    const domSet = new Set();
-    for (const i of INDEX.insights){ for (const d of (i.domain || [])) domSet.add(d); }
-    const domains = [...domSet].sort();
-    for (const dom of domains){
-      const cardsInDom = INDEX.insights.filter(i => (i.domain || []).includes(dom));
-      const opsInDom = new Set(cardsInDom.map(c => c.operator).filter(Boolean));
-      const patsInDom = (INDEX.patterns || []).filter(p => (p.domains || []).includes(dom));
-      const adj = new Map();
-      for (const c of cardsInDom){
-        for (const od of (c.domain || [])){
-          if (od !== dom) adj.set(od, (adj.get(od) || 0) + 1);
-        }
-      }
-      const adjacent = [...adj.entries()].sort((a,b) => b[1] - a[1]).slice(0, 8);
-      const tierA = cardsInDom.filter(c => c.tier === "A").slice(0, 6);
-      const sectionParts = [];
-      if (tierA.length){
-        sectionParts.push(`<h2>Strongest claims</h2><ol class="static-strongs">${tierA.map(c => `<li><a href="${SITE_URL}/ins/${c.id}/"><strong>${escapeHtml(c.title || c.id)}</strong> <em style="color:var(--muted);font-style:normal">${escapeHtml(c.operator || "")}</em></a></li>`).join("")}</ol>`);
-      }
-      if (adjacent.length){
-        sectionParts.push(`<h2>Adjacent domains</h2><ul>${adjacent.map(([od, ct]) => `<li><a href="${SITE_URL}/d/${od}/">${od}</a> · ${ct} co-occurrences</li>`).join("")}</ul>`);
-      }
-      if (patsInDom.length){
-        sectionParts.push(`<h2>Synthesis patterns in ${dom}</h2><ul>${patsInDom.map(p => `<li><a href="${SITE_URL}/pat/${p.id}/">${escapeHtml(p.title || p.id)}</a></li>`).join("")}</ul>`);
-      }
-      sectionParts.push(`<h2>${cardsInDom.length} insights in ${dom}</h2><ul class="static-card-list">${cardsInDom.slice(0, 60).map(c => `<li><a href="${SITE_URL}/ins/${c.id}/">${escapeHtml(c.title || c.id)}</a> · <span style="color:var(--muted)">${escapeHtml(c.operator || "·")}</span></li>`).join("")}</ul>`);
+  // ── about ──
+  await write("about/index.html", {
+    title: "About abcodex, a builder's codex", cur: "about", canonical: `${SITE_URL}/about/`, ogImage: `${SITE_URL}/og.png`,
+    description: "About abcodex, a builder's codex. A primary-source library of operator insights. Atomic claims, named operators, verifiable sources. MIT-licensed, AI-readable.",
+    jsonLd: { "@context": "https://schema.org", "@graph": [
+      { "@type": "AboutPage", "name": "About a builder's codex", "url": `${SITE_URL}/about/`, "publisher": { "@id": ORG_CODEX_ID }, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".lead"] } },
+      ORG_FULL, crumbsLd(["about", "/about/"]) ] },
+    body: `${head({ h1: "About abcodex, a builder's codex", lead: "A library of usable insights from people who shipped something. Every idea attached to the person who said it, the place they said it, and the date." })}${cols(
+      `<nav class="side" aria-label="On this page"><b>On this page</b><ol>${[["what", "What this is"], ["read", "How to read an insight"], ["do", "What you can do here"], ["keys", "Keys"], ["now", "The corpus right now"], ["discipline", "The discipline"], ["agents", "For agents and other tools"], ["license", "License"]].map(([id, l]) => `<li><a href="#${id}">${l}</a></li>`).join("")}</ol></nav>`,
+      `<h2 id="what">What this is, in one paragraph</h2>
+<p>You are learning a craft. Product marketing. Growth. Design. Building with AI. The smart move is to read what people who have done it think. The problem is the good thinking is scattered across podcasts, posts, talks, books, and threads. By the time you find a useful idea, you have forgotten where it came from, who said it, and whether it was even theirs. So you cannot go back to verify it. You cannot cite it cleanly. You cannot tell when an idea has been re-said by ten different people (a real signal) versus invented by one (a hot take).</p>
+<p>This codex fixes that. Every insight is one idea from one named person, with a primary source URL and a date. We add three things the source usually skips. Why it works (mechanism). When it applies (conditions). When it fails (counter-evidence). So you can use it, not just read it.</p>
+<h2 id="read">How to read an insight</h2>
+<p>Every insight has the same shape. <strong>Claim</strong> states the idea in one sentence. <strong>Mechanism</strong> explains why it works. The underlying causal model. <strong>Conditions</strong> says when it applies and when it doesn't. <strong>Evidence</strong> is the operator's quote or example, with the source. <strong>Signals</strong> are the things you'd see in your own work if it's working. <strong>Counter-evidence</strong> is where it fails or who disagrees. <strong>Cross-references</strong> link to related insights.</p>
+<p>If you only have a minute, read the Claim and skip the rest. If you're considering acting on the idea, read Conditions. If you want to know whether to trust it, read Evidence and Counter-evidence.</p>
+<h2 id="do">What you can do here</h2>
+<ul>
+<li><strong>Run the play</strong>. Start from <a href="/">the job you have</a>. Each <a href="/playbooks/">playbook</a> is a set of steps you can run on Monday, with the evidence beside each step.</li>
+<li><strong>Search</strong>. Press / from anywhere and type a phrase, an operator's name, or a domain. Results take the place of the page. <a href="/search/">Search</a> also filters by kind, tier and domain.</li>
+<li><strong>Find agreement and disagreement</strong>. The <a href="/patterns/">patterns</a> page lists ideas where three or more operators independently agree, and the places they do not.</li>
+<li><strong>Cite it</strong>. Every insight has copy citation, copy markdown, and the original source link.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<div class="tbl"><table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody>
+<tr><td>/</td><td>Search. Up and down move through results, Enter opens one, Esc clears.</td></tr>
+<tr><td>d</td><td>Light or dark.</td></tr>
+<tr><td>l</td><td>Listen to the page, or stop. [ and ] change the speed.</td></tr>
+<tr><td>s</td><td>Share the page.</td></tr>
+<tr><td>c, m</td><td>On an insight: copy the citation, copy the card as markdown.</td></tr>
+<tr><td>j, k</td><td>On an insight or a day: the next and the previous one.</td></tr>
+<tr><td>g then h, p, a, o, t, b</td><td>Go to contents, playbooks, patterns, operators, today, search.</td></tr>
+<tr><td>?</td><td>This list.</td></tr>
+</tbody></table></div>
+<h2 id="now">The corpus right now</h2>
+<ul>
+<li><strong>${n(C.cards)}</strong> insights across <strong>${C.domains}</strong> domains</li>
+<li><strong>${n(C.ops)}</strong> operator profiles</li>
+<li><strong>${C.pats}</strong> synthesis patterns (three or more operator convergences)</li>
+<li><strong>${C.cons}</strong> documented contradictions (where operators disagree)</li>
+<li><strong>${C.plays}</strong> methodology playbooks</li>
+<li><strong>${C.tierA}</strong> Tier A claims (the highest-confidence, best-attributed)</li>
+</ul>
+<h2 id="discipline">The discipline</h2>
+<p>Every claim traces to its primary source. Nothing is paraphrased without attribution. Nothing is invented. If we are not sure of a date, we say "unknown" rather than guess. Where operators disagree, we document the disagreement as a contradiction. Where multiple operators converge, we document the convergence as a synthesis pattern. The codex is opinionated about epistemics so you don't have to be.</p>
+<h2 id="agents">For agents and other tools</h2>
+<p>The corpus is built to be readable by AI search engines and other automated tools. <a href="/insight-library/INDEX.json">INDEX.json</a> is the canonical machine-readable index. Every record carries id, path, operator, source_url, source_date, domain, lifecycle, and tier. <a href="/llms.txt">llms.txt</a> documents the structure. <a href="/.well-known/agent-permissions.json">agent-permissions.json</a> declares the licensing terms (MIT, attribution required).</p>
+<p>Every page is plain HTML at a fixed address, for example <code>abcodex.iamkesava.com/ins/&lt;id&gt;/</code>, with full content plus Schema.org structured data, so crawlers and AI search agents can read it without executing JavaScript.</p>
+<h2 id="license">License</h2>
+<p>Source on <a href="https://github.com/k3sava/abcodex" rel="noopener">GitHub</a>. Released MIT. Raw sources retain their original copyright. The codex archives short excerpts under fair use, always with attribution and a link to the canonical source.</p>`, "sm")}`,
+  });
 
-      // Domain leads. A reader-facing description of what they'll learn here,
-      // not just a count. Falls back to a generic line if no curated lede exists.
-      const domLede = DOMAIN_LEDES[dom] || `Operator insights tagged ${dom}, from ${opsInDom.size} named operators with primary sources.`;
-      const body = `<div class="static-crumbs"><a href="${SITE_URL}/">codex</a> · <a href="${SITE_URL}/browse/">browse</a> · ${dom}</div>
-        <p class="static-eyebrow">domain · ${dom}</p>
-        <h1>${escapeHtml(DOMAIN_TITLES[dom] || dom)}</h1>
-        <p class="static-lede">${escapeHtml(domLede)}</p>
-        <p class="static-meta">${cardsInDom.length} cards · ${opsInDom.size} operators · ${cardsInDom.filter(c=>c.tier==='A').length} tier-A claims · ${patsInDom.length} synthesis pattern${patsInDom.length===1?'':'s'}.</p>
-        ${sectionParts.join("\n")}`;
-      const jsonLd = {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "DefinedTerm",
-            "name": dom,
-            "inDefinedTermSet": `${SITE_URL}/`,
-            "description": `Domain in abcodex. ${cardsInDom.length} insights from ${opsInDom.size} operators.`,
-            "url": `${SITE_URL}/d/${dom}/`,
-          },
-          {
-            "@type": "CollectionPage",
-            "name": `${dom} · abcodex`,
-            "url": `${SITE_URL}/d/${dom}/`,
-            "about": { "@type": "DefinedTerm", "name": dom },
-            "publisher": { "@type": "Organization", "@id": ORG_CODEX_ID, "name": "abcodex", "url": SITE_URL, "founder": { "@id": PERSON_KESAVA_ID } },
-            "hasPart": cardsInDom.slice(0, 30).map(c => ({ "@type": "Article", "url": `${SITE_URL}/ins/${c.id}/`, "name": c.title || c.id, "author": { "@type": "Person", "name": c.operator || "·" } })),
-          },
-          {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "abcodex", "item": SITE_URL + "/" },
-              { "@type": "ListItem", "position": 2, "name": "browse", "item": SITE_URL + "/browse/" },
-              { "@type": "ListItem", "position": 3, "name": dom, "item": `${SITE_URL}/d/${dom}/` },
-            ],
-          },
-        ],
-      };
-      await writeOne({
-        outPath: join(DOCS, "d", dom, "index.html"),
-        title: `${dom} · abcodex`,
-        description: `${cardsInDom.length} insights from ${opsInDom.size} operators in the ${dom} domain. Tier-A claims, synthesis patterns, adjacent domains.`,
-        canonical: `${SITE_URL}/d/${dom}/`,
-        hashRoute: `#/d/${dom}`,
-        jsonLd,
-        ogImage: `${SITE_URL}/og/d/${dom}.svg`,
-        body,
-      });
-    }
-  }
+  // ── search, and its old name ──
+  await write("search/index.html", {
+    title: "Search the codex", cur: "search", canonical: `${SITE_URL}/search/`, ogType: "website",
+    description: `Search ${n(C.cards)} insights, ${n(C.ops)} operators, ${C.pats} patterns and ${C.plays} playbooks. Filter by kind, tier and domain.`,
+    jsonLd: { "@context": "https://schema.org", "@graph": [{ "@type": "SearchResultsPage", "name": "Search the codex", "url": `${SITE_URL}/search/`, "publisher": ORG }, crumbsLd(["search", "/search/"])] },
+    body: `<section id="r" data-page aria-label="Search results"><h1 style="padding-top:var(--s6)">Search the codex</h1><noscript><p class="lead" style="margin-top:var(--s4)">Search needs scripts. Without them, every record is still one link away: <a href="/playbooks/">playbooks</a>, <a href="/patterns/">patterns</a>, <a href="/operators/">operators</a>, <a href="/today/">days</a>.</p></noscript></section>`,
+  });
+  await write("browse/index.html", redirect("Search the codex", `${SITE_URL}/search/`, "/search/"));
 
-  // Copy pb-visuals CSS and JS to docs/assets/ so GH Pages can serve them.
-  const cssDir = join(DOCS, "assets", "css");
-  const jsDir = join(DOCS, "assets", "js");
-  await ensureDir(cssDir);
-  await ensureDir(jsDir);
-  await copyFile(join(ROOT, "assets/css/pb-visuals.css"), join(cssDir, "pb-visuals.css"));
-  await copyFile(join(ROOT, "assets/js/pb-visuals.js"), join(jsDir, "pb-visuals.js"));
+  // ── not found ──
+  await write("404.html", {
+    title: "Not found", noindex: true, canonical: `${SITE_URL}/`, description: "That page is not in the codex. Search for it, or start from the contents.",
+    body: `${head({ h1: "That page is not in the codex.", lead: `It may be an old link, a typo, or an insight that was renamed. Press / and search for it, or start from <a href="/">the contents</a>.`, keys: "" })}<div style="padding:var(--s6) 0 var(--s8)">${rows([`<li><a href="/playbooks/">Playbooks</a><span>${plays.length}</span></li>`, `<li><a href="/patterns/">Patterns and disagreements</a><span>${C.pats + C.cons}</span></li>`, `<li><a href="/operators/">Operators</a><span>${n(C.ops)}</span></li>`, `<li><a href="/today/">Today</a><span>${e(dateLong((daily[0] || {}).date))}</span></li>`, `<li><a href="/search/">Search</a><span>${n(C.cards)} insights</span></li>`])}</div>`,
+  });
 
+  await ensureDir(join(DOCS, "assets", "css")); await ensureDir(join(DOCS, "assets", "js"));
+  await copyFile(join(ROOT, "assets/css/pb-visuals.css"), join(DOCS, "assets/css/pb-visuals.css"));
+  await copyFile(join(ROOT, "assets/js/pb-visuals.js"), join(DOCS, "assets/js/pb-visuals.js"));
   console.log(`build-static: emitted ${count} static HTML files under docs/`);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+// A same-origin forward for an old or short address; search engines read it as a 301.
+function redirect(title, canonical, path){
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${e(title)} · abcodex</title><link rel="canonical" href="${canonical}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${path}"><meta property="og:url" content="${canonical}"><link rel="stylesheet" href="/style.css"></head><body><main><p class="lead" style="padding:var(--s7) 0">Moved to <a href="${path}">${e(title)}</a>.</p></main><script>location.replace(${JSON.stringify(path)}+location.search+location.hash)</script></body></html>
+`;
+}
+
+main().catch(err => { console.error(err); process.exit(1); });

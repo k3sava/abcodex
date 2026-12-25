@@ -21,7 +21,7 @@
   border-radius: 3px;
   margin: 36px 0 48px;
   padding: 28px 32px 24px;
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: inherit;
   -webkit-font-smoothing: antialiased;
   position: relative;
   overflow: hidden;
@@ -33,14 +33,14 @@
   display: block;
   font-size: 9px;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--pbv-accent);
   margin-bottom: 6px;
 }
 
 .pbv-vis-title {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: inherit;
   font-size: 20px;
   font-weight: 700;
   font-style: italic;
@@ -59,7 +59,7 @@
   border-top: 1px solid var(--pbv-sep);
   font-size: 9px;
   color: var(--pbv-ink-2);
-  letter-spacing: 0.04em;
+  letter-spacing: 0;
 }
 
 
@@ -92,7 +92,7 @@
 }
 
 .pbv-exchange-num {
-  font-family: 'JetBrains Mono', 'Space Mono', monospace;
+  font-family: inherit;
   font-size: 10px;
   color: var(--pbv-ink-2);
   padding-top: 2px;
@@ -119,8 +119,8 @@
 .pbv-technique {
   font-size: 9px;
   font-weight: 600;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--pbv-accent);
   border-left: 2px solid var(--pbv-accent);
   padding-left: 10px;
@@ -207,7 +207,7 @@
 .pbv.is-visible .pbv-step-dot { scale: 1; }
 
 .pbv-step-num {
-  font-family: 'JetBrains Mono', 'Space Mono', monospace;
+  font-family: inherit;
   font-size: 9px;
   color: var(--pbv-ink-2);
   padding-top: 3px;
@@ -248,7 +248,7 @@
   font-size: 10px;
   font-weight: 600;
   color: var(--pbv-accent);
-  letter-spacing: 0.04em;
+  letter-spacing: 0;
   opacity: 0;
   transition: opacity 0.4s;
   transition-delay: 0.9s;
@@ -318,8 +318,8 @@
 .pbv-curve-label {
   font-size: 9px;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--pbv-accent);
   margin-bottom: 8px;
 }
@@ -339,13 +339,13 @@
   font-size: 10px;
   fill: var(--pbv-ink-2);
   font-style: italic;
-  font-family: 'Inter', sans-serif;
+  font-family: inherit;
 }
 
 .pbv-curve-marker-label {
   font-size: 9px;
   font-weight: 600;
-  font-family: 'Inter', sans-serif;
+  font-family: inherit;
 }
 
 
@@ -382,8 +382,8 @@
 .pbv-arch-col-head {
   font-size: 9px;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--pbv-accent);
   padding-bottom: 10px;
   margin-bottom: 12px;
@@ -393,8 +393,8 @@
 .pbv-arch-col-sub {
   font-size: 9px;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--pbv-ink-2);
   margin-bottom: 6px;
   opacity: 0.7;
@@ -434,7 +434,7 @@
 .pbv-quadrant-svg { width: 100%; overflow: visible; }
 
 .pbv-quadrant-svg text {
-  font-family: 'Inter', sans-serif;
+  font-family: inherit;
 }
 
 .pbv-q-zone {
@@ -520,11 +520,11 @@
 .pbv.is-visible .pbv-ann-note { opacity: 1; transform: none; }
 .pbv-ann-ref {
   display: block;
-  font-family: 'JetBrains Mono', 'Space Mono', monospace;
+  font-family: inherit;
   font-size: 9px;
   font-weight: 700;
   color: var(--pbv-accent);
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   margin-bottom: 5px;
 }
 .pbv-ann-text { font-size: 12px; line-height: 1.55; color: var(--pbv-ink); margin: 0; }
@@ -545,10 +545,10 @@
 .pbv-dual-col { display: flex; flex-direction: column; }
 .pbv-dual-col-sep { background: var(--pbv-sep); }
 .pbv-dual-col-hdr {
-  font-family: 'JetBrains Mono', 'Space Mono', monospace;
+  font-family: inherit;
   font-size: 9px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0;
   color: var(--pbv-accent);
   margin-bottom: 14px;
   padding-bottom: 8px;
@@ -568,7 +568,7 @@
 .pbv.is-visible .pbv-dual-item { opacity: 1; transform: none; }
 .pbv-dual-item:last-child { border-bottom: none; }
 .pbv-dual-item-num {
-  font-family: 'JetBrains Mono', 'Space Mono', monospace;
+  font-family: inherit;
   font-size: 9px;
   color: var(--pbv-ink-2);
   flex-shrink: 0;
@@ -603,7 +603,7 @@
 }
 .pbv.is-visible .pbv-arc-card { opacity: 1; transform: none; }
 .pbv-arc-card-num {
-  font-family: 'JetBrains Mono', 'Space Mono', monospace;
+  font-family: inherit;
   font-size: 9px;
   font-weight: 700;
   color: var(--pbv-accent);
@@ -658,10 +658,10 @@
   color: #f3f5ee;
   border: none;
   border-radius: 3px;
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: inherit;
   font-size: 10px;
   font-weight: 500;
-  letter-spacing: 0.05em;
+  letter-spacing: 0;
   cursor: pointer;
   opacity: 0;
   pointer-events: none;
