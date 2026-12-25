@@ -5,10 +5,11 @@ maintained_by: codex maintainers
 captured_date: 2026-05-01
 depth: full
 domain: [campaigns, gtm, demand-gen]
-uses_cards: [ins_demand-creation-vs-capture, ins_seeds-nets-spears-lead-portfolio, ins_earned-channels-over-algorithm-channels, ins_distribution-platform-cycles, ins_add-new-growth-model-every-18-months, ins_gerhardt-distribution-beats-creation, ins_godin-five-step-marketing-process, ins_maddy-hirshan-fewer-larger-launches-always-on-gtm, ins_james-doman-feature-launch-attention-scarcity, ins_3s-content-from-sales-success-support, ins_no-decision-is-the-real-competitor, ins_marketing-cfo-language]
-uses_patterns: [pat_distribution-as-moat, pat_market-and-offer-beat-funnel-optimisation, pat_measurement-correlated-short-signals, pat_diagnose-before-execute, pat_frontline-as-pmm-substrate]
-uses_contradictions: [con_build-quietly-vs-distribution-first]
-originating_operators: [emily-kramer, chris-walker, aaron-ross, elena-verna, brian-balfour, dave-gerhardt, seth-godin, maddy-hirshan, james-doman, brendan-hufford, rowan-tonkin]
+uses_cards: [ins_demand-creation-vs-capture, ins_seeds-nets-spears-lead-portfolio, ins_earned-channels-over-algorithm-channels, ins_distribution-platform-cycles, ins_add-new-growth-model-every-18-months, ins_gerhardt-distribution-beats-creation, ins_godin-five-step-marketing-process, ins_maddy-hirshan-fewer-larger-launches-always-on-gtm, ins_james-doman-feature-launch-attention-scarcity, ins_3s-content-from-sales-success-support, ins_no-decision-is-the-real-competitor, ins_marketing-cfo-language, ins_persistence-channels-vs-hit-or-miss, ins_consistent-programming-beats-viral, ins_orbach-outrageous-by-design-growth, ins_zukowski-demo-unlocks-widget-discovery, ins_krouse-claude-top-acquisition-channel, ins_create-once-distribute-forever, ins_indig-slop-antibodies-distribution-gate, ins_castillo-influencer-context-conversion, ins_fracchia-creator-cohort-measurement, ins_serrano-performance-ugc-creator-alignment]
+uses_patterns: [pat_distribution-as-moat, pat_market-and-offer-beat-funnel-optimisation, pat_measurement-correlated-short-signals, pat_diagnose-before-execute, pat_frontline-as-pmm-substrate, pat_build-the-base-before-the-launch, pat_meet-buyers-where-they-are-already-looking, pat_judge-creators-by-paying-buyers]
+uses_contradictions: [con_build-quietly-vs-distribution-first, con_compounding-base-vs-designed-surprise, con_per-creator-payout-vs-cohort-measurement]
+updated_date: 2026-12-25
+originating_operators: [emily-kramer, chris-walker, aaron-ross, elena-verna, brian-balfour, dave-gerhardt, seth-godin, maddy-hirshan, james-doman, brendan-hufford, rowan-tonkin, julian-shapiro, devran-karaca, tom-orbach, chris-zukowski, steve-krouse, ross-simmonds, kevin-indig, jake-castillo, kristin-fracchia, hector-serrano]
 ---
 
 # Plan a campaign across channels, calendar, webinars, and nurture
@@ -86,6 +87,10 @@ If a genuinely new distribution surface is in its open phase, that is the Big Be
 > · Brian Balfour, Lenny's Podcast, 2026-04-28
 > `ins_distribution-platform-cycles`
 
+Sort channels a second way, by whether work there adds up. Newsletter, search and video build on what came before. A hit on Product Hunt, Reddit or Hacker News does not raise the odds of the next. Use the first kind to start things and the second to push what already did well. `ins_persistence-channels-vs-hit-or-miss` `pat_build-the-base-before-the-launch` Steady publishing also beats waiting for a viral hit. `ins_consistent-programming-beats-viral` A deliberately surprising stunt is a separate bet with no forecast attached. `ins_orbach-outrageous-by-design-growth` `con_compounding-base-vs-designed-surprise`
+
+Then list where buyers are when the need is live: a store's recommendation slots, an AI assistant, an integration directory. Val Town found 25% of new users in one month had heard of it from Claude. `ins_krouse-claude-top-acquisition-channel` A Steam widget brought one game 36,946 wishlists against 769 from YouTube Shorts. `ins_zukowski-demo-unlocks-widget-discovery` `pat_meet-buyers-where-they-are-already-looking`
+
 One caution on the Big Bet. Build the audience before you launch loud on it, but do not signal a product that does not exist yet. The failure mode runs both ways: shipping with no audience, or making noise with no product. `con_build-quietly-vs-distribution-first`
 
 ### 5. Build the calendar around fewer, larger launches tied to the roadmap.
@@ -119,6 +124,8 @@ The highest-converting campaign content comes from the live language in sales ca
 Cluster the three streams weekly. Rank candidate briefs by frequency times deal size. Use the frontline source for bottom-of-funnel and comparison content where the demand is already verified by pipeline. Use category-level research for the top-of-funnel demand-creation work the sales call cannot yet see.
 
 Hold the content to a higher bar than "professional." Ask the diagnostic: whose content are you actually looking forward to reading, and why? If the honest answer is not "ours," you are producing content no one outside the company anticipates, however polished it is. Distribution is more important than creation, but only when the thing is worth distributing. `ins_gerhardt-distribution-beats-creation`
+
+Budget the time to distribute. Simmonds puts it at 20% making and 80% distributing. `ins_create-once-distribute-forever` Platforms now cap the reach of posts they flag as AI-made, so original material matters more than volume. `ins_indig-slop-antibodies-distribution-gate`
 
 ### 8. Run webinars and events for customers first, prospects second.
 
@@ -171,6 +178,8 @@ Report the result in the language of finance, not the language of marketing. A d
 > · Rowan Tonkin, synergy between finance and marketing, 2026-03-03
 > `ins_marketing-cfo-language`
 
+Score creator programs on buyers. Read the comments before signing, since a related audience in the wrong frame of mind may not act. `ins_castillo-influencer-context-conversion` Report organic creator spend as monthly cohorts of paying subscribers. `ins_fracchia-creator-cohort-measurement` Where creator content runs as ads and each piece is tracked, a share of spend can replace the flat fee. `ins_serrano-performance-ugc-creator-alignment` `pat_judge-creators-by-paying-buyers` `con_per-creator-payout-vs-cohort-measurement`
+
 Audit one quarter of "wins" against a one-year holdout and expect a chunk to evaporate. The campaign that looked like a win on a 7-day signal often does not survive the year. `pat_measurement-correlated-short-signals`
 
 ## Order the work right
@@ -195,6 +204,8 @@ The campaign maps onto the back half. Steps 1 to 3 are positioning and offer wor
 - Content briefs cite frontline language (call quotes, ticket counts), not just keyword volume.
 - Customer webinars run before prospect webinars. Every live event has a dry run recorded 48 hours prior.
 - Follow-up is segmented hot / warm / no-show with distinct sequences and a named owner per stage.
+- Channels are also marked as compounding or one-off, and the forecast rests on the compounding ones.
+- Creator spend is scored on paying customers, not views.
 - A new growth model is funded and protected from KPIs for 12 months.
 - Metrics include downstream revenue influence and are reported in CFO language, not MQLs.
 - CTAs are product-specific verbs, not generic "Learn more."
@@ -212,6 +223,7 @@ The campaign maps onto the back half. Steps 1 to 3 are positioning and offer wor
 - **Calendar disconnected from roadmap.** Invented moments with nothing shipping behind them. Align the calendar to what product ships.
 - **Killing the new loop at month six.** Judging a 12-month bet on a one-quarter horizon. Protect the seeding channel from KPIs. `ins_add-new-growth-model-every-18-months`
 - **MQL dashboards.** Reporting activity the CFO cannot read, then losing the budget in the next tightening cycle. Report in revenue terms. `ins_marketing-cfo-language`
+- **Paying for reach.** Creators picked on followers and views, with no lift in downloads or sales. `ins_castillo-influencer-context-conversion`
 - **Promoting before the upstream work.** Starting at "how do we spread this" before inventing something worth spreading. Do steps 1 to 3 first. `ins_godin-five-step-marketing-process`
 
 ## What you get
