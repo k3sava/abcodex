@@ -60,6 +60,9 @@ well-attributed cards beats a large batch with one fabricated quote.
    - Run `node scripts/validate.mjs`. It MUST pass. Fix cards until it does.
    - Run `STRICT=1 node scripts/voice-lint.mjs` and fix any em dashes or
      kill-list words it flags.
+   - After you commit and before you push, run `node scripts/leak-scan.mjs`. It
+     must print clean. It blocks secrets, key files, local machine paths and
+     personal email addresses. Fix the commit until it passes.
    - Run `bash scripts/build-all.sh` to regenerate `INDEX.json`, `latest.json`,
      the README markers, and `docs/`. If an optional sub-step fails on a missing
      native dependency, run `npm install` once and retry; if it still fails on a
