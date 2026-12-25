@@ -3,12 +3,13 @@ id: pb_sales-enablement
 title: Equip sellers with battlecards, ROI tools, decks, and training
 maintained_by: codex maintainers
 captured_date: 2026-05-01
+updated_date: 2026-12-25
 depth: full
 domain: [sales-enablement, pmm, gtm]
-uses_cards: [ins_renae-mcbride-sales-enablement-through-experience, ins_3s-content-from-sales-success-support, ins_no-decision-is-the-real-competitor, ins_jolt-effect-customer-indecision, ins_battle-cards-as-workflow-primitive, ins_rackham-objections-symptom-of-poor-presentation, ins_spin-implication-questions, ins_setup-follow-through-pitch, ins_ask-revenue-impact-how-much, ins_one-percent-price-eight-percent-profit, ins_roberge-structured-training, ins_roberge-data-driven-coaching, ins_competency-analytics-over-activity-dashboards, ins_seller-workflows-begin-with-ai, ins_systems-of-action-replace-seller-stack, ins_florin-tatulea-mcp-outbound-staging-rule, ins_translate-pmm-activities-to-exec-speak, ins_sales-team-detects-positioning-failure-first]
-uses_patterns: [pat_frontline-as-pmm-substrate, pat_diagnose-before-execute, pat_status-quo-is-the-competitor, pat_buyer-mindset-not-product-features, pat_sales-as-engineered-system-not-art, pat_verification-as-human-job, pat_measurement-correlated-short-signals]
-uses_contradictions: [con_no-decision-vs-named-competitor]
-originating_operators: [renae-mcbride, april-dunford, matt-dixon, neil-rackham, mark-roberge, chris-orlob, gartner, hermann-simon, brendan-hufford, florin-tatulea, yi-lin-pei]
+uses_cards: [ins_renae-mcbride-sales-enablement-through-experience, ins_3s-content-from-sales-success-support, ins_no-decision-is-the-real-competitor, ins_jolt-effect-customer-indecision, ins_battle-cards-as-workflow-primitive, ins_rackham-objections-symptom-of-poor-presentation, ins_spin-implication-questions, ins_setup-follow-through-pitch, ins_ask-revenue-impact-how-much, ins_one-percent-price-eight-percent-profit, ins_roberge-structured-training, ins_roberge-data-driven-coaching, ins_competency-analytics-over-activity-dashboards, ins_seller-workflows-begin-with-ai, ins_systems-of-action-replace-seller-stack, ins_florin-tatulea-mcp-outbound-staging-rule, ins_translate-pmm-activities-to-exec-speak, ins_sales-team-detects-positioning-failure-first, ins_competitive-teardown-claude-chrome, ins_skill-as-unit-of-distribution, ins_matthews-pm-leverage-ladders, ins_indig-ai-automation-sorts-not-deletes, ins_indig-ai-hours-invisible-marketing, ins_verna-ai-overclaiming-three-failure-modes, ins_kao-pre-delegation-context-transfer]
+uses_patterns: [pat_frontline-as-pmm-substrate, pat_diagnose-before-execute, pat_status-quo-is-the-competitor, pat_buyer-mindset-not-product-features, pat_sales-as-engineered-system-not-art, pat_verification-as-human-job, pat_measurement-correlated-short-signals, pat_adopt-ai-one-measured-step, pat_context-not-capability]
+uses_contradictions: [con_no-decision-vs-named-competitor, con_rebuild-workflow-vs-swap-one-step]
+originating_operators: [renae-mcbride, april-dunford, matt-dixon, neil-rackham, mark-roberge, chris-orlob, gartner, hermann-simon, brendan-hufford, florin-tatulea, yi-lin-pei, vivian-jordan, kyle-poyar, colin-matthews, kevin-indig, elena-verna, wes-kao]
 ---
 
 # Equip sellers with battlecards, ROI tools, decks, and training
@@ -77,6 +78,8 @@ Battlecards are the competitive deliverable that moves the most deals, and the t
 > `ins_battle-cards-as-workflow-primitive`
 
 The practical shift: your job moves from authoring the document to curating the inputs. The inputs are win/loss interviews, competitor product updates, and field-rep reports. When those update, the card updates. Not quarterly. On event.
+
+Gathering the raw material is now the cheap part. A competitive teardown across website, pricing, reviews and demos that took 8-10 hours can run in under an hour with a browser agent. Spend the saved time on what the set means for positioning, and check features and prices by hand before they reach a card, because the agent can invent or misfile them. `ins_competitive-teardown-claude-chrome`
 
 A minimum viable battlecard has three sections.
 
@@ -176,9 +179,21 @@ A new "system of action" tier is consolidating the seller's tab-stack into a sin
 
 The practical move: structure your assets so an AI layer can serve them in context (battlecard by competitor plus deal stage, ROI model by segment, script by use case), and tag them well enough that the assistant retrieves the right version. The same curation discipline from step 4 is what makes the workflow-embedded version trustworthy: structured inputs in, the right card out.
 
-### 11. Stage the AI tooling. Validate one workflow before you stack the rest.
+When a workflow works, save it as a versioned skill with a named owner: the teardown, the call-summary-to-card update, the ROI draft. A prompt pasted in a chat is gone next week. A skill can be handed to the next person and corrected. `ins_skill-as-unit-of-distribution` `ins_matthews-pm-leverage-ladders` `pat_context-not-capability`
+
+### 11. Stage the AI tooling. Swap one step, count the checking hours, then stack the next.
 
 The temptation with AI enablement is to wire up the whole stack at once. That fails because tooling cost and model error compound before any single workflow is proven. Connect one tool, write one workflow in plain English, prove it works against a measured error rate, then add the next tool against that known baseline. `ins_florin-tatulea-mcp-outbound-staging-rule`
+
+Scope the unit as a step, not a job, and decide before you build whether the step is worth keeping. `ins_indig-ai-automation-sorts-not-deletes`
+
+> "Swap out one step, not one job"
+> · Kevin Indig and Johnson, "Are you doing marketing or building software?", 2026-09-14
+> `ins_indig-ai-automation-sorts-not-deletes`
+
+Then count the whole cost. Prompting, correcting and upkeep are AI time, and teams tend to leave them out. `ins_indig-ai-hours-invisible-marketing` Report the gain to sales leadership as a step and its measured minutes, never as a changed organisation. `ins_verna-ai-overclaiming-three-failure-modes` `pat_adopt-ai-one-measured-step` If you have the mandate to redraw the whole motion, draw it first and still ship it step by step. `con_rebuild-workflow-vs-swap-one-step`
+
+Brief the assistant as you would brief a new hire: what it already knows, why the work matters, what it needs, what great looks like, the deadline, and what is most likely to go wrong. `ins_kao-pre-delegation-context-transfer`
 
 The error budget is the reason for staging. Internal research steps can run unattended. Any step that touches a prospect or changes CRM state keeps a human checkpoint until the error rate is understood. An AI-drafted battlecard or ROI summary is a draft a PMM ships, not an artifact that reaches a buyer unverified. `pat_verification-as-human-job`
 
@@ -207,6 +222,7 @@ The most important asset is the feedback loop, not any single deck. Reps hear po
 - Demo and pitch scripts run Setup before Follow-Through and share one insight across stages.
 - Training is curriculum-gated by pass/fail certification, and coaching targets one or two peer-relative gaps per rep.
 - Assets are tagged so a rep, or an AI assistant, finds the right version in under 30 seconds.
+- Each AI workflow has a before and after time that includes correction and upkeep.
 - AI tooling was staged: one validated workflow before stacking, human checkpoint on every prospect-facing step.
 - Success is reported as deal influence and revenue in exec language, not as assets produced.
 - A weekly rep-input loop exists with a named owner.
@@ -223,6 +239,7 @@ The most important asset is the feedback loop, not any single deck. Reps hear po
 - **Shadow-a-top-rep training.** Slow, variable ramp with no competence gate before customer contact. `ins_roberge-structured-training`
 - **Generic coaching.** "Do better on discovery" with no specific peer-relative gap and no measurable plan. `ins_roberge-data-driven-coaching`
 - **Stacking AI tools before validating one.** Error and cost compound before any workflow is proven. Stage it, and keep a human on prospect-facing steps. `pat_verification-as-human-job`
+- **Counting only the hours saved.** Rewrites and prompt upkeep eat the gain and nobody logs them. `ins_indig-ai-hours-invisible-marketing`
 - **Counting assets produced.** Tracking output instead of deal influence, then losing the budget at planning time. `ins_translate-pmm-activities-to-exec-speak`
 - **No feedback loop.** Treating the rep-input ritual as optional, so positioning drift accumulates silently. `pat_measurement-correlated-short-signals`
 
