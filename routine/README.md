@@ -7,6 +7,9 @@ be awake.
 
 - `scan-roster.yaml` is the candidate pool: who and what to scan, by lane.
 - `PROMPT.md` is the self-contained instruction set the routine runs each time.
+- `SYNTHESIS.md` is the weekly pass the same routine runs when
+  `insight-library/synthesis/LAST-RUN.md` is seven or more days old: new and updated
+  patterns, contradictions and playbooks. `scripts/synthesis-queue.mjs` is its worklist.
 
 ## Create the routine
 

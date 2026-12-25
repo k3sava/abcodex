@@ -58,6 +58,10 @@ jobs:
         if: steps.scope.outputs.ok == 'true'
         run: STRICT=1 node scripts/voice-lint.mjs
 
+      - name: Leak scan (secrets, key files, local paths, emails)
+        if: steps.scope.outputs.ok == 'true'
+        run: node scripts/leak-scan.mjs origin/main
+
       - name: Merge to main
         if: steps.scope.outputs.ok == 'true'
         run: |

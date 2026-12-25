@@ -1,0 +1,84 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://abcodex.iamkesava.com/#site",
+   "name": "a builder's codex",
+   "alternateName": "abcodex, operator insight library",
+   "url": "https://abcodex.iamkesava.com/",
+   "description": "A primary-source library of operator insights. Atomic claims, named operators, verifiable sources. Free, open-source, MIT licensed.",
+   "publisher": {
+    "@id": "https://abcodex.iamkesava.com/#org"
+   },
+   "sameAs": [
+    "https://tools.iamkesava.com/",
+    "https://apps.iamkesava.com/",
+    "https://toys.iamkesava.com/",
+    "https://iamkesava.com/",
+    "https://github.com/k3sava/abcodex"
+   ],
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://abcodex.iamkesava.com/search/?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://abcodex.iamkesava.com/#org",
+   "name": "a builder's codex",
+   "url": "https://abcodex.iamkesava.com/",
+   "founder": {
+    "@id": "https://iamkesava.com/#kesava"
+   },
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://abcodex.iamkesava.com/og.png"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://iamkesava.com/#kesava",
+   "name": "Kesava",
+   "givenName": "Kesava",
+   "alternateName": "Kesava Mandiga",
+   "url": "https://iamkesava.com/",
+   "jobTitle": "Product marketing operator and indie builder",
+   "knowsAbout": [
+    "Product marketing",
+    "Go-to-market",
+    "AI-native product design",
+    "Open source",
+    "Operator-attributed knowledge synthesis"
+   ],
+   "sameAs": [
+    "https://github.com/k3sava",
+    "https://www.linkedin.com/in/k3sava",
+    "https://apps.iamkesava.com/",
+    "https://tools.iamkesava.com/",
+    "https://toys.iamkesava.com/",
+    "https://abcodex.iamkesava.com/"
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "https://abcodex.iamkesava.com/#source",
+   "name": "abcodex source code and corpus",
+   "description": "Markdown corpus, static site and build pipeline. Open source, MIT.",
+   "codeRepository": "https://github.com/k3sava/abcodex",
+   "programmingLanguage": [
+    "JavaScript",
+    "Markdown"
+   ],
+   "license": "https://opensource.org/licenses/MIT",
+   "author": {
+    "@id": "https://iamkesava.com/#kesava"
+   },
+   "about": "A primary-source library of operator insights with build pipeline that emits sitemap.xml, llms.txt, agent-permissions.json, and per-page Schema.org @graph for AI search agents."
+  }
+ ]
+}
