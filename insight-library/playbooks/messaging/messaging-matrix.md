@@ -3,12 +3,13 @@ id: pb_messaging-matrix
 title: Messaging matrix and homepage rollout
 maintained_by: codex maintainers
 captured_date: 2026-05-01
+updated_date: 2026-12-25
 depth: full
 domain: [messaging, copywriting, gtm]
-uses_cards: [ins_jtbd-interviews-surface-customer-language, ins_ask-revenue-impact-how-much, ins_no-decision-is-the-real-competitor, ins_setup-follow-through-pitch, ins_position-against-real-not-ghost-competitors, ins_kesava-mandiga-repositioning-commits-to-one-buyer, ins_b2b-buyer-emotion-personal-stakes, ins_homepage-five-second-trinity, ins_pain-solution-proof-interleaved-pitch, ins_content-as-social-currency, ins_messaging-equation-personalization-tiers, ins_company-story-is-the-strategy, ins_sameness-perception-is-the-differentiation-barrier, ins_test-positioning-in-live-sales-pitch, ins_market-to-product-product-to-market]
-uses_patterns: [pat_buyer-mindset-not-product-features, pat_status-quo-is-the-competitor, pat_make-implicit-explicit, pat_narrative-as-strategy, pat_differentiation-vs-sameness, pat_frontline-as-pmm-substrate]
-uses_contradictions: [con_no-decision-vs-named-competitor]
-originating_operators: [april-dunford, anthony-pierri, bob-moesta, andy-raskin, mihika-kapoor, martina-lauchengco, kesava-mandiga, dave-gerhardt, john-barrows, richard-king, tommy-walker, gartner]
+uses_cards: [ins_jtbd-interviews-surface-customer-language, ins_ask-revenue-impact-how-much, ins_no-decision-is-the-real-competitor, ins_setup-follow-through-pitch, ins_position-against-real-not-ghost-competitors, ins_kesava-mandiga-repositioning-commits-to-one-buyer, ins_b2b-buyer-emotion-personal-stakes, ins_homepage-five-second-trinity, ins_pain-solution-proof-interleaved-pitch, ins_content-as-social-currency, ins_messaging-equation-personalization-tiers, ins_company-story-is-the-strategy, ins_sameness-perception-is-the-differentiation-barrier, ins_test-positioning-in-live-sales-pitch, ins_market-to-product-product-to-market, ins_one-dollar-on-the-developer, ins_dunford-ai-positioning-signals-noisier, ins_sales-truth-stratified-not-bulk, ins_dunford-market-pov-ai-uncertainty, ins_agent-washing-as-buyer-confusion-surface, ins_indig-ai-substitution-positioning-harm, ins_llms-learn-from-the-world, ins_canonical-pov-on-third-party-first, ins_equal-positioning-not-expert, ins_taylor-ai-agents-answer-framing, ins_solis-commodity-content-brand-swap, ins_marketing-debt-compounds-after-every-sprint]
+uses_patterns: [pat_buyer-mindset-not-product-features, pat_status-quo-is-the-competitor, pat_make-implicit-explicit, pat_narrative-as-strategy, pat_differentiation-vs-sameness, pat_frontline-as-pmm-substrate, pat_same-tool-same-message, pat_ai-answers-name-specific-positions]
+uses_contradictions: [con_no-decision-vs-named-competitor, con_why-first-vs-use-case-first, con_answer-headlines-vs-pattern-interrupts]
+originating_operators: [april-dunford, anthony-pierri, bob-moesta, andy-raskin, mihika-kapoor, martina-lauchengco, kesava-mandiga, dave-gerhardt, john-barrows, richard-king, tommy-walker, gartner, rahul-chhabria, eli-schwartz, kieran-flanagan, josh-braun, mike-taylor, aleyda-solis, aatir-abdul-rauf]
 ---
 
 # Messaging matrix and homepage rollout
@@ -47,6 +48,10 @@ Kesava Mandiga's Wingman repositioning is the cleanest proof. The homepage moved
 
 A buyer reading a page clearly written for someone else bounces faster than a buyer reading a page written clearly for the wrong person. Commitment is the conversion lever. Clever copy is downstream.
 
+Sentry applies the same rule to money: all of it goes to the individual developer, because managers pay for what their teams already use. `ins_one-dollar-on-the-developer`
+
+Where AI is changing your category, split the champion by how far along they are with it. Early adopters and mainstream buyers compare you with different things, so give each its own matrix rather than one blended message. `ins_dunford-ai-positioning-signals-noisier`
+
 ### 2. Mine the interviews for the buyer's actual language, verbatim.
 
 Do not write messaging from your own vocabulary. Write it from the buyer's. The phrases that land in headlines are almost always phrases buyers said in interviews, not phrases the product team invented.
@@ -64,6 +69,8 @@ This is also where you build the loop you will need at the end. PMM's job runs i
 > "Product marketing's job is to bring the product to market and the market to the product."
 > · Martina Lauchengco, Loved: How to Rethink Marketing for Tech Products, 2022
 > `ins_market-to-product-product-to-market`
+
+Call recordings are the second source. Take the most recent 20 won and 20 lost, pull five signals from each, and have a person find the pattern. The won-versus-lost contrast is what names your difference. `ins_sales-truth-stratified-not-bulk`
 
 ### 3. Narrow the champion's situation to the exact pain.
 
@@ -93,6 +100,8 @@ The most important alternative to name is the status quo. Most deals are lost to
 
 When 40 to 60% of the buyers who passed on you made no decision at all, your real problem is not "why us over them." It is "why do anything at all." The remedy for a status-quo loss is narrative and problem framing. The remedy for a competitive loss is a comparison and a differentiator. Treat one as the other and the work goes the wrong way. `pat_status-quo-is-the-competitor` `con_no-decision-vs-named-competitor`
 
+If the market is in transition, open the Setup with your view of where it is heading and why your product follows from it. Buyers afraid of backing the wrong future need that to defend the purchase. Keep it short enough for a rep to say. `ins_dunford-market-pov-ai-uncertainty`
+
 ### 5. Choose the comparator. It sets the message architecture.
 
 The comparator is the alternative the buyer is most likely to evaluate. It could be a direct competitor, a manual process, an adjacent tool, or the status quo. Name it explicitly. The message hangs off the comparison.
@@ -113,6 +122,8 @@ Match the comparator to the message job:
 | Incumbent | Price, feature parity, trust | Signal stability and depth |
 
 The comparator also sets the Setup's length. A greenfield comparator needs more explanation. A known competitor needs less.
+
+Sometimes the comparator is a crowd of lookalikes. When relabeled tools all claim your category, name what you are not and give the buyer a question that separates them. Only do this if your product passes the question. `ins_agent-washing-as-buyer-confusion-surface`
 
 ### 6. Build the value matrix per persona, not per feature.
 
@@ -151,6 +162,8 @@ Then expand to two or three sentences for sales decks and email signatures. The 
 
 This is Anthony Pierri's homepage rule: lead with the use case, the current alternative, and the result, not with vision or abstract benefits. `ins_homepage-five-second-trinity`
 
+Belief comes second here. Sinek and Jiwa argue for opening with why you exist. That holds where identity is part of the purchase. On a B2B hero, give use case, alternative and result, and keep the belief for the problem section and the founder's voice. `con_why-first-vs-use-case-first`
+
 ### 8. Map the capability layer. This is where copy hangs.
 
 For each feature you plan to highlight, define what the user does with it. The capability bridges feature to benefit. Copy hangs off capabilities, not features.
@@ -166,6 +179,12 @@ The emotional frame is not decoration. At larger contract sizes, the buyer is re
 > `ins_b2b-buyer-emotion-personal-stakes`
 
 The capability layer also tells you what to demo. Not the feature. The user doing something with the feature. Show the user acting, not the interface existing.
+
+For AI products, say what the team can now do. Do not say whom it replaces. Replacement framing wins attention, then meets resistance from the people who have to adopt the product. The finding does not hold where no people remain in the workflow, where the buyer is openly purchasing a headcount cut, or where you sell straight to the worker. `ins_indig-ai-substitution-positioning-harm`
+
+> "Selling AI as a replacement wins short-term attention and costs you long-term credibility with the buyers and employees you need."
+> · Kevin Indig, Stop trying to replace people with AI, 2026-06-22
+> `ins_indig-ai-substitution-positioning-harm`
 
 ### 9. Build the messaging house. Exactly three pillars.
 
@@ -194,6 +213,8 @@ The company story is the strategy. When the sales deck, the homepage, and releas
 
 Set a monthly audit: compare the sales deck, the homepage hero, and the most recent release notes. Do they share the same problem framing and the same differentiator claim? When they diverge, fix it before the next campaign launches. `pat_narrative-as-strategy`
 
+Write one line for how you want other people to describe you, and carry it off your site. Assistants learn a brand from reviews, mentions and podcasts more than from its own copy, and may cite a founder's argument on YouTube or Reddit before the same essay on your domain. Publish the category point of view where it will be read, then bring it home. `ins_llms-learn-from-the-world` `ins_canonical-pov-on-third-party-first` `pat_ai-answers-name-specific-positions`
+
 ### 11. Generate three or more angles. Evaluate before choosing.
 
 The core narrative has one Setup. The angle is how you enter the conversation. Different anchors work for different personas and different awareness levels.
@@ -212,6 +233,14 @@ For outbound channels, the relevance equation is the same triage: who they are, 
 > "Persona + Trigger + Value = Relevant Message."
 > · John Barrows, Messaging Equation and personalization tiers, 2026-03-03
 > `ins_messaging-equation-personalization-tiers`
+
+Add a question angle for outbound. A peer asking about a specific cost draws less resistance than an expert asserting a fix: greeting, one observation about the prospect, one real question, no pitch. `ins_equal-positioning-not-expert`
+
+Title by reader. A page meant to be retrieved for a question should state the answer in its headline. A post or subject line meant to stop a person can break the pattern. `con_answer-headlines-vs-pattern-interrupts`
+
+> "A clever line that doesn't say what the article teaches doesn't work on AI."
+> · Mike Taylor, How to Get AI Agents to Recommend Your Articles, 2026-10-27
+> `ins_taylor-ai-agents-answer-framing`
 
 ### 12. Structure the homepage problem-led, not solution-led.
 
@@ -254,11 +283,19 @@ Buyers default to perceiving comparable features across competitors. Gartner nam
 
 Before the homepage goes live, test the hero with five people outside your team. Ask them: what does this product do, who is it for, and what does it replace? If they cannot answer all three from the hero alone, rewrite it. If the differentiators land internally but not externally, you positioned for yourselves, not for buyers. `pat_differentiation-vs-sameness`
 
+Run the brand-swap test first, since it costs a minute. Put a competitor's name on each headline and pillar. Rewrite any line that still reads true. Draft the claim yourself and let a model edit it, because everyone drafting with the same model ends up sounding alike. `pat_same-tool-same-message`
+
+> "If you replaced your brand with a competitor's, would the content still be just as useful?"
+> · Aleyda Solis, Google Search Spam Updates Use AI To Find AI Spam, 2026-10-05
+> `ins_solis-commodity-content-brand-swap`
+
 ### 15. Build the rollout tracker. Phase by business impact.
 
 Every page needs updating, but not all at once. Score each page by traffic × conversion impact × revenue importance. Update the highest-impact pages first.
 
 Build a tracker with four columns: page, current messaging score (1 to 3), new version status, owner plus ETA. Review weekly until rollout completes. This is not a waterfall. Update pages as they are ready, not in one batch.
+
+The tracker does not close when the rollout does. Every release renames or changes something, and stale screenshots and claims pile up. Date each asset and check it against the current product after each release. `ins_marketing-debt-compounds-after-every-sprint`
 
 ### 16. Test in live pitches. Messaging is theory until a real buyer hears it.
 
@@ -287,6 +324,8 @@ The sales team detects messaging failure months before any dashboard does. Build
 - Hero tested with 5 external observers before publishing.
 - Live-pitch test (3–5 calls) completed before publishing.
 - Monthly narrative-drift audit is scheduled with a named owner.
+- No headline or pillar still reads true with a competitor's name on it.
+- AI product copy says what the team can do, not whom it replaces.
 
 ## What goes wrong
 
@@ -301,6 +340,9 @@ The sales team detects messaging failure months before any dashboard does. Build
 - **Skipping the rollout tracker.** Messaging gets written but never deployed page by page.
 - **No narrative-drift audit.** The sales deck, homepage, and release notes diverge within a quarter. Catch it monthly. `pat_narrative-as-strategy`
 - **Skipping the rep-input loop.** Sales hears messaging failures in language first, months before dashboards. `pat_frontline-as-pmm-substrate`
+
+- **Replacement framing.** The people who must use the product read it as a threat. `ins_indig-ai-substitution-positioning-harm`
+- **Borrowed voice.** Model-drafted lines that any rival could publish. `pat_same-tool-same-message`
 
 ## What you get
 

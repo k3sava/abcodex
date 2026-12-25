@@ -3,12 +3,13 @@ id: pb_positioning-document
 title: Build a positioning document from customer evidence to live validation
 maintained_by: codex maintainers
 captured_date: 2026-05-01
+updated_date: 2026-12-25
 depth: full
 domain: [positioning, gtm, pmm]
-uses_cards: [ins_jtbd-interviews-surface-customer-language, ins_no-decision-is-the-real-competitor, ins_nicolas-cole-voc-mirroring-beats-paraphrase, ins_market-to-product-product-to-market, ins_doshi-truth-one-level-down, ins_different-better-and-matters, ins_neumeier-onlyness-test, ins_trott-point-of-sameness, ins_trott-niche-at-scale, ins_worldview-led-marketing, ins_company-story-is-the-strategy, ins_b2b-buyer-emotion-personal-stakes, ins_homepage-five-second-trinity, ins_sameness-perception-is-the-differentiation-barrier, ins_test-positioning-in-live-sales-pitch, ins_sales-team-detects-positioning-failure-first, ins_judgment-doesnt-compress, ins_pierri-ai-positioning-needs-human-checkpoints]
-uses_patterns: [pat_diagnose-before-execute, pat_buyer-mindset-not-product-features, pat_status-quo-is-the-competitor, pat_differentiation-vs-sameness, pat_narrative-as-strategy, pat_frontline-as-pmm-substrate, pat_execution-cheap-judgement-scarce, pat_verification-as-human-job]
+uses_cards: [ins_jtbd-interviews-surface-customer-language, ins_no-decision-is-the-real-competitor, ins_nicolas-cole-voc-mirroring-beats-paraphrase, ins_market-to-product-product-to-market, ins_doshi-truth-one-level-down, ins_different-better-and-matters, ins_neumeier-onlyness-test, ins_trott-point-of-sameness, ins_trott-niche-at-scale, ins_worldview-led-marketing, ins_company-story-is-the-strategy, ins_b2b-buyer-emotion-personal-stakes, ins_homepage-five-second-trinity, ins_sameness-perception-is-the-differentiation-barrier, ins_test-positioning-in-live-sales-pitch, ins_sales-team-detects-positioning-failure-first, ins_judgment-doesnt-compress, ins_pierri-ai-positioning-needs-human-checkpoints, ins_pattern-of-pain-customer-research, ins_sales-truth-stratified-not-bulk, ins_dunford-ai-positioning-signals-noisier, ins_jtbd-personas-not-demographics, ins_positioning-is-the-answer-not-the-work, ins_dunford-market-pov-ai-uncertainty, ins_mollick-ai-moat-same-outputs, ins_five-disagreements-cmo-cro-pmm, ins_early-stage-pmms-know-there, ins_positioning-is-a-business-identity-decision, ins_dunford-positioning-ai-capability-shifts]
+uses_patterns: [pat_diagnose-before-execute, pat_buyer-mindset-not-product-features, pat_status-quo-is-the-competitor, pat_differentiation-vs-sameness, pat_narrative-as-strategy, pat_frontline-as-pmm-substrate, pat_execution-cheap-judgement-scarce, pat_verification-as-human-job, pat_same-tool-same-message, pat_ai-answers-name-specific-positions, pat_buyer-frames-you-before-first-contact]
 uses_contradictions: [con_no-decision-vs-named-competitor]
-originating_operators: [april-dunford, anthony-pierri, martina-lauchengco, ayo-omojola, bob-moesta, andy-raskin, marty-neumeier, seth-godin, dave-trott, shreyas-doshi, nicolas-cole, kevin-indig, dave-gerhardt, gartner]
+originating_operators: [april-dunford, anthony-pierri, martina-lauchengco, ayo-omojola, bob-moesta, andy-raskin, marty-neumeier, seth-godin, dave-trott, shreyas-doshi, nicolas-cole, kevin-indig, dave-gerhardt, gartner, hiten-shah, adrienne-barnes, emily-kramer, ethan-mollick, anna-tankel, amulya-vadrevu, aatir-abdul-rauf]
 ---
 
 # Build a positioning document from customer evidence to live validation
@@ -17,7 +18,7 @@ Positioning is a bet you commit to, not a thing you A/B test. You can test copy.
 
 Every downstream decision rests on the positioning you commit to: homepage, sales deck, campaign brief, onboarding sequence. Getting it right before you build all that is an order of magnitude cheaper than retrofitting it after. The cheap part now is producing the artifacts. The slow, load-bearing part is the judgment about which buyer, which alternative, which frame. `pat_execution-cheap-judgement-scarce`
 
-This playbook is a 14-step pipeline from raw customer evidence to a published positioning document and live validation. It takes three to four weeks for a PMM with access to customers and the sales floor. Compress it and you skip the steps that produce the non-obvious insight. Stretch it and you're analyzing instead of acting.
+This playbook is a 15-step pipeline from raw customer evidence to a published positioning document and live validation. It takes three to four weeks for a PMM with access to customers and the sales floor. Compress it and you skip the steps that produce the non-obvious insight. Stretch it and you're analyzing instead of acting.
 
 ## When to use
 
@@ -69,6 +70,10 @@ After 5–10 interviews, highlight every phrase that appears across multiple buy
 > · Nicolas Cole, Build and Launch a VOC Landing Page, 2026-05-07
 > `ins_nicolas-cole-voc-mirroring-beats-paraphrase`
 
+When an interviewee names a problem, stay on it and ask why before you move on. Ask for stories, keep your own talking to 10-20% of the time, and repeat back what you heard so they can correct it. `ins_pattern-of-pain-customer-research`
+
+If you have call recordings, split them into won and lost, take the most recent 20 of each, pull the five strongest signals per call, and let a person who knows the deals find the pattern. Theming every transcript at once surfaces what is frequent, not what decided the deal. `ins_sales-truth-stratified-not-bulk`
+
 ### 3. Map the full alternative set. Include doing nothing.
 
 For every group of competitors or alternatives, ask: what would our best customers do if this product didn't exist? The answers cluster into four types: direct competitors, adjacent tools that partially solve it, manual processes (spreadsheets, hiring, building internally), and doing nothing.
@@ -84,6 +89,8 @@ When 40-60% of buyers who passed on you made no decision at all, your real posit
 The pitch must first establish that the cost of the status quo is real and specific. Only then does arguing why your solution is better than alternatives become useful. Skip this step and you build messaging that wins competitive head-to-head deals while losing to inertia at twice the rate. The remedy for a status-quo loss is narrative and problem framing. The remedy for a competitive loss is a comparison and a differentiator. Treating one as the other sends the work in the wrong direction. `con_no-decision-vs-named-competitor`
 
 Cluster your alternatives into 3–5 groups. Each cluster becomes a lens for isolating your unique attributes in the next step. Include the status quo as an explicit cluster with its own description. What does "doing nothing" actually look like for this buyer? What's the daily cost? What breaks?
+
+Look hardest at the deals you won. A win interview tells you what the buyer believed the alternatives were. Since October 2026 Dunford has added one reason to keep checking: new AI tools make the real competitor harder to call, and teams often disagree on it. `ins_dunford-ai-positioning-signals-noisier`
 
 ### 4. Build buyer personas from interview data, not from job titles.
 
@@ -118,6 +125,8 @@ PMM's job runs in both directions. You bring the product to market (positioning,
 > "Product marketing's job is to bring the product to market and the market to the product."
 > · Martina Lauchengco, Loved: How to Rethink Marketing for Tech Products, 2022
 > `ins_market-to-product-product-to-market`
+
+Organize personas by the job the buyer is hiring for. Barnes reports never seeing a company need more than three to five that way, and every line in one should trace to a content, product, sales or support decision. Cut the lines that don't. `ins_jtbd-personas-not-demographics`
 
 ### 5. Isolate unique attributes. Apply the three-check filter.
 
@@ -184,6 +193,12 @@ The instinct to dominate the broadest possible audience is usually the wrong one
 
 One practical rule: don't name a new category before the market accepts it exists. The cost of educating buyers on what a category even is runs into millions of dollars of top-of-funnel investment. Most products that think they need a new category name actually need clearer positioning within an existing frame.
 
+Choose the product type and the comparator together, before you draft anything. A better version of a known thing, a vertical fit, a new way and a build-or-buy choice each get compared to something different. A new way is positioned against the old way or against doing nothing, not against other new entrants.
+
+> "If you position against the wrong comparator to the wrong audience, nothing else works."
+> · Emily Kramer, The MKT1 Guide to Positioning
+> `ins_positioning-is-the-answer-not-the-work`
+
 ### 8. Write the unique belief. The worldview, not the value prop.
 
 The unique belief is the philosophical ground your company stands on. It answers a different question than "what does your product do?" It answers: "what does this company believe about how the world should work?"
@@ -204,6 +219,8 @@ The belief is what makes the company internally consistent. The product decision
 
 Optionally layer a trend for urgency: "We believe X, and right now Y is happening, which makes this the right moment to act." Trend layering works for new-way and new-category positioning. It is less useful when the product fits a well-established category where buyers are already searching.
 
+In a market that is changing fast, add a point of view on where it is going. Buyers there fear backing the wrong future. Say what you believe the market will look like and why your product choices follow, in words a rep can say in a conversation. This is a belief about the market, not a roadmap promise. `ins_dunford-market-pov-ai-uncertainty`
+
 ### 9. Run the Onlyness test before you trust the differentiation.
 
 Before you commit the differentiation, stress-test it with one sentence: "Our brand is the only ___ that ___." The first blank is the category that uniquely identifies what you are. The second is the value that uniquely identifies what you do. If you cannot fill both with something genuinely different and genuinely valuable, the problem is not the wording. The problem is the business. `ins_neumeier-onlyness-test`
@@ -221,6 +238,12 @@ When the test passes, decide which differentiation type the evidence supports. T
 **By degree**: you are measurably better on a specific axis. "3x more calls per hour." "Deploys in 20 minutes, not 12 weeks." By degree is safer because it ties to proof. The risk is that without the proof, it reads like marketing noise.
 
 Most B2B software companies end up by-degree, because binary claims require architectural or philosophical choices that are hard to sustain. Pick whichever the evidence supports.
+
+Then swap in a competitor's name. If the sentence still reads true, it is not yours yet. Rivals using the same models on the same inputs reach the same claims, so the difference has to come from data, ways of working or judgment they lack. `pat_same-tool-same-message`
+
+> "A company whose AI gives the same answers as everyone else's has competed away its own moat."
+> · Ethan Mollick, The Organizational AI Gap, 2026-11-30
+> `ins_mollick-ai-moat-same-outputs`
 
 ### 10. Write the positioning statement. All four questions, answered.
 
@@ -240,6 +263,12 @@ Validate against Pierri's four questions. The statement must answer all four fro
 The same trinity governs the homepage hero you'll build in step 12: the specific use case, the alternative the buyer is using today, and the result, readable in roughly five seconds. `ins_homepage-five-second-trinity`
 
 If any of the four questions is unanswerable from the statement alone, the positioning is incomplete. Do not move to the messaging house until the statement is tight. The most common failure at this step: the champion is too broad ("sales teams") and the differentiator is unsubstantiated ("best-in-class AI").
+
+The statement is a business decision. The CEO and the revenue lead make the call with you, and marketing holds the pen. Expect them to pull in different directions on how wide to go, and settle it here. `ins_five-disagreements-cmo-cro-pmm` Product marketing can lead the work, but the vision has to come from the founder or CEO. `ins_early-stage-pmms-know-there`
+
+> "Positioning is a business identity decision, not a marketing artifact. ... If the CEO and revenue leaders aren't making that call with you, then it'll die pretty soon."
+> · Aatir Abdul Rauf, LinkedIn, 2026-04-10
+> `ins_positioning-is-a-business-identity-decision`
 
 ### 11. Build the messaging house. Three pillars, feature-level evidence under each.
 
@@ -277,6 +306,8 @@ Buyers default to perceiving comparable features across competitors. Gartner nam
 > "Buyer skepticism and the perception of 'sameness' will limit differentiation efforts if product marketers do not test their differentiators with external audiences."
 > · Gartner, Market Guide for B2B Message Testing, 2025
 > `ins_sameness-perception-is-the-differentiation-barrier`
+
+Check what the buyer reads before reaching your homepage. Ask the assistants your category questions and read how they describe you, then compare that with the statement. Assistants learn a brand largely from other people's pages, and they recommend the brands with depth in one category. Fix the description off your site as well as on it. `pat_ai-answers-name-specific-positions` `pat_buyer-frames-you-before-first-contact`
 
 ### 13. Test in live pitches. Messaging is theory until a real buyer hears it.
 
@@ -323,6 +354,18 @@ A note on the AI you'll use across this pipeline. Models compress the production
 
 Keep a human verifying every generated claim against the source interview before it enters the document. `pat_verification-as-human-job`
 
+### 15. Review every quarter, and change the positioning only when the value changes.
+
+Since October 2026 the guidance is a quarterly positioning check, because AI has shortened the time between competitive shifts. An annual review is now too slow where the alternatives keep changing. `ins_dunford-ai-positioning-signals-noisier` The monthly drift audit in step 14 is separate: it checks that your surfaces agree with each other. The quarterly review checks that they are still right.
+
+When a new capability ships, ask three things. Is it the same customer, in the same decision, with the same alternatives? If yes, update the messaging and leave the positioning alone. If it opens a different buying context, a different competitive set or a different outcome, reposition. `ins_dunford-positioning-ai-capability-shifts`
+
+> "Tilt too far into the future, and your deals will get delayed. Stick too much with what you have today, and you risk looking like a legacy offering."
+> · April Dunford, Shifting Positioning When AI Capabilities are Rapidly Changing, 2026-09-03
+> `ins_dunford-positioning-ai-capability-shifts`
+
+Read the answer by segment. Early adopters already compare you with newer tools, mainstream buyers do not, and a message that works on one group can hurt with the other.
+
 ## Check your work
 
 - All customer interviews (minimum 5) completed before writing the positioning statement.
@@ -336,6 +379,9 @@ Keep a human verifying every generated claim against the source interview before
 - Hero copy tested with 5 external observers before publishing.
 - Live-pitch test (3–5 calls) completed before homepage or deck goes live.
 - Enablement plan exists, is dated, and has named owners.
+- The CEO and revenue lead made the positioning call.
+- The statement fails to read true with a competitor's name in it.
+- A quarterly review is booked with the three-question change test.
 
 ## What goes wrong
 
@@ -351,6 +397,9 @@ Keep a human verifying every generated claim against the source interview before
 - **Skipping the rep-input loop.** Treating the monthly narrative-drift audit as optional. Sales hears positioning failures in language first, months before dashboards. `pat_frontline-as-pmm-substrate`
 - **Autonomous AI across thin inputs.** Running models on many contradictory inputs without a checkpoint per stage produces fabrication, not analysis. `ins_pierri-ai-positioning-needs-human-checkpoints`
 
+- **Repositioning on every release.** Most new capability strengthens the value you already claim. Change the words, not the position. `ins_dunford-positioning-ai-capability-shifts`
+- **A claim anyone could make.** Shared tools produce shared sentences. `pat_same-tool-same-message`
+
 ## What you get
 
 1. ICP snapshot: 5–10 best customers analyzed, commonalities documented.
@@ -365,3 +414,4 @@ Keep a human verifying every generated claim against the source interview before
 10. Sales narrative brief: how the positioning statement maps to the discovery-to-close arc.
 11. Collateral audit scorecard: existing materials checked against the positioning.
 12. Monthly narrative-drift audit: scheduled, with a named owner.
+13. Quarterly positioning review: competitive changes, the three-question test, and the decision taken.
