@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:33:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:33:59 GMT</lastBuildDate>
+    <item>
+      <title>Faster building shortens plans, and agents need ways to check their own work</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-25/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards from Boris Cherny and Simon Willison: roadmaps shrink when building outruns planning, past bugs make good model tests, agents can judge audio as images, and open protocols spare solo builders the hosting bill.</description>
+    </item>
     <item>
       <title>AI search shifts the pages, and agents shift the users</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-24/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-26/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Four cards, one new operator. Eugene Yan&apos;s analysis of twelve public LLM benchmarks surfaces three structural failure modes in how evals are built and measured. Tom Tunguz names the fourth part of an AI software factory, the curator loop, as the step that makes compounding possible. Both sources were published November 22, 2026.</description>
-    </item>
-    <item>
-      <title>Measuring what changes, not what inflates: AI metrics, model inflection points, and the judgment gap</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-25/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-25/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Five cards, no new operators. Kevin Indig on why raw AI citation counts mislead and share is the meaningful measure. Simon Willison naming the second LLM inflection point: Fable-class models that build their own tools. Ethan Mollick on the self-evaluation gap at the frontier. Dan Shipper on why judgment stays scarce when generation becomes cheap. Chris Zukowski on what makes a game structurally resistant to cloning.</description>
     </item>
   </channel>
 </rss>

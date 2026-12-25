@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-24 · 5 insights
+### Latest · 2026-12-25 · 4 insights
 
-**AI search shifts the pages, and agents shift the users.** Five cards from Kevin Indig and Elena Verna: ChatGPT now cites product pages most, AI referrals follow the work week, falling logins may mean agents are working, services sell adoption, and agent supervision piles decisions on one person.
+**Faster building shortens plans, and agents need ways to check their own work.** Four cards from Boris Cherny and Simon Willison: roadmaps shrink when building outruns planning, past bugs make good model tests, agents can judge audio as images, and open protocols spare solo builders the hosting bill.
 
-[Read what landed →](insight-library/daily/2026-12-24.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-25.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1477** insight cards
+- **1481** insight cards
 - **592** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
