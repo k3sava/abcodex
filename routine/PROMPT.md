@@ -51,10 +51,18 @@ well-attributed cards beats a large batch with one fabricated quote.
      `ins_<slug>` id and names every operator. `insights_added` covers the full
      day, not just this run.
 
+4b. **Weekly synthesis.** Read the date in `insight-library/synthesis/LAST-RUN.md`.
+   If it is seven or more days before today, read `routine/SYNTHESIS.md` and do
+   what it says now, before step 5. It turns the cards into patterns,
+   contradictions and updated playbooks. If the date is more recent, skip this.
+
 5. **Build, validate, commit.**
    - Run `node scripts/validate.mjs`. It MUST pass. Fix cards until it does.
    - Run `STRICT=1 node scripts/voice-lint.mjs` and fix any em dashes or
      kill-list words it flags.
+   - After you commit and before you push, run `node scripts/leak-scan.mjs`. It
+     must print clean. It blocks secrets, key files, local machine paths and
+     personal email addresses. Fix the commit until it passes.
    - Run `bash scripts/build-all.sh` to regenerate `INDEX.json`, `latest.json`,
      the README markers, and `docs/`. If an optional sub-step fails on a missing
      native dependency, run `npm install` once and retry; if it still fails on a
@@ -89,7 +97,7 @@ well-attributed cards beats a large batch with one fabricated quote.
 ## What success looks like
 
 `node scripts/validate.mjs` passes, `STRICT=1 node scripts/voice-lint.mjs` is
-clean, 3 to 7 new well-attributed insight cards exist with a daily release log
+clean, the weekly synthesis has run if it was due, 3 to 7 new well-attributed insight cards exist with a daily release log
 that links them, and the change is committed and pushed (CI validates and
 publishes it; no human review). If a scan day
 turns up nothing that clears the bar, write a short daily release log saying so
