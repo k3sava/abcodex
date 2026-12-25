@@ -5,9 +5,11 @@ maintained_by: codex maintainers
 captured_date: 2026-05-01
 depth: full
 domain: [launch, gtm, pmm]
-uses_cards: [ins_ashley-bass-intake-interview-guide-for-pmm-gtm-alignment, ins_rory-woodbridge-launch-tier-not-debate, ins_ai-native-launch-triage-not-fewer-gates, ins_james-doman-pmm-curate-not-process-launches, ins_james-doman-feature-launch-attention-scarcity, ins_maddy-hirshan-fewer-larger-launches-always-on-gtm, ins_amanda-groves-kill-a-product-launch, ins_lead-major-repositioning-pivots-over, ins_company-story-is-the-strategy, ins_supriya-vs-say-it-out-loud-test, ins_test-positioning-in-live-sales-pitch, ins_ux-change-target-emotion-is-relief, ins_nat-lia-kimli-kov-product-launches-fail-due-to-tooling-not-strategy, ins_pmm-activates-five-teams-not-two, ins_translate-pmm-activities-to-exec-speak, ins_sales-team-detects-positioning-failure-first, ins_maja-voje-strip-what-doesnt-compound, ins_homepage-five-second-trinity]
-uses_patterns: [pat_diagnose-before-execute, pat_strip-what-doesnt-compound, pat_subtraction-first-operating-discipline, pat_frontline-as-pmm-substrate, pat_narrative-as-strategy, pat_buyer-mindset-not-product-features, pat_execution-cheap-judgement-scarce, pat_verification-as-human-job]
-originating_operators: [rory-woodbridge, aatir-abdul-rauf, james-doman, james-doman-pipe, maddy-hirshan, emily-pick, nat-lia-kimli-kov, ashley-bass, supriya-vs, maja-voje, yi-lin-pei, amanda-groves, april-dunford]
+uses_cards: [ins_ashley-bass-intake-interview-guide-for-pmm-gtm-alignment, ins_rory-woodbridge-launch-tier-not-debate, ins_ai-native-launch-triage-not-fewer-gates, ins_james-doman-pmm-curate-not-process-launches, ins_james-doman-feature-launch-attention-scarcity, ins_maddy-hirshan-fewer-larger-launches-always-on-gtm, ins_amanda-groves-kill-a-product-launch, ins_lead-major-repositioning-pivots-over, ins_company-story-is-the-strategy, ins_supriya-vs-say-it-out-loud-test, ins_test-positioning-in-live-sales-pitch, ins_ux-change-target-emotion-is-relief, ins_nat-lia-kimli-kov-product-launches-fail-due-to-tooling-not-strategy, ins_pmm-activates-five-teams-not-two, ins_translate-pmm-activities-to-exec-speak, ins_sales-team-detects-positioning-failure-first, ins_maja-voje-strip-what-doesnt-compound, ins_homepage-five-second-trinity, ins_employee-retention-shipping-gate, ins_persistence-channels-vs-hit-or-miss, ins_zukowski-nextfest-momentum-beats-base, ins_zukowski-demo-unlocks-widget-discovery, ins_fracchia-creator-cohort-measurement, ins_castillo-influencer-context-conversion, ins_isenberg-vibe-revenue]
+uses_patterns: [pat_diagnose-before-execute, pat_strip-what-doesnt-compound, pat_subtraction-first-operating-discipline, pat_frontline-as-pmm-substrate, pat_narrative-as-strategy, pat_buyer-mindset-not-product-features, pat_execution-cheap-judgement-scarce, pat_verification-as-human-job, pat_build-the-base-before-the-launch, pat_meet-buyers-where-they-are-already-looking, pat_judge-creators-by-paying-buyers]
+uses_contradictions: [con_compounding-base-vs-designed-surprise]
+updated_date: 2026-12-25
+originating_operators: [rory-woodbridge, aatir-abdul-rauf, james-doman, james-doman-pipe, maddy-hirshan, emily-pick, cat-wu, julian-shapiro, chris-zukowski, kristin-fracchia, jake-castillo, greg-isenberg, nat-lia-kimli-kov, ashley-bass, supriya-vs, maja-voje, yi-lin-pei, amanda-groves, april-dunford]
 ---
 
 # Run a tiered launch that matches effort to impact
@@ -72,6 +74,8 @@ The speed advantage is in the scoring step, not in the launch step. One scoring 
 > `ins_maja-voje-strip-what-doesnt-compound`
 
 Rank your launch motions by compounding effect. Tier 1 should hold steady in count even as ship rate climbs. If the number of Tier 1 launches per quarter rises with every productivity gain, your triage is broken. `pat_strip-what-doesnt-compound`
+
+Before a feature gets a public date, check that a first cohort has come back to it. Anthropic's Claude Code releases only the features its own staff keep using. `ins_employee-retention-shipping-gate` Your own team works as that cohort only if it does the same job as the buyer. Otherwise use a beta group that does.
 
 ### 4. Consider bundling small releases into one larger launch.
 
@@ -141,6 +145,10 @@ Build the rep-input loop into the launch from day one. `pat_frontline-as-pmm-sub
 
 ### 9. Wire the tooling so you can measure, then coordinate go-live.
 
+Count the base the launch will land on before you fix the date: list, followers, community, open trials. A front page on a launch site does not build on the last one, while a newsletter or search audience does. `ins_persistence-channels-vs-hit-or-miss` On Steam, the best result came from a large following plus a push in the final two weeks. `ins_zukowski-nextfest-momentum-beats-base` `pat_build-the-base-before-the-launch` A surprising stunt can add to that base but should not stand in for it. `con_compounding-base-vs-designed-surprise`
+
+Pick channels by where the buyer is when the need is live. One game earned 36,946 wishlists from a Steam store widget and 769 from YouTube Shorts. `ins_zukowski-demo-unlocks-widget-discovery` `pat_meet-buyers-where-they-are-already-looking` If creators are in the mix, read their comments first to see what their viewers are thinking about. `ins_castillo-influencer-context-conversion` Then judge the spend as a monthly cohort of paying customers, not post by post. `ins_fracchia-creator-cohort-measurement` `pat_judge-creators-by-paying-buyers`
+
 Launches fail on tooling more often than on strategy. When PMMs rely on email blasts, spreadsheet segments, dev-dependent in-app announcements, and delayed reviews, they lose the ability to iterate while the launch is live. `ins_nat-lia-kimli-kov-product-launches-fail-due-to-tooling-not-strategy`
 
 Before go-live, wire the instrumentation: real-time segments, self-serve in-app flows, triggered emails, and direct metric tracking. The point is to move from "we shipped it" to "did it actually move the metric we cared about?" `ins_nat-lia-kimli-kov-product-launches-fail-due-to-tooling-not-strategy` Read the dashboards product already runs before building new ones. If a metric is missing, file a one-line ask. Do not duplicate instrumentation.
@@ -168,6 +176,8 @@ Report the result as a business outcome, not an activity. "Led the launch" is an
 > · Yi Lin Pei, LinkedIn, 2026-04-10
 > `ins_translate-pmm-activities-to-exec-speak`
 
+Add a check at months three to six for new products, AI ones above all. Sales that come from novelty can look like product fit for the first 60 days and then fall away. Read cohort usage at month five against month one before you call the launch a success. `ins_isenberg-vibe-revenue`
+
 Name the substrate update list at kick-off and close it at retro. What does this launch promote back into the kill-list, the voice rules, the battlecards, the templates? A launch that does not feed the substrate guarantees the same mistakes next quarter.
 
 ## Check your work
@@ -180,6 +190,10 @@ Name the substrate update list at kick-off and close it at retro. What does this
 - Workflow-change launches target relief; UX change paired with a "where did X go?" FAQ.
 - Internal enablement complete before external go-live. Hard gate.
 - No two-bucket GA split.
+- A first cohort returned to the feature before the public date was set.
+- Base counted before the date; channels chosen by where the buyer is when the need is live.
+- Creator spend reviewed by monthly cohort of paying customers.
+- Month three to six cohort check booked.
 - Launch story said out loud and tested in 3 to 5 live pitches before go-live.
 - Pre-launch baseline captured 48h prior; attribution live 24h prior; in-app flows verified within 2h of each phase.
 - KPIs measured on three tiers: conversion, adoption, revenue. No vanity metrics.
@@ -198,6 +212,8 @@ Name the substrate update list at kick-off and close it at retro. What does this
 - **Assets shipped but never activated.** In-app tours toggled off. Verify every flow within 2h of phase launch. `pat_verification-as-human-job`
 - **No pre-launch baseline.** Post-launch metrics become uninterpretable. Capture 48h prior.
 - **Overloading channels.** Ten thin channels instead of one to three effective ones. Buyers have no attention left. `ins_james-doman-feature-launch-attention-scarcity`
+- **Launching to no base.** A launch-day spike with nothing built before it, and nothing left after. `pat_build-the-base-before-the-launch`
+- **Calling it too early.** First-month sales read as fit when they were curiosity. `ins_isenberg-vibe-revenue`
 - **Go-live treated as the finish line.** No post-launch plan, no customer interviews, no asset refresh.
 - **Reporting activities, not outcomes.** "Led the launch" buys no influence. Translate to a business number. `ins_translate-pmm-activities-to-exec-speak`
 - **Substrate not updated post-launch.** The same mistakes recur next quarter.
