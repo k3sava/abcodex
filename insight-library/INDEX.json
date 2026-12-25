@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-24T01:33:25.182Z",
+  "generated_at": "2026-12-25T01:33:56.454Z",
   "counts": {
-    "insights": 1477,
+    "insights": 1481,
     "operators": 592,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 207
+    "daily": 208
   },
   "latest_daily": {
-    "path": "daily/2026-12-24.md",
-    "date": "2026-12-24",
-    "title": "AI search shifts the pages, and agents shift the users",
-    "summary": "Five cards from Kevin Indig and Elena Verna: ChatGPT now cites product pages most, AI referrals follow the work week, falling logins may mean agents are working, services sell adoption, and agent supervision piles decisions on one person.",
+    "path": "daily/2026-12-25.md",
+    "date": "2026-12-25",
+    "title": "Faster building shortens plans, and agents need ways to check their own work",
+    "summary": "Four cards from Boris Cherny and Simon Willison: roadmaps shrink when building outruns planning, past bugs make good model tests, agents can judge audio as images, and open protocols spare solo builders the hosting bill.",
     "sources": [
-      "https://www.growth-memo.com/p/citation-churn",
-      "https://elenaverna.com/p/my-predictions-for-b2b-in-2027"
+      "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "https://simonwillison.net/2026/Dec/24/dbshare-town/"
     ],
     "insights_added": [
-      "ins_indig-chatgpt-product-pages-now-most-cited",
-      "ins_indig-compare-ai-referrals-on-the-same-weekday",
-      "ins_verna-declining-dau-may-mean-agents-do-the-work",
-      "ins_verna-ai-adoption-gap-makes-services-a-revenue-line",
-      "ins_verna-agent-work-concentrates-decisions-on-one-person"
+      "ins_cherny-roadmaps-shrink-when-building-outruns-planning",
+      "ins_cherny-replay-old-bug-to-test-new-model",
+      "ins_willison-agent-judges-audio-by-rendering-it-as-image",
+      "ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -6156,6 +6156,59 @@
       ],
       "raw_ref": "",
       "title": "AI-generated production code needs denser automated quality gates than human-written code, not fewer"
+    },
+    {
+      "path": "insights/ins_cherny-replay-old-bug-to-test-new-model.md",
+      "id": "ins_cherny-replay-old-bug-to-test-new-model",
+      "operator": "Boris Cherny",
+      "operator_role": "Head of Claude Code, Anthropic",
+      "co_operators": [],
+      "source_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source_type": "essay",
+      "source_title": "We are entering the software singularity",
+      "source_date": "2026-12-21",
+      "captured_date": "2026-12-25",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "workflow",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 5 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "A real production bug makes a better test for a new model than a public benchmark"
+    },
+    {
+      "path": "insights/ins_cherny-roadmaps-shrink-when-building-outruns-planning.md",
+      "id": "ins_cherny-roadmaps-shrink-when-building-outruns-planning",
+      "operator": "Boris Cherny",
+      "operator_role": "Head of Claude Code, Anthropic",
+      "co_operators": [],
+      "source_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source_type": "essay",
+      "source_title": "We are entering the software singularity",
+      "source_date": "2026-12-21",
+      "captured_date": "2026-12-25",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "process-cadence",
+        "strategy-bets"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 3, source: 5 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Long roadmaps stop paying off once building gets faster than planning"
     },
     {
       "path": "insights/ins_cherny-roi-benchmark-engineer-labor.md",
@@ -38047,6 +38100,32 @@
       "title": "An AI coding agent can convert a production ML model across frameworks and deploy it to the browser without specialist knowledge"
     },
     {
+      "path": "insights/ins_willison-agent-judges-audio-by-rendering-it-as-image.md",
+      "id": "ins_willison-agent-judges-audio-by-rendering-it-as-image",
+      "operator": "Simon Willison",
+      "operator_role": "Co-creator of Django; creator of Datasette; prolific open-source developer",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source_type": "essay",
+      "source_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source_date": "2026-12-21",
+      "captured_date": "2026-12-25",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "workflow",
+      "score": "{ originality: 4, specificity: 4, evidence: 3, transferability: 4, source: 5 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "An agent that cannot hear its own audio can check it by turning the sound into a picture"
+    },
+    {
       "path": "insights/ins_willison-agent-research-spend-surge.md",
       "id": "ins_willison-agent-research-spend-surge",
       "operator": "Simon Willison",
@@ -38454,6 +38533,32 @@
       ],
       "raw_ref": "",
       "title": "GPT-6.3 Astra creates video by writing a custom animation engine in code, not by invoking a video generation model"
+    },
+    {
+      "path": "insights/ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files.md",
+      "id": "ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files",
+      "operator": "Simon Willison",
+      "operator_role": "Co-creator of Django; creator of Datasette; prolific open-source developer",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source_type": "post",
+      "source_title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source_date": "2026-12-24",
+      "captured_date": "2026-12-25",
+      "domain": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "strategy-bets"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 3, specificity: 3, evidence: 3, transferability: 3, source: 5 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Building a sharing service on an open protocol means the builder never hosts the files"
     },
     {
       "path": "insights/ins_willison-auto-mode-blocks-self-remediation.md",
@@ -58793,6 +58898,27 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-25.md",
+      "date": "2026-12-25",
+      "title": "Faster building shortens plans, and agents need ways to check their own work",
+      "summary": "Four cards from Boris Cherny and Simon Willison: roadmaps shrink when building outruns planning, past bugs make good model tests, agents can judge audio as images, and open protocols spare solo builders the hosting bill.",
+      "sources": [
+        "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+      ],
+      "insights_added": [
+        "ins_cherny-roadmaps-shrink-when-building-outruns-planning",
+        "ins_cherny-replay-old-bug-to-test-new-model",
+        "ins_willison-agent-judges-audio-by-rendering-it-as-image",
+        "ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-24.md",
       "date": "2026-12-24",

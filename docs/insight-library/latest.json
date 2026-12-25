@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T01:33:25.220Z",
+  "generated_at": "2026-12-25T01:33:56.479Z",
   "latest_daily": {
-    "path": "daily/2026-12-24.md",
-    "date": "2026-12-24",
-    "title": "AI search shifts the pages, and agents shift the users",
-    "summary": "Five cards from Kevin Indig and Elena Verna: ChatGPT now cites product pages most, AI referrals follow the work week, falling logins may mean agents are working, services sell adoption, and agent supervision piles decisions on one person.",
+    "path": "daily/2026-12-25.md",
+    "date": "2026-12-25",
+    "title": "Faster building shortens plans, and agents need ways to check their own work",
+    "summary": "Four cards from Boris Cherny and Simon Willison: roadmaps shrink when building outruns planning, past bugs make good model tests, agents can judge audio as images, and open protocols spare solo builders the hosting bill.",
     "sources": [
-      "https://www.growth-memo.com/p/citation-churn",
-      "https://elenaverna.com/p/my-predictions-for-b2b-in-2027"
+      "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "https://simonwillison.net/2026/Dec/24/dbshare-town/"
     ],
     "insights_added": [
-      "ins_indig-chatgpt-product-pages-now-most-cited",
-      "ins_indig-compare-ai-referrals-on-the-same-weekday",
-      "ins_verna-declining-dau-may-mean-agents-do-the-work",
-      "ins_verna-ai-adoption-gap-makes-services-a-revenue-line",
-      "ins_verna-agent-work-concentrates-decisions-on-one-person"
+      "ins_cherny-roadmaps-shrink-when-building-outruns-planning",
+      "ins_cherny-replay-old-bug-to-test-new-model",
+      "ins_willison-agent-judges-audio-by-rendering-it-as-image",
+      "ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -22,6 +22,27 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-25.md",
+      "date": "2026-12-25",
+      "title": "Faster building shortens plans, and agents need ways to check their own work",
+      "summary": "Four cards from Boris Cherny and Simon Willison: roadmaps shrink when building outruns planning, past bugs make good model tests, agents can judge audio as images, and open protocols spare solo builders the hosting bill.",
+      "sources": [
+        "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+      ],
+      "insights_added": [
+        "ins_cherny-roadmaps-shrink-when-building-outruns-planning",
+        "ins_cherny-replay-old-bug-to-test-new-model",
+        "ins_willison-agent-judges-audio-by-rendering-it-as-image",
+        "ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-24.md",
       "date": "2026-12-24",
@@ -612,30 +633,6 @@
       "operators_added": [
         "eugene-yan"
       ],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-25.md",
-      "date": "2026-11-25",
-      "title": "Measuring what changes, not what inflates: AI metrics, model inflection points, and the judgment gap",
-      "summary": "Five cards, no new operators. Kevin Indig on why raw AI citation counts mislead and share is the meaningful measure. Simon Willison naming the second LLM inflection point: Fable-class models that build their own tools. Ethan Mollick on the self-evaluation gap at the frontier. Dan Shipper on why judgment stays scarce when generation becomes cheap. Chris Zukowski on what makes a game structurally resistant to cloning.",
-      "sources": [
-        "https://www.growth-memo.com/p/denominaitor",
-        "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-        "https://every.to/context-window/what-s-left-for-humans-after-automation",
-        "https://howtomarketagame.com/2026/11/11/how-clone-proof-is-your-game-4-signs-to-check/"
-      ],
-      "insights_added": [
-        "ins_indig-citation-share-not-raw-count",
-        "ins_willison-fable-class-proactive-tools",
-        "ins_mollick-agi-self-evaluation-gap",
-        "ins_shipper-judgment-scarce-generation-cheap",
-        "ins_zukowski-emergent-appeal-blocks-cloning"
-      ],
-      "operators_added": [],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

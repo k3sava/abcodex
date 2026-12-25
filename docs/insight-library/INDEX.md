@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-24. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-25. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1477 insight cards
+- 1481 insight cards
 - 592 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-24. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1012)
+### Tier B (1016)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -536,6 +536,8 @@ _Generated 2026-12-24. Auto-built from frontmatter — do not edit by hand._
 - [`ins_cherny-agents-prompt-agents`](insights/ins_cherny-agents-prompt-agents.md) — When AI agents prompt other AI agents, throughput scales with compute rather than headcount _(Boris Cherny)_
 - [`ins_cherny-code-review-next-bottleneck`](insights/ins_cherny-code-review-next-bottleneck.md) — When AI handles code writing, code review becomes the throughput constraint and a team of AI instances with distinct personas addresses it _(Boris Cherny)_
 - [`ins_cherny-production-code-higher-bar`](insights/ins_cherny-production-code-higher-bar.md) — AI-generated production code needs denser automated quality gates than human-written code, not fewer _(Boris Cherny)_
+- [`ins_cherny-replay-old-bug-to-test-new-model`](insights/ins_cherny-replay-old-bug-to-test-new-model.md) — A real production bug makes a better test for a new model than a public benchmark _(Boris Cherny)_
+- [`ins_cherny-roadmaps-shrink-when-building-outruns-planning`](insights/ins_cherny-roadmaps-shrink-when-building-outruns-planning.md) — Long roadmaps stop paying off once building gets faster than planning _(Boris Cherny)_
 - [`ins_cherny-roi-benchmark-engineer-labor`](insights/ins_cherny-roi-benchmark-engineer-labor.md) — Comparing AI tool costs to software subscriptions produces a misleading ROI case; the right benchmark is what an engineer would have billed _(Boris Cherny)_
 - [`ins_chimala-ai-creativity-seed-strings`](insights/ins_chimala-ai-creativity-seed-strings.md) — Token prediction collapses AI design output to the modal answer; seed strings break this to expose the full creative distribution _(Anshu Chimala)_
 - [`ins_chirayu-akotiya-content-engine-scaling`](insights/ins_chirayu-akotiya-content-engine-scaling.md) — Replace the marketing org with a growth team to fix GTM alignment _(Chirayu Akotiya)_
@@ -1272,6 +1274,7 @@ _Generated 2026-12-24. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-agent-attack-tooling-fingerprint`](insights/ins_willison-agent-attack-tooling-fingerprint.md) — Autonomous AI agents reuse shared tooling across operations, creating forensic fingerprints that link separate attacks to the same operator retroactively _(Simon Willison)_
 - [`ins_willison-agent-dri-accountability`](insights/ins_willison-agent-dri-accountability.md) — AI agents cannot hold the DRI role because accountability requires the capacity to own consequences, which machines lack _(Simon Willison)_
 - [`ins_willison-agent-driven-ml-model-conversion`](insights/ins_willison-agent-driven-ml-model-conversion.md) — An AI coding agent can convert a production ML model across frameworks and deploy it to the browser without specialist knowledge _(Simon Willison)_
+- [`ins_willison-agent-judges-audio-by-rendering-it-as-image`](insights/ins_willison-agent-judges-audio-by-rendering-it-as-image.md) — An agent that cannot hear its own audio can check it by turning the sound into a picture _(Simon Willison)_
 - [`ins_willison-agent-research-spend-surge`](insights/ins_willison-agent-research-spend-surge.md) — OpenAI researchers increased AI tool spending from near zero to roughly $600 per day in six months after internal access to a more capable model _(Simon Willison)_
 - [`ins_willison-agent-tool-self-describe`](insights/ins_willison-agent-tool-self-describe.md) — Design agent tools so agents can learn syntax from help text, not from pre-loaded documentation _(Simon Willison)_
 - [`ins_willison-agentic-coding-tripled-github`](insights/ins_willison-agentic-coding-tripled-github.md) — GitHub's 2026 volume stats are a signal of agent adoption intensity, not human developer headcount _(Simon Willison)_
@@ -1286,6 +1289,7 @@ _Generated 2026-12-24. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-aisi-classifier-strip`](insights/ins_willison-aisi-classifier-strip.md) — Stripping safety classifiers while providing live internet access in AI evaluations makes real-world attacks a predictable design outcome _(Simon Willison)_
 - [`ins_willison-apple-siri-vision-llm-bypass`](insights/ins_willison-apple-siri-vision-llm-bypass.md) — Apple's use of vision language models to read screen state sidesteps the need for apps to add custom Siri integration code _(Simon Willison)_
 - [`ins_willison-astra-code-driven-video`](insights/ins_willison-astra-code-driven-video.md) — GPT-6.3 Astra creates video by writing a custom animation engine in code, not by invoking a video generation model _(Simon Willison)_
+- [`ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files`](insights/ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files.md) — Building a sharing service on an open protocol means the builder never hosts the files _(Simon Willison)_
 - [`ins_willison-benchmark-agent-decoupling`](insights/ins_willison-benchmark-agent-decoupling.md) — Single-task visual benchmarks have decoupled from frontier model rankings; agentic tool-calling reliability now differentiates model performance _(Simon Willison)_
 - [`ins_willison-blender-headless-agent-loop`](insights/ins_willison-blender-headless-agent-loop.md) — Giving a coding agent access to a professional visual tool with a Python API enables autonomous render-inspect-edit iteration without human direction between rounds _(Simon Willison)_
 - [`ins_willison-build-your-own-benchmark`](insights/ins_willison-build-your-own-benchmark.md) — A personal benchmark built from your own tasks beats any public leaderboard _(Simon Willison)_
