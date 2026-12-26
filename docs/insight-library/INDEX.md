@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-25. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-26. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1481 insight cards
+- 1484 insight cards
 - 592 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-25. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1016)
+### Tier B (1019)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -705,11 +705,13 @@ _Generated 2026-12-25. Auto-built from frontmatter — do not edit by hand._
 - [`ins_husain-binary-over-likert`](insights/ins_husain-binary-over-likert.md) — Binary pass/fail annotation produces better quality than Likert scales by forcing judgment on uncertain cases _(Hamel Husain)_
 - [`ins_husain-decision-model-threshold-tuning`](insights/ins_husain-decision-model-threshold-tuning.md) — The default 0.50 eval threshold ignores your data and can miss all failures _(Hamel Husain)_
 - [`ins_husain-eval-premature-automation`](insights/ins_husain-eval-premature-automation.md) — Eval tooling anchors teams on generic automated metrics before they have examined enough outputs to know what actually fails _(Hamel Husain)_
+- [`ins_husain-generic-helpfulness-score-hides-real-failures`](insights/ins_husain-generic-helpfulness-score-hides-real-failures.md) — A generic helpfulness score can climb while users still fail at basic tasks _(Hamel Husain)_
 - [`ins_husain-harness-beats-model`](insights/ins_husain-harness-beats-model.md) — Production AI quality depends on the engineering harness around the model, not the model itself _(Hamel Husain)_
 - [`ins_husain-judge-context-rot`](insights/ins_husain-judge-context-rot.md) — Excess context in LLM judge prompts degrades accuracy; judges need only the evidence relevant to the specific failure _(Hamel Husain)_
 - [`ins_husain-model-cascade-routing`](insights/ins_husain-model-cascade-routing.md) — Route classification tasks to a small model when confident and a large model when uncertain to preserve accuracy while cutting inference cost _(Hamel Husain)_
 - [`ins_husain-product-before-evals`](insights/ins_husain-product-before-evals.md) — Most LLM evaluation failures trace to product design problems upstream of the model, not model capability _(Hamel Husain)_
 - [`ins_husain-read-benchmark-traces-before-trusting-score`](insights/ins_husain-read-benchmark-traces-before-trusting-score.md) — A public benchmark score is a claim you audit by reading its traces _(Hamel Husain)_
+- [`ins_husain-report-evals-as-a-story-not-a-dashboard`](insights/ins_husain-report-evals-as-a-story-not-a-dashboard.md) — Report evals to stakeholders as a story about one fixed failure, not as a dashboard _(Hamel Husain)_
 - [`ins_husain-retrieval-first-hierarchy`](insights/ins_husain-retrieval-first-hierarchy.md) — Optimize retrieval and context before touching systems, and post-train only after exhausting both _(Hamel Husain)_
 - [`ins_husain-shankar-criteria-drift`](insights/ins_husain-shankar-criteria-drift.md) — Automated eval agents cannot detect failures that require your product's definition of good user experience _(Hamel Husain)_
 - [`ins_husain-triage-before-eval-tooling`](insights/ins_husain-triage-before-eval-tooling.md) — Teams must annotate raw LLM traces to discover failure modes before applying automated evaluation _(Hamel Husain)_
@@ -803,6 +805,7 @@ _Generated 2026-12-25. Auto-built from frontmatter — do not edit by hand._
 - [`ins_levels-saas-build-not-buy-flip`](insights/ins_levels-saas-build-not-buy-flip.md) — Vibe-coding collapses custom tool build cost enough that recurring SaaS subscription costs now exceed one-time build cost for solo operators _(Pieter Levels)_
 - [`ins_lily-ray-about-page-ai-citation-multiplier`](insights/ins_lily-ray-about-page-ai-citation-multiplier.md) — A well-built About page earns more AI Overview citations than a homepage because AI systems prefer identity content over commercial copy _(Lily Ray)_
 - [`ins_lily-ray-aeo-seo-continuity`](insights/ins_lily-ray-aeo-seo-continuity.md) — The signals that earn blue-link rankings are the same ones that earn AI-generated answer citations, making AEO an extension of SEO discipline, not a replacement. _(Lily Ray)_
+- [`ins_lily-ray-aio-b2b-citations-shift-from-self-listicles-to-vendor-pages`](insights/ins_lily-ray-aio-b2b-citations-shift-from-self-listicles-to-vendor-pages.md) — Google AI Overviews stopped citing vendors' own "best software" listicles and now link straight to product pages _(Lily Ray)_
 - [`ins_lily-ray-external-trust-ai-search-durability`](insights/ins_lily-ray-external-trust-ai-search-durability.md) — Third-party recommendations of real people are more durable in AI search than any self-description, and the data on where AI search sources its citations explains why _(Lily Ray)_
 - [`ins_lily-ray-firsthand-experience-ai-overviews`](insights/ins_lily-ray-firsthand-experience-ai-overviews.md) — First-hand experience is a distinct AEO primitive that drives additional clicks from AI Overviews and AI Mode, not just an E-E-A-T input signal _(Lily Ray)_
 - [`ins_lily-ray-google-doc-change-early-warning`](insights/ins_lily-ray-google-doc-change-early-warning.md) — Google rewrites public quality guidelines weeks before major algorithm updates, producing seven observable signals practitioners can monitor _(Lily Ray)_

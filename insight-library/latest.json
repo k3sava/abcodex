@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-25T01:33:56.479Z",
+  "generated_at": "2026-12-26T01:32:57.909Z",
   "latest_daily": {
-    "path": "daily/2026-12-25.md",
-    "date": "2026-12-25",
-    "title": "Faster building shortens plans, and agents need ways to check their own work",
-    "summary": "Four cards from Boris Cherny and Simon Willison: roadmaps shrink when building outruns planning, past bugs make good model tests, agents can judge audio as images, and open protocols spare solo builders the hosting bill.",
+    "path": "daily/2026-12-26.md",
+    "date": "2026-12-26",
+    "title": "Measure the failure you can name, and read where AI engines now send citations",
+    "summary": "Three cards from Hamel Husain and Lily Ray: generic eval scores hide real failures, eval reports work better as stories, and Google AI Overviews moved from vendor listicles to product pages.",
     "sources": [
-      "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+      "https://www.linkedin.com/posts/hamelhusain_ive-seen-teams-celebrate-improving-their-activity-7541910716472102914-JoY7",
+      "https://www.linkedin.com/posts/hamelhusain_dont-give-stakeholders-a-dashboard-when-activity-7540823501830569984-E1TT",
+      "https://x.com/lilyraynyc/status/2133040923982332194"
     ],
     "insights_added": [
-      "ins_cherny-roadmaps-shrink-when-building-outruns-planning",
-      "ins_cherny-replay-old-bug-to-test-new-model",
-      "ins_willison-agent-judges-audio-by-rendering-it-as-image",
-      "ins_willison-atproto-lets-solo-builder-skip-hosting-shared-files"
+      "ins_husain-generic-helpfulness-score-hides-real-failures",
+      "ins_husain-report-evals-as-a-story-not-a-dashboard",
+      "ins_lily-ray-aio-b2b-citations-shift-from-self-listicles-to-vendor-pages"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -22,6 +21,26 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-26.md",
+      "date": "2026-12-26",
+      "title": "Measure the failure you can name, and read where AI engines now send citations",
+      "summary": "Three cards from Hamel Husain and Lily Ray: generic eval scores hide real failures, eval reports work better as stories, and Google AI Overviews moved from vendor listicles to product pages.",
+      "sources": [
+        "https://www.linkedin.com/posts/hamelhusain_ive-seen-teams-celebrate-improving-their-activity-7541910716472102914-JoY7",
+        "https://www.linkedin.com/posts/hamelhusain_dont-give-stakeholders-a-dashboard-when-activity-7540823501830569984-E1TT",
+        "https://x.com/lilyraynyc/status/2133040923982332194"
+      ],
+      "insights_added": [
+        "ins_husain-generic-helpfulness-score-hides-real-failures",
+        "ins_husain-report-evals-as-a-story-not-a-dashboard",
+        "ins_lily-ray-aio-b2b-citations-shift-from-self-listicles-to-vendor-pages"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-25.md",
       "date": "2026-12-25",
@@ -611,28 +630,6 @@
         "ins_shipper-attention-per-learning-unit"
       ],
       "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-26.md",
-      "date": "2026-11-26",
-      "title": "Where evals break and what compounds: grader failures, reliability gaps, and the factory step teams skip",
-      "summary": "Four cards, one new operator. Eugene Yan's analysis of twelve public LLM benchmarks surfaces three structural failure modes in how evals are built and measured. Tom Tunguz names the fourth part of an AI software factory, the curator loop, as the step that makes compounding possible. Both sources were published November 22, 2026.",
-      "sources": [
-        "https://eugeneyan.com/writing/public-evals",
-        "https://tomtunguz.com/what-kind-of-factory-will-you-build/"
-      ],
-      "insights_added": [
-        "ins_yan-eval-grader-errors-persist",
-        "ins_yan-pass-k-reliability-metric",
-        "ins_yan-eval-attention-bottleneck",
-        "ins_tunguz-curator-loop-compounding-factory"
-      ],
-      "operators_added": [
-        "eugene-yan"
-      ],
       "patterns_added": [],
       "playbooks_added": [],
       "patterns_updated": []

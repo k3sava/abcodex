@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:33:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:33:00 GMT</lastBuildDate>
+    <item>
+      <title>Measure the failure you can name, and read where AI engines now send citations</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-26/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-26/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Three cards from Hamel Husain and Lily Ray: generic eval scores hide real failures, eval reports work better as stories, and Google AI Overviews moved from vendor listicles to product pages.</description>
+    </item>
     <item>
       <title>Faster building shortens plans, and agents need ways to check their own work</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-25/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-27/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>Three cards. Lily Ray&apos;s November 20 SEJ essay documents where AI search actually sources trust: YouTube, Reddit, and individual LinkedIn voices dominate, while self-description gets cited but excluded. Aleyda Solis&apos;s Tech SEO Connect deck confirms AI sped up analysis without touching the 28% implementation rate. Dan Shipper&apos;s formula frames why teaching AI your taste fails unless the feedback loop pays you back in the same exchange.</description>
-    </item>
-    <item>
-      <title>Where evals break and what compounds: grader failures, reliability gaps, and the factory step teams skip</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-26/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-26/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Four cards, one new operator. Eugene Yan&apos;s analysis of twelve public LLM benchmarks surfaces three structural failure modes in how evals are built and measured. Tom Tunguz names the fourth part of an AI software factory, the curator loop, as the step that makes compounding possible. Both sources were published November 22, 2026.</description>
     </item>
   </channel>
 </rss>
