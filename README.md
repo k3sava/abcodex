@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-26 · 3 insights
+### Latest · 2026-12-27 · 4 insights
 
-**Measure the failure you can name, and read where AI engines now send citations.** Three cards from Hamel Husain and Lily Ray: generic eval scores hide real failures, eval reports work better as stories, and Google AI Overviews moved from vendor listicles to product pages.
+**Check the work twice, and read the labels and the markets with care.** Four cards: Drew Breunig on recheck plus cross-model review, Sebastian Raschka on a 35B label hiding 12 GiB, and Tom Tunguz on agent token growth and the 2026 security versus application split.
 
-[Read what landed →](insight-library/daily/2026-12-26.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-27.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1484** insight cards
+- **1488** insight cards
 - **592** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

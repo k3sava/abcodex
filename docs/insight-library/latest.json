@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-12-26T01:32:57.909Z",
+  "generated_at": "2026-12-27T01:33:25.761Z",
   "latest_daily": {
-    "path": "daily/2026-12-26.md",
-    "date": "2026-12-26",
-    "title": "Measure the failure you can name, and read where AI engines now send citations",
-    "summary": "Three cards from Hamel Husain and Lily Ray: generic eval scores hide real failures, eval reports work better as stories, and Google AI Overviews moved from vendor listicles to product pages.",
+    "path": "daily/2026-12-27.md",
+    "date": "2026-12-27",
+    "title": "Check the work twice, and read the labels and the markets with care",
+    "summary": "Four cards: Drew Breunig on recheck plus cross-model review, Sebastian Raschka on a 35B label hiding 12 GiB, and Tom Tunguz on agent token growth and the 2026 security versus application split.",
     "sources": [
-      "https://www.linkedin.com/posts/hamelhusain_ive-seen-teams-celebrate-improving-their-activity-7541910716472102914-JoY7",
-      "https://www.linkedin.com/posts/hamelhusain_dont-give-stakeholders-a-dashboard-when-activity-7540823501830569984-E1TT",
-      "https://x.com/lilyraynyc/status/2133040923982332194"
+      "https://x.com/dbreunig/status/2135606922183393497",
+      "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+      "https://tomtunguz.com/security-saves-saas/"
     ],
     "insights_added": [
-      "ins_husain-generic-helpfulness-score-hides-real-failures",
-      "ins_husain-report-evals-as-a-story-not-a-dashboard",
-      "ins_lily-ray-aio-b2b-citations-shift-from-self-listicles-to-vendor-pages"
+      "ins_breunig-recheck-and-cross-model-review-catch-basic-errors",
+      "ins_raschka-parameter-label-hides-ngram-table-memory",
+      "ins_tunguz-agents-run-dozens-of-turns-so-tokens-outgrow-spend",
+      "ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -21,6 +23,28 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-27.md",
+      "date": "2026-12-27",
+      "title": "Check the work twice, and read the labels and the markets with care",
+      "summary": "Four cards: Drew Breunig on recheck plus cross-model review, Sebastian Raschka on a 35B label hiding 12 GiB, and Tom Tunguz on agent token growth and the 2026 security versus application split.",
+      "sources": [
+        "https://x.com/dbreunig/status/2135606922183393497",
+        "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+        "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+        "https://tomtunguz.com/security-saves-saas/"
+      ],
+      "insights_added": [
+        "ins_breunig-recheck-and-cross-model-review-catch-basic-errors",
+        "ins_raschka-parameter-label-hides-ngram-table-memory",
+        "ins_tunguz-agents-run-dozens-of-turns-so-tokens-outgrow-spend",
+        "ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-26.md",
       "date": "2026-12-26",
@@ -608,26 +632,6 @@
       "insights_added": [
         "ins_mollick-small-teams-management-fights",
         "ins_tunguz-tokens-compound-not-deflate"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-27.md",
-      "date": "2026-11-27",
-      "title": "Reputation earned, gaps AI didn't close, and the attention cost of teaching taste",
-      "summary": "Three cards. Lily Ray's November 20 SEJ essay documents where AI search actually sources trust: YouTube, Reddit, and individual LinkedIn voices dominate, while self-description gets cited but excluded. Aleyda Solis's Tech SEO Connect deck confirms AI sped up analysis without touching the 28% implementation rate. Dan Shipper's formula frames why teaching AI your taste fails unless the feedback loop pays you back in the same exchange.",
-      "sources": [
-        "https://www.searchenginejournal.com/why-building-trust-through-real-people-stands-the-test-of-time-in-seo-ai-search/598110/",
-        "https://speakerdeck.com/aleyda/copy-of-the-seofomo-state-of-technical-seo-in-the-ai-search-era-in-2026-to-share-4",
-        "https://every.to/context-window/your-attention-is-ai-s-new-bottleneck"
-      ],
-      "insights_added": [
-        "ins_lily-ray-external-trust-ai-search-durability",
-        "ins_aleyda-solis-implementation-bottleneck-tech-seo",
-        "ins_shipper-attention-per-learning-unit"
       ],
       "operators_added": [],
       "patterns_added": [],
