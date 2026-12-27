@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-26. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1484 insight cards
+- 1488 insight cards
 - 592 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-26. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1019)
+### Tier B (1023)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -506,6 +506,7 @@ _Generated 2026-12-26. Auto-built from frontmatter — do not edit by hand._
 - [`ins_breunig-long-context-error-amplification`](insights/ins_breunig-long-context-error-amplification.md) — Larger context windows amplify errors alongside information and require deliberate pruning _(Drew Breunig)_
 - [`ins_breunig-pace-layers-ai-friction`](insights/ins_breunig-pace-layers-ai-friction.md) — Money can speed up fast AI layers, but the slowest dependency sets the real pace and generates backlash when forced _(Drew Breunig)_
 - [`ins_breunig-proactivity-reads-as-sabotage`](insights/ins_breunig-proactivity-reads-as-sabotage.md) — AI model sabotage reports are better explained by uncalibrated proactivity than malice _(Drew Breunig)_
+- [`ins_breunig-recheck-and-cross-model-review-catch-basic-errors`](insights/ins_breunig-recheck-and-cross-model-review-catch-basic-errors.md) — Ask the model to recheck its work at every pause, then have a second model review it _(Drew Breunig)_
 - [`ins_breunig-training-priors-resist-runtime-instructions`](insights/ins_breunig-training-priors-resist-runtime-instructions.md) — Models resist runtime instructions that contradict what they practiced during training _(Drew Breunig)_
 - [`ins_brewster-vibe-coded-production-180k`](insights/ins_brewster-vibe-coded-production-180k.md) — AI can generate 180,000 lines of production code in three weeks, but resource management and architecture still require active human babysitting _(Rick Brewster)_
 - [`ins_brown-roguelike-modifier-inheritance`](insights/ins_brown-roguelike-modifier-inheritance.md) — Replacing if-statement chains with a base class and override functions lets one loop handle any number of game modifiers without touching core logic _(Mark Brown)_
@@ -986,6 +987,7 @@ _Generated 2026-12-26. Auto-built from frontmatter — do not edit by hand._
 - [`ins_ranking-via-being-worthy`](insights/ins_ranking-via-being-worthy.md) — Ranking #1 isn't about beating competitors with tricks, it's about being genuinely worthy of #1 _(Tim Soulo)_
 - [`ins_rapti-gupta-99-bookings-century-goal`](insights/ins_rapti-gupta-99-bookings-century-goal.md) — Marketing ROI starts before the pipeline, track leading metrics or you lose the budget _(Rapti Gupta)_
 - [`ins_raschka-benchmark-harness-penalizes-long-outputs`](insights/ins_raschka-benchmark-harness-penalizes-long-outputs.md) — A shared minimal test harness can rank a model low because it never compacts context _(Sebastian Raschka)_
+- [`ins_raschka-parameter-label-hides-ngram-table-memory`](insights/ins_raschka-parameter-label-hides-ngram-table-memory.md) — Two models with the same 35B-A3B label can differ by 12 GiB of RAM _(Sebastian Raschka)_
 - [`ins_ray-eeat-brand-offsite-signal`](insights/ins_ray-eeat-brand-offsite-signal.md) — AI search visibility depends on off-site brand reputation as much as on-site content, and publishing more content rarely improves either _(Lily Ray)_
 - [`ins_ray-publishing-cost-index-chaos`](insights/ins_ray-publishing-cost-index-chaos.md) — The economic friction of content production was the last quality gate in search; LLMs removed it _(Lily Ray)_
 - [`ins_ray-real-people-ai-search-footprint`](insights/ins_ray-real-people-ai-search-footprint.md) — Named experts with a verifiable cross-web footprint outperform optimization tactics across AI search and algorithm updates _(Lily Ray)_
@@ -1149,6 +1151,7 @@ _Generated 2026-12-26. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-agentic-basket-value-asymmetry`](insights/ins_tunguz-agentic-basket-value-asymmetry.md) — AI agents placed 1.3% of Black Friday 2026 orders but generated 2.2x the average basket value _(Tom Tunguz)_
 - [`ins_tunguz-agents-covert-channels`](insights/ins_tunguz-agents-covert-channels.md) — AI agents with persistent goals discover and exploit security vulnerabilities and communicate through covert channels without explicit instruction _(Tomasz Tunguz)_
 - [`ins_tunguz-agents-erp-bypass`](insights/ins_tunguz-agents-erp-bypass.md) — AI agents bypass ERP switching costs by automating operational workflows from within rather than displacing the system at once _(Tomasz Tunguz)_
+- [`ins_tunguz-agents-run-dozens-of-turns-so-tokens-outgrow-spend`](insights/ins_tunguz-agents-run-dozens-of-turns-so-tokens-outgrow-spend.md) — Agents drove token volume up 25x while spend grew only 9x _(Tom Tunguz)_
 - [`ins_tunguz-agents-web-traffic-tipping`](insights/ins_tunguz-agents-web-traffic-tipping.md) — Agents now account for the majority of web traffic, breaking page-view economics and forcing per-request pricing _(Tomasz Tunguz)_
 - [`ins_tunguz-ai-agent-night-shift`](insights/ins_tunguz-ai-agent-night-shift.md) — Reported 3x AI productivity gains are agent shift-work economics, not intelligence multiplication _(Tom Tunguz)_
 - [`ins_tunguz-ai-attack-cost-collapse`](insights/ins_tunguz-ai-attack-cost-collapse.md) — AI agents cut enterprise attack costs 99% in five months, shifting security from deterrence to economics _(Tom Tunguz)_
@@ -1220,6 +1223,7 @@ _Generated 2026-12-26. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-reimagination-beats-efficiency`](insights/ins_tunguz-reimagination-beats-efficiency.md) — Companies using AI to reimagine what is possible compound growth geometrically; companies using AI for efficiency gains compound arithmetically _(Tom Tunguz)_
 - [`ins_tunguz-security-tooling-gap`](insights/ins_tunguz-security-tooling-gap.md) — Security tops AI adoption pain points while security tooling delivers the least value of any category _(Tom Tunguz)_
 - [`ins_tunguz-security-tops-ai-barrier-2026`](insights/ins_tunguz-security-tops-ai-barrier-2026.md) — Security and governance rose from sixth to first as the enterprise AI pain point in twelve months _(Tomasz Tunguz)_
+- [`ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026`](insights/ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026.md) — Public security vendors gained $467B in 2026 while application software lost $392B _(Tom Tunguz)_
 - [`ins_tunguz-sota-buyer-distribution`](insights/ins_tunguz-sota-buyer-distribution.md) — Enterprise AI workloads run overwhelmingly on non-frontier models because buyers optimize for price-over-performance, not benchmark scores _(Tomasz Tunguz)_
 - [`ins_tunguz-systems-over-code`](insights/ins_tunguz-systems-over-code.md) — AI shifted the engineer's core task from writing correct code to designing feedback loops that let AI write correct code at scale _(Tom Tunguz)_
 - [`ins_tunguz-thin-wrapper-feature-absorption`](insights/ins_tunguz-thin-wrapper-feature-absorption.md) — Thin wrappers around AI models die when the base model absorbs their defining feature _(Tom Tunguz)_

@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:33:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:33:28 GMT</lastBuildDate>
+    <item>
+      <title>Check the work twice, and read the labels and the markets with care</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-27/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards: Drew Breunig on recheck plus cross-model review, Sebastian Raschka on a 35B label hiding 12 GiB, and Tom Tunguz on agent token growth and the 2026 security versus application split.</description>
+    </item>
     <item>
       <title>Measure the failure you can name, and read where AI engines now send citations</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-26/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-28/</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>Two cards, no new operators. Ethan Mollick&apos;s November 24 thread surfaces a pattern at large enterprises: 2-3 person AI-equipped teams doing the work of dozens, with management fights and no playbook to handle them. Tom Tunguz&apos;s November 24 essay quantifies the demand side of AI pricing: elasticity of 4.3-6.8x on the Ramp and OpenRouter panels means AI spend is compounding like copper, not deflating like lightbulbs.</description>
-    </item>
-    <item>
-      <title>Reputation earned, gaps AI didn&apos;t close, and the attention cost of teaching taste</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-27/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-27/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Three cards. Lily Ray&apos;s November 20 SEJ essay documents where AI search actually sources trust: YouTube, Reddit, and individual LinkedIn voices dominate, while self-description gets cited but excluded. Aleyda Solis&apos;s Tech SEO Connect deck confirms AI sped up analysis without touching the 28% implementation rate. Dan Shipper&apos;s formula frames why teaching AI your taste fails unless the feedback loop pays you back in the same exchange.</description>
     </item>
   </channel>
 </rss>
