@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:33:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:33:32 GMT</lastBuildDate>
+    <item>
+      <title>Agents move the bottleneck, and they keep the rules you gave them</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-28/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four cards: Armin Ronacher on slow verification and on effort losing its signal, Simon Willison on cheap refactors ending the case for technical debt, and Sholto Douglas on pruning a model&apos;s self-made rules.</description>
+    </item>
     <item>
       <title>Check the work twice, and read the labels and the markets with care</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-27/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-29/</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>Two cards, no new operators. Dan Shipper&apos;s November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison&apos;s November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.</description>
-    </item>
-    <item>
-      <title>Small teams, big fights, and why AI spend compounds: two operators name what the numbers show</title>
-      <link>https://abcodex.iamkesava.com/today/2026-11-28/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-11-28/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Two cards, no new operators. Ethan Mollick&apos;s November 24 thread surfaces a pattern at large enterprises: 2-3 person AI-equipped teams doing the work of dozens, with management fights and no playbook to handle them. Tom Tunguz&apos;s November 24 essay quantifies the demand side of AI pricing: elasticity of 4.3-6.8x on the Ramp and OpenRouter panels means AI spend is compounding like copper, not deflating like lightbulbs.</description>
     </item>
   </channel>
 </rss>

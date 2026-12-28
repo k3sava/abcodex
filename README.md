@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-27 · 4 insights
+### Latest · 2026-12-28 · 4 insights · 1 operator
 
-**Check the work twice, and read the labels and the markets with care.** Four cards: Drew Breunig on recheck plus cross-model review, Sebastian Raschka on a 35B label hiding 12 GiB, and Tom Tunguz on agent token growth and the 2026 security versus application split.
+**Agents move the bottleneck, and they keep the rules you gave them.** Four cards: Armin Ronacher on slow verification and on effort losing its signal, Simon Willison on cheap refactors ending the case for technical debt, and Sholto Douglas on pruning a model's self-made rules.
 
-[Read what landed →](insight-library/daily/2026-12-27.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-28.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,8 +15,8 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1488** insight cards
-- **592** operator profiles
+- **1492** insight cards
+- **593** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
 - **28** methodology playbooks
@@ -33,7 +33,7 @@ The site at [abcodex.iamkesava.com](https://abcodex.iamkesava.com/) gives you se
 |------|---------------|
 | [Home](https://abcodex.iamkesava.com/) | Tier A claims and a domain index |
 | [Map](https://abcodex.iamkesava.com/#/map) | Visual graph: operators outside, domains in the middle, insights orbiting between |
-| [Operators](https://abcodex.iamkesava.com/#/operators) | All 592 profiles, sorted by card count |
+| [Operators](https://abcodex.iamkesava.com/#/operators) | All 593 profiles, sorted by card count |
 | [Patterns](https://abcodex.iamkesava.com/#/patterns) | Where 3+ operators converge on the same claim |
 | [Browse](https://abcodex.iamkesava.com/#/browse) | Filter by tier or domain, sort by date / operator / tier |
 | [Timeline](https://abcodex.iamkesava.com/#/timeline) | Newest captures first |

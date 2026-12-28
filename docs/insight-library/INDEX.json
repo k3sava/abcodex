@@ -1,32 +1,33 @@
 {
-  "generated_at": "2026-12-27T01:33:25.737Z",
+  "generated_at": "2026-12-28T01:33:29.860Z",
   "counts": {
-    "insights": 1488,
-    "operators": 592,
+    "insights": 1492,
+    "operators": 593,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 210
+    "daily": 211
   },
   "latest_daily": {
-    "path": "daily/2026-12-27.md",
-    "date": "2026-12-27",
-    "title": "Check the work twice, and read the labels and the markets with care",
-    "summary": "Four cards: Drew Breunig on recheck plus cross-model review, Sebastian Raschka on a 35B label hiding 12 GiB, and Tom Tunguz on agent token growth and the 2026 security versus application split.",
+    "path": "daily/2026-12-28.md",
+    "date": "2026-12-28",
+    "title": "Agents move the bottleneck, and they keep the rules you gave them",
+    "summary": "Four cards: Armin Ronacher on slow verification and on effort losing its signal, Simon Willison on cheap refactors ending the case for technical debt, and Sholto Douglas on pruning a model's self-made rules.",
     "sources": [
-      "https://x.com/dbreunig/status/2135606922183393497",
-      "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
-      "https://tomtunguz.com/security-saves-saas/"
+      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "https://news.ycombinator.com/item?id=51072289",
+      "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
     ],
     "insights_added": [
-      "ins_breunig-recheck-and-cross-model-review-catch-basic-errors",
-      "ins_raschka-parameter-label-hides-ngram-table-memory",
-      "ins_tunguz-agents-run-dozens-of-turns-so-tokens-outgrow-spend",
-      "ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026"
+      "ins_ronacher-slow-verification-is-the-new-bottleneck",
+      "ins_ronacher-effort-no-longer-signals-quality",
+      "ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying",
+      "ins_douglas-clean-out-the-rules-a-model-writes-for-itself"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "sholto-douglas"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
@@ -8698,6 +8699,34 @@
       ],
       "raw_ref": "raw/essays/pawel-huryn--claude-code-as-config--2026-04-27.md",
       "title": "Treat `.claude/` as a deployable artifact with versioning and rollback"
+    },
+    {
+      "path": "insights/ins_douglas-clean-out-the-rules-a-model-writes-for-itself.md",
+      "id": "ins_douglas-clean-out-the-rules-a-model-writes-for-itself",
+      "operator": "Sholto Douglas",
+      "operator_role": "Anthropic",
+      "co_operators": [],
+      "source_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source_type": "post",
+      "source_title": "Reply on Opus 5.6 over-compliance",
+      "source_date": "2026-12-26",
+      "captured_date": "2026-12-28",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "workflow",
+      "score": "{ originality: 4, specificity: 4, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_willison-undirected-quality-directive"
+      ],
+      "raw_ref": "",
+      "title": "Over-cautious agents pile up self-made rules, so prune them and ask the model to check for over-compliance"
     },
     {
       "path": "insights/ins_drasner-ai-reopens-the-wasm-decision.md",
@@ -27130,6 +27159,35 @@
       "title": "Bash cannot compose harness-native capabilities; a sandboxed scripting layer on the harness side fills that structural gap"
     },
     {
+      "path": "insights/ins_ronacher-effort-no-longer-signals-quality.md",
+      "id": "ins_ronacher-effort-no-longer-signals-quality",
+      "operator": "Armin Ronacher",
+      "operator_role": "Creator of Flask, Jinja2, Click, and Werkzeug; software engineer and writer",
+      "co_operators": [],
+      "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "source_type": "essay",
+      "source_title": "Endings and Beginnings",
+      "source_date": "2026-12-27",
+      "captured_date": "2026-12-28",
+      "domain": [
+        "ai-native",
+        "engineering",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "excerpt",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_ronacher-slow-verification-is-the-new-bottleneck"
+      ],
+      "raw_ref": "",
+      "title": "When anyone can build an impressive project in a weekend, the project stops proving anything about its maker"
+    },
+    {
       "path": "insights/ins_ronacher-harness-loop-comprehension-cost.md",
       "id": "ins_ronacher-harness-loop-comprehension-cost",
       "operator": "Armin Ronacher",
@@ -27357,6 +27415,34 @@
       ],
       "raw_ref": "",
       "title": "When safety restrictions align with financial incentives, treat the safety rationale as suspect"
+    },
+    {
+      "path": "insights/ins_ronacher-slow-verification-is-the-new-bottleneck.md",
+      "id": "ins_ronacher-slow-verification-is-the-new-bottleneck",
+      "operator": "Armin Ronacher",
+      "operator_role": "Creator of Flask, Jinja2, Click, and Werkzeug; software engineer and writer",
+      "co_operators": [],
+      "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "source_type": "essay",
+      "source_title": "Endings and Beginnings",
+      "source_date": "2026-12-27",
+      "captured_date": "2026-12-28",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "framework",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_ronacher-harness-loop-comprehension-cost"
+      ],
+      "raw_ref": "",
+      "title": "With agents writing the code, slow build and verify loops now limit progress more than the humans do"
     },
     {
       "path": "insights/ins_rory-woodbridge-launch-tier-not-debate.md",
@@ -38521,6 +38607,34 @@
       "related": [],
       "raw_ref": "",
       "title": "A command that documents itself in its help text lets an agent drive it with no extra setup"
+    },
+    {
+      "path": "insights/ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying.md",
+      "id": "ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying",
+      "operator": "Simon Willison",
+      "operator_role": "Creator of Datasette; programmer and writer on AI and open-source software",
+      "co_operators": [],
+      "source_url": "https://news.ycombinator.com/item?id=51072289",
+      "source_type": "post",
+      "source_title": "Comment on: You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source_date": "2026-12-27",
+      "captured_date": "2026-12-28",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "excerpt",
+      "score": "{ originality: 3, specificity: 3, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_willison-agents-complexity-shift"
+      ],
+      "raw_ref": "",
+      "title": "Technical debt only made sense when paying it back was expensive, and coding agents made paying it back cheap"
     },
     {
       "path": "insights/ins_willison-ai-product-capability-opacity.md",
@@ -51634,6 +51748,23 @@
       "title": "Shivangi Sahu"
     },
     {
+      "path": "operators/sholto-douglas/README.md",
+      "name": "Sholto Douglas",
+      "slug": "sholto-douglas",
+      "roles": [
+        "Anthropic"
+      ],
+      "domains_active": [
+        "ai-native",
+        "engineering"
+      ],
+      "captured_first": "2026-12-28",
+      "external": {
+        "twitter": "https://twitter.com/_sholtodouglas"
+      },
+      "title": "Sholto Douglas"
+    },
+    {
       "path": "operators/shreya-shankar/README.md",
       "name": "Shreya Shankar",
       "slug": "shreya-shankar",
@@ -59095,6 +59226,29 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-28.md",
+      "date": "2026-12-28",
+      "title": "Agents move the bottleneck, and they keep the rules you gave them",
+      "summary": "Four cards: Armin Ronacher on slow verification and on effort losing its signal, Simon Willison on cheap refactors ending the case for technical debt, and Sholto Douglas on pruning a model's self-made rules.",
+      "sources": [
+        "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+        "https://news.ycombinator.com/item?id=51072289",
+        "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      ],
+      "insights_added": [
+        "ins_ronacher-slow-verification-is-the-new-bottleneck",
+        "ins_ronacher-effort-no-longer-signals-quality",
+        "ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying",
+        "ins_douglas-clean-out-the-rules-a-model-writes-for-itself"
+      ],
+      "operators_added": [
+        "sholto-douglas"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-27.md",
       "date": "2026-12-27",

@@ -1,28 +1,52 @@
 {
-  "generated_at": "2026-12-27T01:33:25.761Z",
+  "generated_at": "2026-12-28T01:33:29.882Z",
   "latest_daily": {
-    "path": "daily/2026-12-27.md",
-    "date": "2026-12-27",
-    "title": "Check the work twice, and read the labels and the markets with care",
-    "summary": "Four cards: Drew Breunig on recheck plus cross-model review, Sebastian Raschka on a 35B label hiding 12 GiB, and Tom Tunguz on agent token growth and the 2026 security versus application split.",
+    "path": "daily/2026-12-28.md",
+    "date": "2026-12-28",
+    "title": "Agents move the bottleneck, and they keep the rules you gave them",
+    "summary": "Four cards: Armin Ronacher on slow verification and on effort losing its signal, Simon Willison on cheap refactors ending the case for technical debt, and Sholto Douglas on pruning a model's self-made rules.",
     "sources": [
-      "https://x.com/dbreunig/status/2135606922183393497",
-      "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
-      "https://tomtunguz.com/security-saves-saas/"
+      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "https://news.ycombinator.com/item?id=51072289",
+      "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
     ],
     "insights_added": [
-      "ins_breunig-recheck-and-cross-model-review-catch-basic-errors",
-      "ins_raschka-parameter-label-hides-ngram-table-memory",
-      "ins_tunguz-agents-run-dozens-of-turns-so-tokens-outgrow-spend",
-      "ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026"
+      "ins_ronacher-slow-verification-is-the-new-bottleneck",
+      "ins_ronacher-effort-no-longer-signals-quality",
+      "ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying",
+      "ins_douglas-clean-out-the-rules-a-model-writes-for-itself"
     ],
-    "operators_added": [],
+    "operators_added": [
+      "sholto-douglas"
+    ],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-28.md",
+      "date": "2026-12-28",
+      "title": "Agents move the bottleneck, and they keep the rules you gave them",
+      "summary": "Four cards: Armin Ronacher on slow verification and on effort losing its signal, Simon Willison on cheap refactors ending the case for technical debt, and Sholto Douglas on pruning a model's self-made rules.",
+      "sources": [
+        "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+        "https://news.ycombinator.com/item?id=51072289",
+        "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      ],
+      "insights_added": [
+        "ins_ronacher-slow-verification-is-the-new-bottleneck",
+        "ins_ronacher-effort-no-longer-signals-quality",
+        "ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying",
+        "ins_douglas-clean-out-the-rules-a-model-writes-for-itself"
+      ],
+      "operators_added": [
+        "sholto-douglas"
+      ],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-27.md",
       "date": "2026-12-27",
@@ -614,24 +638,6 @@
       "insights_added": [
         "ins_shipper-capability-curves-miss-human-adaptation",
         "ins_willison-code-driven-images-beat-image-models"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-28.md",
-      "date": "2026-11-28",
-      "title": "Small teams, big fights, and why AI spend compounds: two operators name what the numbers show",
-      "summary": "Two cards, no new operators. Ethan Mollick's November 24 thread surfaces a pattern at large enterprises: 2-3 person AI-equipped teams doing the work of dozens, with management fights and no playbook to handle them. Tom Tunguz's November 24 essay quantifies the demand side of AI pricing: elasticity of 4.3-6.8x on the Ramp and OpenRouter panels means AI spend is compounding like copper, not deflating like lightbulbs.",
-      "sources": [
-        "https://x.com/emollick/status/2125267894644916669",
-        "https://tomtunguz.com/jevons-works-on-tokens-not-on-dollars/"
-      ],
-      "insights_added": [
-        "ins_mollick-small-teams-management-fights",
-        "ins_tunguz-tokens-compound-not-deflate"
       ],
       "operators_added": [],
       "patterns_added": [],

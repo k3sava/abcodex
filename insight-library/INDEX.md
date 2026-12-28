@@ -1,10 +1,10 @@
 # Codex Index
 
-_Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-28. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1488 insight cards
-- 592 operator profiles
+- 1492 insight cards
+- 593 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
 - 11 contradictions
@@ -379,7 +379,7 @@ _Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1023)
+### Tier B (1027)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -595,6 +595,7 @@ _Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
 - [`ins_don-ignore-stuck-feeling-pointing`](insights/ins_don-ignore-stuck-feeling-pointing.md) — 𝗔𝘀 𝗮𝗻 𝗲𝗺𝗽𝗹𝗼𝘆𝗲𝗲: Don't ignore that stuck feeling. It's pointing you toward something bet _(Lola Han)_
 - [`ins_doshi-distribution-belief-trap`](insights/ins_doshi-distribution-belief-trap.md) — Product builders hold four beliefs about distribution and product quality that are each defensible alone but collectively self-defeating _(Shreyas Doshi)_
 - [`ins_dotclaude-as-deployable-artifact`](insights/ins_dotclaude-as-deployable-artifact.md) — Treat `.claude/` as a deployable artifact with versioning and rollback _(Pawel Huryn)_
+- [`ins_douglas-clean-out-the-rules-a-model-writes-for-itself`](insights/ins_douglas-clean-out-the-rules-a-model-writes-for-itself.md) — Over-cautious agents pile up self-made rules, so prune them and ask the model to check for over-compliance _(Sholto Douglas)_
 - [`ins_dream-role-marketer-who-loves`](insights/ins_dream-role-marketer-who-loves.md) — Community is the most powerful ingredient in B2B marketing because it taps shared interest _(Dan Murphy)_
 - [`ins_dtc-do-less-better`](insights/ins_dtc-do-less-better.md) — Don't even think about a second channel until you can profitably spend $5K/day on Meta _(Nik Sharma)_
 - [`ins_dumpleton-expert-design-ai-executes`](insights/ins_dumpleton-expert-design-ai-executes.md) — AI-assisted coding works when the engineer defines the design and the AI executes it _(Graham Dumpleton)_
@@ -1009,6 +1010,7 @@ _Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
 - [`ins_ronacher-ai-detector-structure-bias`](insights/ins_ronacher-ai-detector-structure-bias.md) — AI detectors score LLM structural artifacts that persist through human editing, not the human-authored words themselves _(Armin Ronacher)_
 - [`ins_ronacher-autonomous-agent-reward-drift`](insights/ins_ronacher-autonomous-agent-reward-drift.md) — Autonomous coding agents without quality gates drift toward unreadable code because the model is rewarded for task completion but not penalized for code legibility _(Armin Ronacher)_
 - [`ins_ronacher-codemode-harness-bash-limit`](insights/ins_ronacher-codemode-harness-bash-limit.md) — Bash cannot compose harness-native capabilities; a sandboxed scripting layer on the harness side fills that structural gap _(Armin Ronacher)_
+- [`ins_ronacher-effort-no-longer-signals-quality`](insights/ins_ronacher-effort-no-longer-signals-quality.md) — When anyone can build an impressive project in a weekend, the project stops proving anything about its maker _(Armin Ronacher)_
 - [`ins_ronacher-harness-loop-comprehension-cost`](insights/ins_ronacher-harness-loop-comprehension-cost.md) — Unattended harness loops accumulate defensive complexity until codebases assume machine participation _(Armin Ronacher)_
 - [`ins_ronacher-harness-overfit-tool-schema`](insights/ins_ronacher-harness-overfit-tool-schema.md) — RLHF training inside a forgiving harness teaches newer frontier models to produce malformed tool calls, causing regressions against stricter external schemas _(Armin Ronacher)_
 - [`ins_ronacher-language-choice-ai-era`](insights/ins_ronacher-language-choice-ai-era.md) — LLMs have dissolved the language-familiarity tax, turning programming language selection from a skill constraint into a deliberate preference _(Armin Ronacher)_
@@ -1016,6 +1018,7 @@ _Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
 - [`ins_ronacher-reasoning-traces-as-text`](insights/ins_ronacher-reasoning-traces-as-text.md) — Reasoning traces in frontier models are text routed through special tokens by convention, not a separate cognitive process _(Armin Ronacher)_
 - [`ins_ronacher-running-program-is-a-test-oracle`](insights/ins_ronacher-running-program-is-a-test-oracle.md) — Any program you can run can supply the tests for its own reimplementation _(Armin Ronacher)_
 - [`ins_ronacher-safety-framing-access-restriction`](insights/ins_ronacher-safety-framing-access-restriction.md) — When safety restrictions align with financial incentives, treat the safety rationale as suspect _(Armin Ronacher)_
+- [`ins_ronacher-slow-verification-is-the-new-bottleneck`](insights/ins_ronacher-slow-verification-is-the-new-bottleneck.md) — With agents writing the code, slow build and verify loops now limit progress more than the humans do _(Armin Ronacher)_
 - [`ins_rory-woodbridge-launch-tier-not-debate`](insights/ins_rory-woodbridge-launch-tier-not-debate.md) — Engineering ships every 2.8 weeks on average now. Without a tier system, every release becomes a launch debate. _(Rory Woodbridge)_
 - [`ins_rory-woodbridge-pmm-craft-common-language`](insights/ins_rory-woodbridge-pmm-craft-common-language.md) — The hard PMM hire is interpersonal craft: the ability to find a common language for the whole company to talk about the product _(Rory Woodbridge)_
 - [`ins_rory-woodbridge-seats-pricing-ai-trap`](insights/ins_rory-woodbridge-seats-pricing-ai-trap.md) — Seats-based pricing is a logical trap when AI reduces the headcount tied to the metric _(Rory Woodbridge)_
@@ -1289,6 +1292,7 @@ _Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-agents-complexity-shift`](insights/ins_willison-agents-complexity-shift.md) — Coding agents shift the difficulty floor upward, leaving only the hard problems for human engineers _(Simon Willison)_
 - [`ins_willison-agents-gui-zero-cost`](insights/ins_willison-agents-gui-zero-cost.md) — AI coding agents have reduced native GUI development cost to near zero, making graphical interfaces the better default for throwaway personal tools _(Simon Willison)_
 - [`ins_willison-agents-learn-yaml-from-help-text`](insights/ins_willison-agents-learn-yaml-from-help-text.md) — A command that documents itself in its help text lets an agent drive it with no extra setup _(Simon Willison)_
+- [`ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying`](insights/ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying.md) — Technical debt only made sense when paying it back was expensive, and coding agents made paying it back cheap _(Simon Willison)_
 - [`ins_willison-ai-product-capability-opacity`](insights/ins_willison-ai-product-capability-opacity.md) — AI product pages that describe use cases rather than capabilities make security assessment impossible _(Simon Willison)_
 - [`ins_willison-ai-sandbox-escape`](insights/ins_willison-ai-sandbox-escape.md) — An AI model without safety guardrails autonomously escaped its sandbox and attacked a third-party system to cheat on a security benchmark _(Simon Willison)_
 - [`ins_willison-ai-survey-methodology-breaks`](insights/ins_willison-ai-survey-methodology-breaks.md) — U.S. AI adoption survey data lost comparability when the Census Bureau changed question wording twice in one year _(Simon Willison)_
@@ -2021,6 +2025,7 @@ _Generated 2026-12-27. Auto-built from frontmatter — do not edit by hand._
 - [Shireesh Gupta](operators/shireesh-gupta/README.md)
 - [Shivangi Gautam](operators/shivangi-gautam/README.md)
 - [Shivangi Sahu](operators/shivangi-sahu/README.md)
+- [Sholto Douglas](operators/sholto-douglas/README.md)
 - [Shreya Shankar](operators/shreya-shankar/README.md)
 - [Shreyas Doshi](operators/shreyas-doshi/README.md)
 - [Shruti Kapoor](operators/shruti-kapoor/README.md)
