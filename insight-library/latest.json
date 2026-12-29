@@ -1,29 +1,46 @@
 {
-  "generated_at": "2026-12-28T01:33:29.882Z",
+  "generated_at": "2026-12-29T01:34:08.879Z",
   "latest_daily": {
-    "path": "daily/2026-12-28.md",
-    "date": "2026-12-28",
-    "title": "Agents move the bottleneck, and they keep the rules you gave them",
-    "summary": "Four cards: Armin Ronacher on slow verification and on effort losing its signal, Simon Willison on cheap refactors ending the case for technical debt, and Sholto Douglas on pruning a model's self-made rules.",
+    "path": "daily/2026-12-29.md",
+    "date": "2026-12-29",
+    "title": "Cheaper tokens come from caching and local work, and agent-built code shuts people out",
+    "summary": "Three cards: Tom Tunguz on how compactions and skills cut his token use, Tunguz on caching driving a third of the token price drop, and Armin Ronacher on projects only agents can read.",
     "sources": [
-      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
-      "https://news.ycombinator.com/item?id=51072289",
-      "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      "https://tomtunguz.com/tokenmaxxing-local-first/",
+      "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
     ],
     "insights_added": [
-      "ins_ronacher-slow-verification-is-the-new-bottleneck",
-      "ins_ronacher-effort-no-longer-signals-quality",
-      "ins_willison-agents-make-refactoring-a-side-quest-so-debt-stops-paying",
-      "ins_douglas-clean-out-the-rules-a-model-writes-for-itself"
+      "ins_tunguz-compactions-and-skills-drive-local-token-efficiency",
+      "ins_tunguz-caching-drove-a-third-of-the-token-price-drop-and-is-nearly-spent",
+      "ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents"
     ],
-    "operators_added": [
-      "sholto-douglas"
-    ],
+    "operators_added": [],
     "patterns_added": [],
     "playbooks_added": [],
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-29.md",
+      "date": "2026-12-29",
+      "title": "Cheaper tokens come from caching and local work, and agent-built code shuts people out",
+      "summary": "Three cards: Tom Tunguz on how compactions and skills cut his token use, Tunguz on caching driving a third of the token price drop, and Armin Ronacher on projects only agents can read.",
+      "sources": [
+        "https://tomtunguz.com/tokenmaxxing-local-first/",
+        "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+        "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+      ],
+      "insights_added": [
+        "ins_tunguz-compactions-and-skills-drive-local-token-efficiency",
+        "ins_tunguz-caching-drove-a-third-of-the-token-price-drop-and-is-nearly-spent",
+        "ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-28.md",
       "date": "2026-12-28",
@@ -620,24 +637,6 @@
       ],
       "insights_added": [
         "ins_gerganov-budget-quantization"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-29.md",
-      "date": "2026-11-29",
-      "title": "The floor and the edge: measuring AI capability misses what people become, and code now beats pixels for editable work",
-      "summary": "Two cards, no new operators. Dan Shipper's November 25 essay surfaces a structural flaw in capability benchmarks: they freeze human variables to measure the model, but in production those variables move. Simon Willison's November 28 post documents a practical threshold: for editable, non-photorealistic output, text-LLM-generated SVG and code now outperforms dedicated image model output.",
-      "sources": [
-        "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
-        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-      ],
-      "insights_added": [
-        "ins_shipper-capability-curves-miss-human-adaptation",
-        "ins_willison-code-driven-images-beat-image-models"
       ],
       "operators_added": [],
       "patterns_added": [],

@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-28. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-29. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1492 insight cards
+- 1495 insight cards
 - 593 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-28. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1027)
+### Tier B (1030)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -1006,6 +1006,7 @@ _Generated 2026-12-28. Auto-built from frontmatter — do not edit by hand._
 - [`ins_roberge-technology-feedback-loop`](insights/ins_roberge-technology-feedback-loop.md) — Instrument every buyer interaction so the data feeds back into the four formulas, sales technology compounds, it doesn't just record _(Mark Roberge)_
 - [`ins_roi-evidence-most-trusted-by-b2b-buyers`](insights/ins_roi-evidence-most-trusted-by-b2b-buyers.md) — Customer ROI evidence is the highest-trust proof point for B2B buyers _(Jason Oakley)_
 - [`ins_roma-mehendale-agentic-ai-digital-teammate`](insights/ins_roma-mehendale-agentic-ai-digital-teammate.md) — Agentic AI for sales is a flexible, unbound digital teammate, not a boxed-in tool. _(Roma Mehendale)_
+- [`ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents`](insights/ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents.md) — Projects built entirely by agents can become unreadable to anyone who does not use agents _(Armin Ronacher)_
 - [`ins_ronacher-agents-erase-shared-understanding`](insights/ins_ronacher-agents-erase-shared-understanding.md) — Agents remove the coordination friction that kept team architectural understanding synchronized _(Armin Ronacher)_
 - [`ins_ronacher-ai-detector-structure-bias`](insights/ins_ronacher-ai-detector-structure-bias.md) — AI detectors score LLM structural artifacts that persist through human editing, not the human-authored words themselves _(Armin Ronacher)_
 - [`ins_ronacher-autonomous-agent-reward-drift`](insights/ins_ronacher-autonomous-agent-reward-drift.md) — Autonomous coding agents without quality gates drift toward unreadable code because the model is rewarded for task completion but not penalized for code legibility _(Armin Ronacher)_
@@ -1177,9 +1178,11 @@ _Generated 2026-12-28. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-application-layer-ai-margin`](insights/ins_tunguz-application-layer-ai-margin.md) — Application companies capture the largest share of AI gross profit because ROI-based pricing protects them from compute cost pressure _(Tom Tunguz)_
 - [`ins_tunguz-async-inference-latency-tradeoff`](insights/ins_tunguz-async-inference-latency-tradeoff.md) — Accepting two-minute latency instead of two-second latency reduces AI inference costs by 6x through spot capacity and open-model routing _(Tomasz Tunguz)_
 - [`ins_tunguz-blank-slate-ai-strategy`](insights/ins_tunguz-blank-slate-ai-strategy.md) — Shipping a generic AI base product for free and charging for customization creates a sustainable open-source monetization model _(Tomasz Tunguz)_
+- [`ins_tunguz-caching-drove-a-third-of-the-token-price-drop-and-is-nearly-spent`](insights/ins_tunguz-caching-drove-a-third-of-the-token-price-drop-and-is-nearly-spent.md) — Prompt caching drove a third of the 2026 token price drop, and agent traffic has nearly used it up _(Tom Tunguz)_
 - [`ins_tunguz-category-beats-growth`](insights/ins_tunguz-category-beats-growth.md) — AI agent substitution for human seats is making product category, not growth rate, the primary determinant of SaaS market performance _(Tomasz Tunguz)_
 - [`ins_tunguz-category-leaders-agent-infrastructure`](insights/ins_tunguz-category-leaders-agent-infrastructure.md) — Category leaders are trading on agent-infrastructure positioning, not AI feature announcements, which is why their revenue multiples diverge from the median software company _(Tomasz Tunguz)_
 - [`ins_tunguz-chip-ownership-cost-floor`](insights/ins_tunguz-chip-ownership-cost-floor.md) — Chip ownership is the structural cost floor in a world of equal-intelligence frontier models _(Tomasz Tunguz)_
+- [`ins_tunguz-compactions-and-skills-drive-local-token-efficiency`](insights/ins_tunguz-compactions-and-skills-drive-local-token-efficiency.md) — Tunguz cut cloud token use by moving execution local and shrinking sessions through compactions and reusable skills _(Tom Tunguz)_
 - [`ins_tunguz-compute-cost-inversion`](insights/ins_tunguz-compute-cost-inversion.md) — AI-native companies invert the traditional software cost structure, spending more on compute than on payroll _(Tomasz Tunguz)_
 - [`ins_tunguz-curator-loop-compounding-factory`](insights/ins_tunguz-curator-loop-compounding-factory.md) — AI software factories only compound over time when a curator loop reads execution traces and rewrites the context and specs for the next run _(Tom Tunguz)_
 - [`ins_tunguz-custom-silicon-cost-moat`](insights/ins_tunguz-custom-silicon-cost-moat.md) — Custom silicon creates a 3.8x AI serving cost advantage while frontier intelligence scores converge _(Tom Tunguz)_
