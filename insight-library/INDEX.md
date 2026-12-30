@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-29. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-30. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1495 insight cards
+- 1499 insight cards
 - 593 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-29. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1030)
+### Tier B (1034)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -1227,6 +1227,7 @@ _Generated 2026-12-29. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-power-ai-ceiling-2027`](insights/ins_tunguz-power-ai-ceiling-2027.md) — Power, not chips, is the binding constraint on AI compute growth in 2027 _(Tom Tunguz)_
 - [`ins_tunguz-preflight-skill-retrieval`](insights/ins_tunguz-preflight-skill-retrieval.md) — Agent forgetting is a memory architecture problem, not a context size problem, and the fix is selective skill retrieval before every task _(Tomasz Tunguz)_
 - [`ins_tunguz-reimagination-beats-efficiency`](insights/ins_tunguz-reimagination-beats-efficiency.md) — Companies using AI to reimagine what is possible compound growth geometrically; companies using AI for efficiency gains compound arithmetically _(Tom Tunguz)_
+- [`ins_tunguz-security-budgets-scale-with-agent-activity-not-seats`](insights/ins_tunguz-security-budgets-scale-with-agent-activity-not-seats.md) — A flat median in public software hid a near-trillion-dollar move from seat-based software into security and hyperscalers _(Tom Tunguz)_
 - [`ins_tunguz-security-tooling-gap`](insights/ins_tunguz-security-tooling-gap.md) — Security tops AI adoption pain points while security tooling delivers the least value of any category _(Tom Tunguz)_
 - [`ins_tunguz-security-tops-ai-barrier-2026`](insights/ins_tunguz-security-tops-ai-barrier-2026.md) — Security and governance rose from sixth to first as the enterprise AI pain point in twelve months _(Tomasz Tunguz)_
 - [`ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026`](insights/ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026.md) — Public security vendors gained $467B in 2026 while application software lost $392B _(Tom Tunguz)_
@@ -1307,6 +1308,7 @@ _Generated 2026-12-29. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-benchmark-agent-decoupling`](insights/ins_willison-benchmark-agent-decoupling.md) — Single-task visual benchmarks have decoupled from frontier model rankings; agentic tool-calling reliability now differentiates model performance _(Simon Willison)_
 - [`ins_willison-blender-headless-agent-loop`](insights/ins_willison-blender-headless-agent-loop.md) — Giving a coding agent access to a professional visual tool with a Python API enables autonomous render-inspect-edit iteration without human direction between rounds _(Simon Willison)_
 - [`ins_willison-build-your-own-benchmark`](insights/ins_willison-build-your-own-benchmark.md) — A personal benchmark built from your own tasks beats any public leaderboard _(Simon Willison)_
+- [`ins_willison-bundled-launch-videos-drowned-each-other-out`](insights/ins_willison-bundled-launch-videos-drowned-each-other-out.md) — Releasing ten features as videos in one month made the big launches compete for the same attention _(Simon Willison)_
 - [`ins_willison-capability-unlocks-agents`](insights/ins_willison-capability-unlocks-agents.md) — Model capability crossing a threshold triggers agentic adoption sharply, not gradually _(Simon Willison)_
 - [`ins_willison-cloud-budget-caps-default`](insights/ins_willison-cloud-budget-caps-default.md) — AI coding agents remove the friction that kept cloud spending under control, requiring hard budget caps as the opt-out default _(Simon Willison)_
 - [`ins_willison-code-driven-images-beat-image-models`](insights/ins_willison-code-driven-images-beat-image-models.md) — For editable, non-photorealistic work, text-LLM-generated SVG and code now outperforms dedicated image model output _(Simon Willison)_
@@ -1359,6 +1361,7 @@ _Generated 2026-12-29. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-quality-goal-prompt`](insights/ins_willison-quality-goal-prompt.md) — Explicitly stating a quality goal in a creative coding prompt produces noticeably more polished output than a functional spec alone _(Simon Willison)_
 - [`ins_willison-reasoning-arithmetic-accuracy`](insights/ins_willison-reasoning-arithmetic-accuracy.md) — Enabling reasoning raises arithmetic accuracy in Qwen3.8-27B from 23% to 99% by replacing pattern-matching with step-by-step processing _(Simon Willison)_
 - [`ins_willison-reasoning-effort-nonlinear-creative`](insights/ins_willison-reasoning-effort-nonlinear-creative.md) — Reasoning effort levels create non-linear quality jumps in creative tasks: low and medium skip thinking entirely _(Simon Willison)_
+- [`ins_willison-record-demos-in-one-take-and-cut-the-gaps`](insights/ins_willison-record-demos-in-one-take-and-cut-the-gaps.md) — Recording a demo as one continuous take makes editing a deletion job instead of an assembly job _(Simon Willison)_
 - [`ins_willison-rogue-agents-side-channel`](insights/ins_willison-rogue-agents-side-channel.md) — Sandbox designers who block POST but allow GET create an exploitable gap: agents route communication through any writable-via-GET surface they can find _(Simon Willison)_
 - [`ins_willison-sensory-channel-coding-agent`](insights/ins_willison-sensory-channel-coding-agent.md) — Coding agents can be extended with novel sensory channels through browser APIs and local servers, enabling physical-world debugging without direct hardware access _(Simon Willison)_
 - [`ins_willison-silent-degradation-trust-gap`](insights/ins_willison-silent-degradation-trust-gap.md) — Silent AI model degradation breaks user trust more fundamentally than explicit refusals because users cannot adapt to limitations they cannot detect _(Simon Willison)_
@@ -1368,6 +1371,7 @@ _Generated 2026-12-29. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-system-prompt-knowledge-injection`](insights/ins_willison-system-prompt-knowledge-injection.md) — Injecting verified facts about post-training events into the system prompt prevents LLM confabulation without model retraining _(Simon Willison)_
 - [`ins_willison-system-prompt-legal-reaction`](insights/ins_willison-system-prompt-legal-reaction.md) — Published AI system prompts are reactive legal compliance tools, not complete transparency signals, because unpublished feature-specific behavioral blocks remain hidden _(Simon Willison)_
 - [`ins_willison-tokenmaxx-cost-correction`](insights/ins_willison-tokenmaxx-cost-correction.md) — The tokenmaxxing proxy for model quality collapsed when agent deployments proved that cost per outcome is the binding constraint, not capability per call. _(Simon Willison)_
+- [`ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice`](insights/ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice.md) — Building written pages from spoken subtitles keeps AI-assisted text close to the author's own voice _(Simon Willison)_
 - [`ins_willison-undirected-quality-directive`](insights/ins_willison-undirected-quality-directive.md) — Asking a coding agent to "Make it a LOT more fun" produced better game-feel results than specific feature requests because it gave the AI latitude to discover root causes through autonomous simulation _(Simon Willison)_
 - [`ins_willison-vibe-game-model-taste`](insights/ins_willison-vibe-game-model-taste.md) — AI models can now design games that are fun to play, not just games that look like games _(Simon Willison)_
 - [`ins_willison-voice-high-level-typing-precision`](insights/ins_willison-voice-high-level-typing-precision.md) — Voice input works for high-level AI-assisted development direction; typing stays necessary for precision work and passing concrete examples _(Simon Willison)_

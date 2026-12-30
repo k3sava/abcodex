@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-29 · 3 insights
+### Latest · 2026-12-30 · 4 insights
 
-**Cheaper tokens come from caching and local work, and agent-built code shuts people out.** Three cards: Tom Tunguz on how compactions and skills cut his token use, Tunguz on caching driving a third of the token price drop, and Armin Ronacher on projects only agents can read.
+**Security spend follows agents, and ten launches in one month split the audience.** Four cards: Tom Tunguz on the 2026 rotation from seat-based software into security, and three from Simon Willison on his Datasette video run.
 
-[Read what landed →](insight-library/daily/2026-12-29.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-30.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1495** insight cards
+- **1499** insight cards
 - **593** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

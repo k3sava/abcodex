@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-29T01:34:08.855Z",
+  "generated_at": "2026-12-30T01:33:06.290Z",
   "counts": {
-    "insights": 1495,
+    "insights": 1499,
     "operators": 593,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 212
+    "daily": 213
   },
   "latest_daily": {
-    "path": "daily/2026-12-29.md",
-    "date": "2026-12-29",
-    "title": "Cheaper tokens come from caching and local work, and agent-built code shuts people out",
-    "summary": "Three cards: Tom Tunguz on how compactions and skills cut his token use, Tunguz on caching driving a third of the token price drop, and Armin Ronacher on projects only agents can read.",
+    "path": "daily/2026-12-30.md",
+    "date": "2026-12-30",
+    "title": "Security spend follows agents, and ten launches in one month split the audience",
+    "summary": "Four cards: Tom Tunguz on the 2026 rotation from seat-based software into security, and three from Simon Willison on his Datasette video run.",
     "sources": [
-      "https://tomtunguz.com/tokenmaxxing-local-first/",
-      "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
-      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+      "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
+      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
     ],
     "insights_added": [
-      "ins_tunguz-compactions-and-skills-drive-local-token-efficiency",
-      "ins_tunguz-caching-drove-a-third-of-the-token-price-drop-and-is-nearly-spent",
-      "ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents"
+      "ins_tunguz-security-budgets-scale-with-agent-activity-not-seats",
+      "ins_willison-bundled-launch-videos-drowned-each-other-out",
+      "ins_willison-record-demos-in-one-take-and-cut-the-gaps",
+      "ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -36251,6 +36251,34 @@
       "title": "Companies using AI to reimagine what is possible compound growth geometrically; companies using AI for efficiency gains compound arithmetically"
     },
     {
+      "path": "insights/ins_tunguz-security-budgets-scale-with-agent-activity-not-seats.md",
+      "id": "ins_tunguz-security-budgets-scale-with-agent-activity-not-seats",
+      "operator": "Tom Tunguz",
+      "operator_role": "General Partner, Theory Ventures",
+      "co_operators": [],
+      "source_url": "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
+      "source_type": "essay",
+      "source_title": "A Violent Rotation Beneath the Surface",
+      "source_date": "2026-12-18",
+      "captured_date": "2026-12-30",
+      "domain": [
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "strategy-bets"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "metric-model",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 3, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_tunguz-security-vendors-rose-while-app-software-fell-in-2026"
+      ],
+      "raw_ref": "",
+      "title": "A flat median in public software hid a near-trillion-dollar move from seat-based software into security and hyperscalers"
+    },
+    {
       "path": "insights/ins_tunguz-security-third-ai-pmf.md",
       "id": "ins_tunguz-security-third-ai-pmf",
       "operator": "Tom Tunguz",
@@ -39076,6 +39104,32 @@
       "title": "A personal benchmark built from your own tasks beats any public leaderboard"
     },
     {
+      "path": "insights/ins_willison-bundled-launch-videos-drowned-each-other-out.md",
+      "id": "ins_willison-bundled-launch-videos-drowned-each-other-out",
+      "operator": "Simon Willison",
+      "operator_role": "Co-creator of Django; creator of Datasette",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source_type": "essay",
+      "source_title": "Datasette video advent calendar retrospective",
+      "source_date": "2026-12-29",
+      "captured_date": "2026-12-30",
+      "domain": [
+        "growth-demand",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "launch"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Releasing ten features as videos in one month made the big launches compete for the same attention"
+    },
+    {
       "path": "insights/ins_willison-capability-unlocks-agents.md",
       "id": "ins_willison-capability-unlocks-agents",
       "operator": "Simon Willison",
@@ -40741,6 +40795,33 @@
       "title": "Reasoning effort levels create non-linear quality jumps in creative tasks: low and medium skip thinking entirely"
     },
     {
+      "path": "insights/ins_willison-record-demos-in-one-take-and-cut-the-gaps.md",
+      "id": "ins_willison-record-demos-in-one-take-and-cut-the-gaps",
+      "operator": "Simon Willison",
+      "operator_role": "Co-creator of Django; creator of Datasette",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source_type": "essay",
+      "source_title": "Datasette video advent calendar retrospective",
+      "source_date": "2026-12-29",
+      "captured_date": "2026-12-30",
+      "domain": [
+        "engineering",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "applied",
+      "artifact_class": "workflow",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Recording a demo as one continuous take makes editing a deletion job instead of an assembly job"
+    },
+    {
       "path": "insights/ins_willison-reliability-erodes-review-discipline.md",
       "id": "ins_willison-reliability-erodes-review-discipline",
       "operator": "Simon Willison",
@@ -41026,6 +41107,32 @@
       ],
       "raw_ref": "",
       "title": "The tokenmaxxing proxy for model quality collapsed when agent deployments proved that cost per outcome is the binding constraint, not capability per call."
+    },
+    {
+      "path": "insights/ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice.md",
+      "id": "ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice",
+      "operator": "Simon Willison",
+      "operator_role": "Co-creator of Django; creator of Datasette",
+      "co_operators": [],
+      "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source_type": "essay",
+      "source_title": "Datasette video advent calendar retrospective",
+      "source_date": "2026-12-29",
+      "captured_date": "2026-12-30",
+      "domain": [
+        "engineering",
+        "design-ux"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "workflow",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [],
+      "raw_ref": "",
+      "title": "Building written pages from spoken subtitles keeps AI-assisted text close to the author's own voice"
     },
     {
       "path": "insights/ins_willison-undirected-quality-directive.md",
@@ -59311,6 +59418,26 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2026-12-30.md",
+      "date": "2026-12-30",
+      "title": "Security spend follows agents, and ten launches in one month split the audience",
+      "summary": "Four cards: Tom Tunguz on the 2026 rotation from seat-based software into security, and three from Simon Willison on his Datasette video run.",
+      "sources": [
+        "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
+        "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      ],
+      "insights_added": [
+        "ins_tunguz-security-budgets-scale-with-agent-activity-not-seats",
+        "ins_willison-bundled-launch-videos-drowned-each-other-out",
+        "ins_willison-record-demos-in-one-take-and-cut-the-gaps",
+        "ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-29.md",
       "date": "2026-12-29",
