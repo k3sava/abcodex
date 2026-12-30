@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-29T01:34:08.879Z",
+  "generated_at": "2026-12-30T01:33:06.315Z",
   "latest_daily": {
-    "path": "daily/2026-12-29.md",
-    "date": "2026-12-29",
-    "title": "Cheaper tokens come from caching and local work, and agent-built code shuts people out",
-    "summary": "Three cards: Tom Tunguz on how compactions and skills cut his token use, Tunguz on caching driving a third of the token price drop, and Armin Ronacher on projects only agents can read.",
+    "path": "daily/2026-12-30.md",
+    "date": "2026-12-30",
+    "title": "Security spend follows agents, and ten launches in one month split the audience",
+    "summary": "Four cards: Tom Tunguz on the 2026 rotation from seat-based software into security, and three from Simon Willison on his Datasette video run.",
     "sources": [
-      "https://tomtunguz.com/tokenmaxxing-local-first/",
-      "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
-      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+      "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
+      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
     ],
     "insights_added": [
-      "ins_tunguz-compactions-and-skills-drive-local-token-efficiency",
-      "ins_tunguz-caching-drove-a-third-of-the-token-price-drop-and-is-nearly-spent",
-      "ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents"
+      "ins_tunguz-security-budgets-scale-with-agent-activity-not-seats",
+      "ins_willison-bundled-launch-videos-drowned-each-other-out",
+      "ins_willison-record-demos-in-one-take-and-cut-the-gaps",
+      "ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -21,6 +21,26 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-30.md",
+      "date": "2026-12-30",
+      "title": "Security spend follows agents, and ten launches in one month split the audience",
+      "summary": "Four cards: Tom Tunguz on the 2026 rotation from seat-based software into security, and three from Simon Willison on his Datasette video run.",
+      "sources": [
+        "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
+        "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      ],
+      "insights_added": [
+        "ins_tunguz-security-budgets-scale-with-agent-activity-not-seats",
+        "ins_willison-bundled-launch-videos-drowned-each-other-out",
+        "ins_willison-record-demos-in-one-take-and-cut-the-gaps",
+        "ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-29.md",
       "date": "2026-12-29",
@@ -621,22 +641,6 @@
         "ins_mollick-ai-moat-same-outputs",
         "ins_mollick-ai-team-social-blindness",
         "ins_tunguz-agents-web-traffic-tipping"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-11-30.md",
-      "date": "2026-11-30",
-      "title": "One card: llama.cpp v1.1.0 replaces manual quantization type selection with a budget constraint",
-      "summary": "One card, no new operators. The November 23-30 scan window was thin. Most qualifying mechanism-bearing content from the period had already been captured by the November 25-29 runs (Willison, Shipper). One new claim cleared the bar: Georgi Gerganov's llama.cpp v1.1.0 adds budget-aware per-tensor quantization that optimizes quality within a user-specified size or bits-per-weight target.",
-      "sources": [
-        "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"
-      ],
-      "insights_added": [
-        "ins_gerganov-budget-quantization"
       ],
       "operators_added": [],
       "patterns_added": [],
