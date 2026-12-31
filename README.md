@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-30 · 4 insights
+### Latest · 2026-12-31 · 5 insights
 
-**Security spend follows agents, and ten launches in one month split the audience.** Four cards: Tom Tunguz on the 2026 rotation from seat-based software into security, and three from Simon Willison on his Datasette video run.
+**AI cites the pages that answer the buyer's question, and software budgets keep moving to AI vendors.** Five cards: four from Kevin Indig on which pages AI engines cite, and one from Tom Tunguz on 2027 retention base rates.
 
-[Read what landed →](insight-library/daily/2026-12-30.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2026-12-31.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1499** insight cards
+- **1504** insight cards
 - **593** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions

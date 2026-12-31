@@ -6,7 +6,14 @@
     <atom:link href="https://abcodex.iamkesava.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>What is new in abcodex. Daily ingests, prompted batches, depth passes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:33:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:33:55 GMT</lastBuildDate>
+    <item>
+      <title>AI cites the pages that answer the buyer&apos;s question, and software budgets keep moving to AI vendors</title>
+      <link>https://abcodex.iamkesava.com/today/2026-12-31/</link>
+      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Five cards: four from Kevin Indig on which pages AI engines cite, and one from Tom Tunguz on 2027 retention base rates.</description>
+    </item>
     <item>
       <title>Security spend follows agents, and ten launches in one month split the audience</title>
       <link>https://abcodex.iamkesava.com/today/2026-12-30/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>Three cards, no new operators. Tom Tunguz published his 2027 annual predictions on December 1. Three distinct claims land as cards: Black Friday data showing agentic baskets run 2.2x higher than human ones, an extrapolated threshold date for frontier inference on phones, and a Pareto-frontier argument for why Google ends 2027 as the leading AI lab. All three are from the same post and same operator. A thin honest day.</description>
-    </item>
-    <item>
-      <title>Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point</title>
-      <link>https://abcodex.iamkesava.com/today/2026-12-01/</link>
-      <guid isPermaLink="true">https://abcodex.iamkesava.com/today/2026-12-01/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz&apos;s year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.</description>
     </item>
   </channel>
 </rss>

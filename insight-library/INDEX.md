@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-30. Auto-built from frontmatter — do not edit by hand._
+_Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1499 insight cards
+- 1504 insight cards
 - 593 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-30. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1034)
+### Tier B (1039)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -744,7 +744,9 @@ _Generated 2026-12-30. Auto-built from frontmatter — do not edit by hand._
 - [`ins_indig-citation-share-not-raw-count`](insights/ins_indig-citation-share-not-raw-count.md) — AI citation counts mislead because model updates inflate the denominator, not your standing _(Kevin Indig)_
 - [`ins_indig-citation-vs-mention-depth-breadth`](insights/ins_indig-citation-vs-mention-depth-breadth.md) — AI search citations and brand recommendations respond to different inputs; depth drives recommendations while breadth tolerates citations _(Kevin Indig)_
 - [`ins_indig-compare-ai-referrals-on-the-same-weekday`](insights/ins_indig-compare-ai-referrals-on-the-same-weekday.md) — Compare AI referral traffic on the same weekday, because clicks follow the work week _(Kevin Indig)_
+- [`ins_indig-comparison-pages-match-how-buyers-ask-ai`](insights/ins_indig-comparison-pages-match-how-buyers-ask-ai.md) — Brands with more comparison pages than their rivals get cited when buyers ask AI to compare _(Kevin Indig)_
 - [`ins_indig-content-substitutability-audit`](insights/ins_indig-content-substitutability-audit.md) — Google's demotion signal is content replaceability, not format or AI-generation volume _(Kevin Indig)_
+- [`ins_indig-cost-prompts-cite-pricing-pages-so-publish-per-unit-prices`](insights/ins_indig-cost-prompts-cite-pricing-pages-so-publish-per-unit-prices.md) — On cost questions AI cites pricing pages, and per-product pricing pages beat one main page _(Kevin Indig)_
 - [`ins_indig-email-owned-channel-floor`](insights/ins_indig-email-owned-channel-floor.md) — Email is a floor channel because owned relationships hold when organic search drops _(Kevin Indig)_
 - [`ins_indig-executive-ai-mandate-gap`](insights/ins_indig-executive-ai-mandate-gap.md) — Executives mandate AI adoption while using it minimally themselves; documented hour tallies beat opinion when managing upward _(Kevin Indig)_
 - [`ins_indig-fanout-citation-blind-spot`](insights/ins_indig-fanout-citation-blind-spot.md) — Standard AI search monitoring misses a third of brand citations by tracking only the original query _(Kevin Indig)_
@@ -753,8 +755,10 @@ _Generated 2026-12-30. Auto-built from frontmatter — do not edit by hand._
 - [`ins_indig-listicle-freshness-beats-length`](insights/ins_indig-listicle-freshness-beats-length.md) — Listicle ranking is driven by freshness and explicit enumeration, not content length; dated pages with visible recency signals and counted lists beat editorial roundups _(Kevin Indig)_
 - [`ins_indig-listicle-freshness-rank-signal`](insights/ins_indig-listicle-freshness-rank-signal.md) — Freshness is the single strongest predictor of listicle ranking, outweighing author signals and schema markup _(Kevin Indig)_
 - [`ins_indig-organic-decline-publisher-concentration`](insights/ins_indig-organic-decline-publisher-concentration.md) — Organic traffic decline is a publisher problem, not a universal SEO problem _(Kevin Indig)_
+- [`ins_indig-overview-guides-outcite-api-reference-in-ai-answers`](insights/ins_indig-overview-guides-outcite-api-reference-in-ai-answers.md) — Product docs get cited when they explain what the product does, not when they list API parameters _(Kevin Indig)_
 - [`ins_indig-post-purchase-ai-shortlist`](insights/ins_indig-post-purchase-ai-shortlist.md) — Post-purchase behavior builds the AI search shortlist, not on-page content signals _(Kevin Indig)_
 - [`ins_indig-pricing-page-agent-fallback`](insights/ins_indig-pricing-page-agent-fallback.md) — B2B pricing pages are where AI agent retrieval breaks down and third-party directories take over vendor narratives _(Kevin Indig)_
+- [`ins_indig-rival-alternatives-posts-are-cited-more-than-your-own`](insights/ins_indig-rival-alternatives-posts-are-cited-more-than-your-own.md) — AI answers about alternatives lean on a competitor's alternatives post, so write a fair one that ranks you first _(Kevin Indig)_
 - [`ins_indig-search-volatility-2026-baseline`](insights/ins_indig-search-volatility-2026-baseline.md) — Search visibility swings of 20% or more within a single week are now a structural baseline risk in 2026, not an exception _(Kevin Indig)_
 - [`ins_indig-seo-aio-decoupling`](insights/ins_indig-seo-aio-decoupling.md) — Google's organic SEO and AI Overview citations now move in opposite directions, requiring separate strategies _(Kevin Indig)_
 - [`ins_indig-slop-antibodies-distribution-gate`](insights/ins_indig-slop-antibodies-distribution-gate.md) — Platform anti-slop detection shifts content scarcity from production to distribution reach _(Kevin Indig)_
@@ -1184,6 +1188,7 @@ _Generated 2026-12-30. Auto-built from frontmatter — do not edit by hand._
 - [`ins_tunguz-chip-ownership-cost-floor`](insights/ins_tunguz-chip-ownership-cost-floor.md) — Chip ownership is the structural cost floor in a world of equal-intelligence frontier models _(Tomasz Tunguz)_
 - [`ins_tunguz-compactions-and-skills-drive-local-token-efficiency`](insights/ins_tunguz-compactions-and-skills-drive-local-token-efficiency.md) — Tunguz cut cloud token use by moving execution local and shrinking sessions through compactions and reusable skills _(Tom Tunguz)_
 - [`ins_tunguz-compute-cost-inversion`](insights/ins_tunguz-compute-cost-inversion.md) — AI-native companies invert the traditional software cost structure, spending more on compute than on payroll _(Tomasz Tunguz)_
+- [`ins_tunguz-conventional-software-expected-to-shrink-as-buyers-add-ai-vendors`](insights/ins_tunguz-conventional-software-expected-to-shrink-as-buyers-add-ai-vendors.md) — Procurement data puts 2027 net dollar retention at 221% for AI vendors and 88% for conventional software _(Tom Tunguz)_
 - [`ins_tunguz-curator-loop-compounding-factory`](insights/ins_tunguz-curator-loop-compounding-factory.md) — AI software factories only compound over time when a curator loop reads execution traces and rewrites the context and specs for the next run _(Tom Tunguz)_
 - [`ins_tunguz-custom-silicon-cost-moat`](insights/ins_tunguz-custom-silicon-cost-moat.md) — Custom silicon creates a 3.8x AI serving cost advantage while frontier intelligence scores converge _(Tom Tunguz)_
 - [`ins_tunguz-decision-model-bifurcation`](insights/ins_tunguz-decision-model-bifurcation.md) — Once an AI system is hardened and repeats at scale, specialized decision models replace frontier models at a fraction of the cost and higher accuracy _(Tom Tunguz)_
