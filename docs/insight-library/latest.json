@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-30T01:33:06.315Z",
+  "generated_at": "2026-12-31T01:33:52.953Z",
   "latest_daily": {
-    "path": "daily/2026-12-30.md",
-    "date": "2026-12-30",
-    "title": "Security spend follows agents, and ten launches in one month split the audience",
-    "summary": "Four cards: Tom Tunguz on the 2026 rotation from seat-based software into security, and three from Simon Willison on his Datasette video run.",
+    "path": "daily/2026-12-31.md",
+    "date": "2026-12-31",
+    "title": "AI cites the pages that answer the buyer's question, and software budgets keep moving to AI vendors",
+    "summary": "Five cards: four from Kevin Indig on which pages AI engines cite, and one from Tom Tunguz on 2027 retention base rates.",
     "sources": [
-      "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
-      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      "https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work",
+      "https://tomtunguz.com/base-rates-for-ndr-in-2027/"
     ],
     "insights_added": [
-      "ins_tunguz-security-budgets-scale-with-agent-activity-not-seats",
-      "ins_willison-bundled-launch-videos-drowned-each-other-out",
-      "ins_willison-record-demos-in-one-take-and-cut-the-gaps",
-      "ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice"
+      "ins_indig-comparison-pages-match-how-buyers-ask-ai",
+      "ins_indig-rival-alternatives-posts-are-cited-more-than-your-own",
+      "ins_indig-overview-guides-outcite-api-reference-in-ai-answers",
+      "ins_indig-cost-prompts-cite-pricing-pages-so-publish-per-unit-prices",
+      "ins_tunguz-conventional-software-expected-to-shrink-as-buyers-add-ai-vendors"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -21,6 +22,27 @@
     "patterns_updated": []
   },
   "recent_daily": [
+    {
+      "path": "daily/2026-12-31.md",
+      "date": "2026-12-31",
+      "title": "AI cites the pages that answer the buyer's question, and software budgets keep moving to AI vendors",
+      "summary": "Five cards: four from Kevin Indig on which pages AI engines cite, and one from Tom Tunguz on 2027 retention base rates.",
+      "sources": [
+        "https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work",
+        "https://tomtunguz.com/base-rates-for-ndr-in-2027/"
+      ],
+      "insights_added": [
+        "ins_indig-comparison-pages-match-how-buyers-ask-ai",
+        "ins_indig-rival-alternatives-posts-are-cited-more-than-your-own",
+        "ins_indig-overview-guides-outcite-api-reference-in-ai-answers",
+        "ins_indig-cost-prompts-cite-pricing-pages-so-publish-per-unit-prices",
+        "ins_tunguz-conventional-software-expected-to-shrink-as-buyers-add-ai-vendors"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-30.md",
       "date": "2026-12-30",
@@ -621,26 +643,6 @@
         "ins_tunguz-agentic-basket-value-asymmetry",
         "ins_tunguz-phone-frontier-threshold-2027",
         "ins_tunguz-google-pareto-ai-leader"
-      ],
-      "operators_added": [],
-      "patterns_added": [],
-      "playbooks_added": [],
-      "patterns_updated": []
-    },
-    {
-      "path": "daily/2026-12-01.md",
-      "date": "2026-12-01",
-      "title": "Four cards from two operators: Mollick maps the multiplayer gap, Tunguz marks the web tipping point",
-      "summary": "Four cards, no new operators. Ethan Mollick published his most systematic analysis yet of why companies fail to convert individual AI productivity into organizational gain. Three cards land from his November 30 post. Tom Tunguz's year-end prediction scoring confirms agents have crossed majority web traffic in 2026, with per-request economics the structural consequence.",
-      "sources": [
-        "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-        "https://tomtunguz.com/scoring-2026-predictions/"
-      ],
-      "insights_added": [
-        "ins_mollick-automation-expansion-asymmetry",
-        "ins_mollick-ai-moat-same-outputs",
-        "ins_mollick-ai-team-social-blindness",
-        "ins_tunguz-agents-web-traffic-tipping"
       ],
       "operators_added": [],
       "patterns_added": [],
