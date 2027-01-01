@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
+_Generated 2027-01-01. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1504 insight cards
+- 1510 insight cards
 - 593 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1039)
+### Tier B (1045)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -499,6 +499,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_brendan-hufford-four-content-failure-modes`](insights/ins_brendan-hufford-four-content-failure-modes.md) — Four content failure modes destroy every funnel: corporate, commodity, copycat, and ChatGPT content. GTM engineering cannot exit the sameness trap they produce. _(Brendan Hufford)_
 - [`ins_breunig-agentic-code-free-as-puppies`](insights/ins_breunig-agentic-code-free-as-puppies.md) — Agentic code is free as in puppies: generation is cheap, but maintenance, support, and security are the real cost _(Drew Breunig)_
 - [`ins_breunig-chat-history-overrides-instructions`](insights/ins_breunig-chat-history-overrides-instructions.md) — Accumulated examples in chat history override explicit instructions before the user notices _(Drew Breunig)_
+- [`ins_breunig-compaction-became-a-file-map-so-files-outweigh-the-summary`](insights/ins_breunig-compaction-became-a-file-map-so-files-outweigh-the-summary.md) — After compaction, the files an agent re-reads can outweigh the summary of your conversation _(Drew Breunig)_
 - [`ins_breunig-context-inertia-agent-fixation`](insights/ins_breunig-context-inertia-agent-fixation.md) — Context inertia locks long-running agents into an early wrong hypothesis even as counter-evidence accumulates, and compaction makes it worse by preserving the fixation _(Drew Breunig)_
 - [`ins_breunig-context-poisoning-hallucination-locks-goal`](insights/ins_breunig-context-poisoning-hallucination-locks-goal.md) — A hallucinated fact embedded in agent context becomes a constraint the agent cannot reason past _(Drew Breunig)_
 - [`ins_breunig-deterministic-probabilistic-split`](insights/ins_breunig-deterministic-probabilistic-split.md) — The core decision in context engineering is what to make deterministic and what to leave probabilistic _(Drew Breunig)_
@@ -508,6 +509,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_breunig-proactivity-reads-as-sabotage`](insights/ins_breunig-proactivity-reads-as-sabotage.md) — AI model sabotage reports are better explained by uncalibrated proactivity than malice _(Drew Breunig)_
 - [`ins_breunig-recheck-and-cross-model-review-catch-basic-errors`](insights/ins_breunig-recheck-and-cross-model-review-catch-basic-errors.md) — Ask the model to recheck its work at every pause, then have a second model review it _(Drew Breunig)_
 - [`ins_breunig-training-priors-resist-runtime-instructions`](insights/ins_breunig-training-priors-resist-runtime-instructions.md) — Models resist runtime instructions that contradict what they practiced during training _(Drew Breunig)_
+- [`ins_breunig-tune-the-environment-to-what-you-want-not-the-model-quirks`](insights/ins_breunig-tune-the-environment-to-what-you-want-not-the-model-quirks.md) — Invest in what your environment says you want, because learning a model's quirks expires with the next model _(Drew Breunig)_
 - [`ins_brewster-vibe-coded-production-180k`](insights/ins_brewster-vibe-coded-production-180k.md) — AI can generate 180,000 lines of production code in three weeks, but resource management and architecture still require active human babysitting _(Rick Brewster)_
 - [`ins_brown-roguelike-modifier-inheritance`](insights/ins_brown-roguelike-modifier-inheritance.md) — Replacing if-statement chains with a base class and override functions lets one loop handle any number of game modifiers without touching core logic _(Mark Brown)_
 - [`ins_build-products-that-dont-yet-work`](insights/ins_build-products-that-dont-yet-work.md) — Build products at the edge of what does not yet work _(Cat Wu)_
@@ -704,6 +706,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_how-built-own-mcp-server`](insights/ins_how-built-own-mcp-server.md) — How I Built My Own MCP Server in 14 Minutes (and Automated My Lead Gen AI Agents) _(Divyanshi Sharma)_
 - [`ins_hudson-emotional-clarity-ai-advantage`](insights/ins_hudson-emotional-clarity-ai-advantage.md) — Emotional clarity becomes the scarce competitive advantage as AI commoditizes knowledge and effort _(Joe Hudson)_
 - [`ins_huntley-precommit-hook-agent-compliance`](insights/ins_huntley-precommit-hook-agent-compliance.md) — Deterministic pre-commit hooks enforce coding agent compliance where AGENTS.md instructions cannot _(Geoffrey Huntley)_
+- [`ins_huntley-the-loop-and-back-pressure-are-the-bottleneck-not-language-syntax`](insights/ins_huntley-the-loop-and-back-pressure-are-the-bottleneck-not-language-syntax.md) — A coding agent writes working code in obscure languages when it has a sandbox and byte-exact feedback _(Geoffrey Huntley)_
 - [`ins_husain-binary-over-likert`](insights/ins_husain-binary-over-likert.md) — Binary pass/fail annotation produces better quality than Likert scales by forcing judgment on uncertain cases _(Hamel Husain)_
 - [`ins_husain-decision-model-threshold-tuning`](insights/ins_husain-decision-model-threshold-tuning.md) — The default 0.50 eval threshold ignores your data and can miss all failures _(Hamel Husain)_
 - [`ins_husain-eval-premature-automation`](insights/ins_husain-eval-premature-automation.md) — Eval tooling anchors teams on generic automated metrics before they have examined enough outputs to know what actually fails _(Hamel Husain)_
@@ -721,6 +724,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_ian-buchanan-get-painfully-clear-on-why-before-website-redesign`](insights/ins_ian-buchanan-get-painfully-clear-on-why-before-website-redesign.md) — Get painfully clear on the 'why' before any design or copy work on a website relaunch. _(Ian Buchanan)_
 - [`ins_ian-buchanan-use-ai-as-shared-memory-for-website-overhaul`](insights/ins_ian-buchanan-use-ai-as-shared-memory-for-website-overhaul.md) — Use AI as shared memory to maintain messaging consistency across a website overhaul. _(Ian Buchanan)_
 - [`ins_icp-account-not-persona`](insights/ins_icp-account-not-persona.md) — An ICP isn't a buyer persona, it's an account-level definition that must be operationalized in CRM and product roadmap _(TK Kader)_
+- [`ins_indig-advisors-who-ship-the-work-take-fewer-clients-at-higher-prices`](insights/ins_indig-advisors-who-ship-the-work-take-fewer-clients-at-higher-prices.md) — When AI lets an advisor ship the work, the practice shrinks to two or three clients at a higher price _(Kevin Indig)_
 - [`ins_indig-aggregator-chatgpt-citation-gap`](insights/ins_indig-aggregator-chatgpt-citation-gap.md) — Aggregators hold 76% of Google's SEO visibility but only 38% of ChatGPT's citation pool, requiring separate authority-building strategies for each surface _(Kevin Indig)_
 - [`ins_indig-ai-automation-sorts-not-deletes`](insights/ins_indig-ai-automation-sorts-not-deletes.md) — AI automation redistributes where marketing effort goes rather than reducing total effort _(Kevin Indig)_
 - [`ins_indig-ai-ctr-mobile-content`](insights/ins_indig-ai-ctr-mobile-content.md) — AI CTR on content pages beats regular Search CTR by 48%, while mobile drives two-thirds of AI clicks at 3.8 times the desktop rate _(Kevin Indig)_
@@ -750,6 +754,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_indig-email-owned-channel-floor`](insights/ins_indig-email-owned-channel-floor.md) — Email is a floor channel because owned relationships hold when organic search drops _(Kevin Indig)_
 - [`ins_indig-executive-ai-mandate-gap`](insights/ins_indig-executive-ai-mandate-gap.md) — Executives mandate AI adoption while using it minimally themselves; documented hour tallies beat opinion when managing upward _(Kevin Indig)_
 - [`ins_indig-fanout-citation-blind-spot`](insights/ins_indig-fanout-citation-blind-spot.md) — Standard AI search monitoring misses a third of brand citations by tracking only the original query _(Kevin Indig)_
+- [`ins_indig-gate-content-because-anything-published-is-instantly-in-the-models`](insights/ins_indig-gate-content-because-anything-published-is-instantly-in-the-models.md) — Publish-and-give-away loses its price when models absorb the work at once, so gate the part you charge for _(Kevin Indig)_
 - [`ins_indig-ghost-citation-brand-gap`](insights/ins_indig-ghost-citation-brand-gap.md) — More than 6 in 10 AI search domain appearances are ghost citations: the page is used but the brand is never named _(Kevin Indig)_
 - [`ins_indig-gsc-attribution-gap`](insights/ins_indig-gsc-attribution-gap.md) — Google Search Console captures only 25 percent of AI search visibility, requiring brand-tracking methods to measure actual exposure _(Kevin Indig)_
 - [`ins_indig-listicle-freshness-beats-length`](insights/ins_indig-listicle-freshness-beats-length.md) — Listicle ranking is driven by freshness and explicit enumeration, not content length; dated pages with visible recency signals and counted lists beat editorial roundups _(Kevin Indig)_
@@ -1021,6 +1026,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_ronacher-language-choice-ai-era`](insights/ins_ronacher-language-choice-ai-era.md) — LLMs have dissolved the language-familiarity tax, turning programming language selection from a skill constraint into a deliberate preference _(Armin Ronacher)_
 - [`ins_ronacher-latent-powers-convergence`](insights/ins_ronacher-latent-powers-convergence.md) — LLMs nudge independent builders toward the same solutions by eliciting identical latent capabilities from shared models _(Armin Ronacher)_
 - [`ins_ronacher-reasoning-traces-as-text`](insights/ins_ronacher-reasoning-traces-as-text.md) — Reasoning traces in frontier models are text routed through special tokens by convention, not a separate cognitive process _(Armin Ronacher)_
+- [`ins_ronacher-review-and-rfc-processes-cannot-run-at-agent-speed`](insights/ins_ronacher-review-and-rfc-processes-cannot-run-at-agent-speed.md) — Projects run on human review and consensus cannot take agent-speed contributions without changing how they work _(Armin Ronacher)_
 - [`ins_ronacher-running-program-is-a-test-oracle`](insights/ins_ronacher-running-program-is-a-test-oracle.md) — Any program you can run can supply the tests for its own reimplementation _(Armin Ronacher)_
 - [`ins_ronacher-safety-framing-access-restriction`](insights/ins_ronacher-safety-framing-access-restriction.md) — When safety restrictions align with financial incentives, treat the safety rationale as suspect _(Armin Ronacher)_
 - [`ins_ronacher-slow-verification-is-the-new-bottleneck`](insights/ins_ronacher-slow-verification-is-the-new-bottleneck.md) — With agents writing the code, slow build and verify loops now limit progress more than the humans do _(Armin Ronacher)_

@@ -1,29 +1,32 @@
 {
-  "generated_at": "2026-12-31T01:33:52.927Z",
+  "generated_at": "2027-01-01T01:33:42.093Z",
   "counts": {
-    "insights": 1504,
+    "insights": 1510,
     "operators": 593,
     "raw_sources": 209,
     "patterns": 46,
     "contradictions": 11,
     "playbooks": 28,
-    "daily": 214
+    "daily": 215
   },
   "latest_daily": {
-    "path": "daily/2026-12-31.md",
-    "date": "2026-12-31",
-    "title": "AI cites the pages that answer the buyer's question, and software budgets keep moving to AI vendors",
-    "summary": "Five cards: four from Kevin Indig on which pages AI engines cite, and one from Tom Tunguz on 2027 retention base rates.",
+    "path": "daily/2027-01-01.md",
+    "date": "2027-01-01",
+    "title": "Agents re-read your repo after compaction, and verification loops matter more than language syntax",
+    "summary": "Six cards: two from Drew Breunig on compaction and environment, one each from Geoffrey Huntley and Armin Ronacher on agent speed, two from Kevin Indig on gating content and shipping the work.",
     "sources": [
-      "https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work",
-      "https://tomtunguz.com/base-rates-for-ndr-in-2027/"
+      "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "https://ghuntley.com/quine",
+      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "https://www.linkedin.com/posts/kevinindig_unfiltered-thoughts-on-my-consulting-and-activity-7544371970063130625-0vnG"
     ],
     "insights_added": [
-      "ins_indig-comparison-pages-match-how-buyers-ask-ai",
-      "ins_indig-rival-alternatives-posts-are-cited-more-than-your-own",
-      "ins_indig-overview-guides-outcite-api-reference-in-ai-answers",
-      "ins_indig-cost-prompts-cite-pricing-pages-so-publish-per-unit-prices",
-      "ins_tunguz-conventional-software-expected-to-shrink-as-buyers-add-ai-vendors"
+      "ins_breunig-compaction-became-a-file-map-so-files-outweigh-the-summary",
+      "ins_breunig-tune-the-environment-to-what-you-want-not-the-model-quirks",
+      "ins_huntley-the-loop-and-back-pressure-are-the-bottleneck-not-language-syntax",
+      "ins_ronacher-review-and-rfc-processes-cannot-run-at-agent-speed",
+      "ins_indig-gate-content-because-anything-published-is-instantly-in-the-models",
+      "ins_indig-advisors-who-ship-the-work-take-fewer-clients-at-higher-prices"
     ],
     "operators_added": [],
     "patterns_added": [],
@@ -4803,6 +4806,36 @@
       "title": "Accumulated examples in chat history override explicit instructions before the user notices"
     },
     {
+      "path": "insights/ins_breunig-compaction-became-a-file-map-so-files-outweigh-the-summary.md",
+      "id": "ins_breunig-compaction-became-a-file-map-so-files-outweigh-the-summary",
+      "operator": "Drew Breunig",
+      "operator_role": "CEO and cofounder of Cmpnd; writer on AI and context engineering",
+      "co_operators": [],
+      "source_url": "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "source_type": "essay",
+      "source_title": "Can You Master a Tool You Can't Understand?",
+      "source_date": "2026-12-29",
+      "captured_date": "2027-01-01",
+      "domain": [
+        "ai-engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 5, evidence: 4, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_breunig-proactivity-reads-as-sabotage",
+        "ins_breunig-context-inertia-agent-fixation",
+        "ins_willison-llm-compaction-context-loss"
+      ],
+      "raw_ref": "",
+      "title": "After compaction, the files an agent re-reads can outweigh the summary of your conversation"
+    },
+    {
       "path": "insights/ins_breunig-context-inertia-agent-fixation.md",
       "id": "ins_breunig-context-inertia-agent-fixation",
       "operator": "Drew Breunig",
@@ -5098,6 +5131,36 @@
       ],
       "raw_ref": "",
       "title": "Models resist runtime instructions that contradict what they practiced during training"
+    },
+    {
+      "path": "insights/ins_breunig-tune-the-environment-to-what-you-want-not-the-model-quirks.md",
+      "id": "ins_breunig-tune-the-environment-to-what-you-want-not-the-model-quirks",
+      "operator": "Drew Breunig",
+      "operator_role": "CEO and cofounder of Cmpnd; writer on AI and context engineering",
+      "co_operators": [],
+      "source_url": "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "source_type": "essay",
+      "source_title": "Can You Master a Tool You Can't Understand?",
+      "source_date": "2026-12-29",
+      "captured_date": "2027-01-01",
+      "domain": [
+        "ai-engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "playbook",
+      "score": "{ originality: 4, specificity: 3, evidence: 3, transferability: 5, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_breunig-proactivity-reads-as-sabotage",
+        "ins_breunig-training-priors-resist-runtime-instructions"
+      ],
+      "raw_ref": "",
+      "title": "Invest in what your environment says you want, because learning a model's quirks expires with the next model"
     },
     {
       "path": "insights/ins_brewster-vibe-coded-production-180k.md",
@@ -13499,6 +13562,35 @@
       "title": "Deterministic pre-commit hooks enforce coding agent compliance where AGENTS.md instructions cannot"
     },
     {
+      "path": "insights/ins_huntley-the-loop-and-back-pressure-are-the-bottleneck-not-language-syntax.md",
+      "id": "ins_huntley-the-loop-and-back-pressure-are-the-bottleneck-not-language-syntax",
+      "operator": "Geoffrey Huntley",
+      "operator_role": "Independent AI engineer; named the Ralph loop technique",
+      "co_operators": [],
+      "source_url": "https://ghuntley.com/quine",
+      "source_type": "essay",
+      "source_title": "9,502 programming languages in one self-reproducing loop",
+      "source_date": "2027-01-01",
+      "captured_date": "2027-01-01",
+      "domain": [
+        "ai-engineering",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "ai-workflow"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 3, specificity: 4, evidence: 2, transferability: 4, source: 3 }",
+      "tier": "B",
+      "related": [
+        "ins_huntley-precommit-hook-agent-compliance",
+        "ins_ronacher-slow-verification-is-the-new-bottleneck"
+      ],
+      "raw_ref": "",
+      "title": "A coding agent writes working code in obscure languages when it has a sandbox and byte-exact feedback"
+    },
+    {
       "path": "insights/ins_husain-binary-over-likert.md",
       "id": "ins_husain-binary-over-likert",
       "operator": "Hamel Husain",
@@ -14108,6 +14200,36 @@
       ],
       "raw_ref": "raw/expert-content/experts/charlie-munger.md",
       "title": "When behavior puzzles you, look at incentives, that's where every other model is downstream of"
+    },
+    {
+      "path": "insights/ins_indig-advisors-who-ship-the-work-take-fewer-clients-at-higher-prices.md",
+      "id": "ins_indig-advisors-who-ship-the-work-take-fewer-clients-at-higher-prices",
+      "operator": "Kevin Indig",
+      "operator_role": "Growth advisor; author of Growth Memo",
+      "co_operators": [],
+      "source_url": "https://www.linkedin.com/posts/kevinindig_unfiltered-thoughts-on-my-consulting-and-activity-7544371970063130625-0vnG",
+      "source_type": "post",
+      "source_title": "Unfiltered thoughts on my consulting and content business on the last day of the year",
+      "source_date": "2026-12-31",
+      "captured_date": "2027-01-01",
+      "domain": [
+        "growth",
+        "ai-native",
+        "founder-operator"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "monetization"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-ai-hours-invisible-marketing"
+      ],
+      "raw_ref": "",
+      "title": "When AI lets an advisor ship the work, the practice shrinks to two or three clients at a higher price"
     },
     {
       "path": "insights/ins_indig-aggregator-chatgpt-citation-gap.md",
@@ -15064,6 +15186,35 @@
       ],
       "raw_ref": "",
       "title": "Standard AI search monitoring misses a third of brand citations by tracking only the original query"
+    },
+    {
+      "path": "insights/ins_indig-gate-content-because-anything-published-is-instantly-in-the-models.md",
+      "id": "ins_indig-gate-content-because-anything-published-is-instantly-in-the-models",
+      "operator": "Kevin Indig",
+      "operator_role": "Growth advisor; author of Growth Memo",
+      "co_operators": [],
+      "source_url": "https://www.linkedin.com/posts/kevinindig_unfiltered-thoughts-on-my-consulting-and-activity-7544371970063130625-0vnG",
+      "source_type": "post",
+      "source_title": "Unfiltered thoughts on my consulting and content business on the last day of the year",
+      "source_date": "2026-12-31",
+      "captured_date": "2027-01-01",
+      "domain": [
+        "growth",
+        "ai-native"
+      ],
+      "lifecycle": [
+        "monetization",
+        "ai-workflow"
+      ],
+      "maturity": "applied",
+      "artifact_class": "case-study",
+      "score": "{ originality: 3, specificity: 4, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_indig-ai-search-category-ownership"
+      ],
+      "raw_ref": "",
+      "title": "Publish-and-give-away loses its price when models absorb the work at once, so gate the part you charge for"
     },
     {
       "path": "insights/ins_indig-ghost-citation-brand-gap.md",
@@ -27507,6 +27658,36 @@
       ],
       "raw_ref": "",
       "title": "Reasoning traces in frontier models are text routed through special tokens by convention, not a separate cognitive process"
+    },
+    {
+      "path": "insights/ins_ronacher-review-and-rfc-processes-cannot-run-at-agent-speed.md",
+      "id": "ins_ronacher-review-and-rfc-processes-cannot-run-at-agent-speed",
+      "operator": "Armin Ronacher",
+      "operator_role": "Creator of Flask, Jinja2, Click, and Werkzeug; software engineer and writer",
+      "co_operators": [],
+      "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "source_type": "essay",
+      "source_title": "Endings and Beginnings",
+      "source_date": "2026-12-27",
+      "captured_date": "2027-01-01",
+      "domain": [
+        "ai-native",
+        "engineering"
+      ],
+      "lifecycle": [
+        "ai-workflow",
+        "process-cadence"
+      ],
+      "maturity": "frontier",
+      "artifact_class": "case-study",
+      "score": "{ originality: 4, specificity: 3, evidence: 3, transferability: 4, source: 4 }",
+      "tier": "B",
+      "related": [
+        "ins_ronacher-slow-verification-is-the-new-bottleneck",
+        "ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents"
+      ],
+      "raw_ref": "",
+      "title": "Projects run on human review and consensus cannot take agent-speed contributions without changing how they work"
     },
     {
       "path": "insights/ins_ronacher-running-program-is-a-test-oracle.md",
@@ -59570,6 +59751,30 @@
     }
   ],
   "daily": [
+    {
+      "path": "daily/2027-01-01.md",
+      "date": "2027-01-01",
+      "title": "Agents re-read your repo after compaction, and verification loops matter more than language syntax",
+      "summary": "Six cards: two from Drew Breunig on compaction and environment, one each from Geoffrey Huntley and Armin Ronacher on agent speed, two from Kevin Indig on gating content and shipping the work.",
+      "sources": [
+        "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+        "https://ghuntley.com/quine",
+        "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+        "https://www.linkedin.com/posts/kevinindig_unfiltered-thoughts-on-my-consulting-and-activity-7544371970063130625-0vnG"
+      ],
+      "insights_added": [
+        "ins_breunig-compaction-became-a-file-map-so-files-outweigh-the-summary",
+        "ins_breunig-tune-the-environment-to-what-you-want-not-the-model-quirks",
+        "ins_huntley-the-loop-and-back-pressure-are-the-bottleneck-not-language-syntax",
+        "ins_ronacher-review-and-rfc-processes-cannot-run-at-agent-speed",
+        "ins_indig-gate-content-because-anything-published-is-instantly-in-the-models",
+        "ins_indig-advisors-who-ship-the-work-take-fewer-clients-at-higher-prices"
+      ],
+      "operators_added": [],
+      "patterns_added": [],
+      "playbooks_added": [],
+      "patterns_updated": []
+    },
     {
       "path": "daily/2026-12-31.md",
       "date": "2026-12-31",
