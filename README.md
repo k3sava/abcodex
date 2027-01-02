@@ -3,11 +3,11 @@
 > **[Open the interactive site → abcodex.iamkesava.com](https://abcodex.iamkesava.com/)**
 
 <!-- LATEST:START -->
-### Latest · 2026-12-31 · 5 insights
+### Latest · 2027-01-02 · 6 insights
 
-**AI cites the pages that answer the buyer's question, and software budgets keep moving to AI vendors.** Five cards: four from Kevin Indig on which pages AI engines cite, and one from Tom Tunguz on 2027 retention base rates.
+**Compaction drops the detail, loops forgive wrong guesses, and code trained the labs.** Six cards: two from Drew Breunig on agent compaction and repo gardening, two from Armin Ronacher on agent loops and error messages, and two from Simon Willison's 2026 review.
 
-[Read what landed →](insight-library/daily/2026-12-31.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
+[Read what landed →](insight-library/daily/2027-01-02.md) · [See on the site →](https://abcodex.iamkesava.com/#/today)
 <!-- LATEST:END -->
 
 A primary-source library of operator insights. Atomic claims, each one attributed to a named operator with a verifiable source URL and date. Built so you can read one claim, verify the source, and cite it.
@@ -15,7 +15,7 @@ A primary-source library of operator insights. Atomic claims, each one attribute
 ## What's in here today
 
 <!-- COUNTS:START -->
-- **1504** insight cards
+- **1510** insight cards
 - **593** operator profiles
 - **46** synthesis patterns (cross-operator convergences)
 - **11** documented contradictions
