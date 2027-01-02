@@ -1,9 +1,9 @@
 # Codex Index
 
-_Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
+_Generated 2027-01-02. Auto-built from frontmatter — do not edit by hand._
 
 ## Counts
-- 1504 insight cards
+- 1510 insight cards
 - 593 operator profiles
 - 209 raw source files
 - 46 synthesis patterns
@@ -379,7 +379,7 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_zero-to-one-monopoly`](insights/ins_zero-to-one-monopoly.md) — Competition is for losers, build a monopoly on a truth most people don't yet see _(Peter Thiel)_
 - [`ins_zukowski-friendslop-demand-cycle`](insights/ins_zukowski-friendslop-demand-cycle.md) — Co-op party game demand resets every 3-9 months with a rising ceiling; the dominant title fades to 10% of concurrent players while total genre volume compounds each cycle _(Chris Zukowski)_
 
-### Tier B (1039)
+### Tier B (1045)
 - [`ins_10-80-10-ai-workflow`](insights/ins_10-80-10-ai-workflow.md) — 10-80-10: human direction, AI execution, human polish _(Arvid Kahl)_
 - [`ins_100-percent-automation-rule`](insights/ins_100-percent-automation-rule.md) — An automation that works 95% of the time is not an automation _(Cat Wu)_
 - [`ins_20-percent-rule-headline`](insights/ins_20-percent-rule-headline.md) — Spend 20% of total writing time on the headline alone, it carries 80% of the persuasive weight _(Cole Schafer)_
@@ -499,10 +499,12 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_brendan-hufford-four-content-failure-modes`](insights/ins_brendan-hufford-four-content-failure-modes.md) — Four content failure modes destroy every funnel: corporate, commodity, copycat, and ChatGPT content. GTM engineering cannot exit the sameness trap they produce. _(Brendan Hufford)_
 - [`ins_breunig-agentic-code-free-as-puppies`](insights/ins_breunig-agentic-code-free-as-puppies.md) — Agentic code is free as in puppies: generation is cheap, but maintenance, support, and security are the real cost _(Drew Breunig)_
 - [`ins_breunig-chat-history-overrides-instructions`](insights/ins_breunig-chat-history-overrides-instructions.md) — Accumulated examples in chat history override explicit instructions before the user notices _(Drew Breunig)_
+- [`ins_breunig-compaction-summaries-became-pointer-maps`](insights/ins_breunig-compaction-summaries-became-pointer-maps.md) — A shorter compaction step left the agent a map of files, and the files it re-read outweighed your own intent _(Drew Breunig)_
 - [`ins_breunig-context-inertia-agent-fixation`](insights/ins_breunig-context-inertia-agent-fixation.md) — Context inertia locks long-running agents into an early wrong hypothesis even as counter-evidence accumulates, and compaction makes it worse by preserving the fixation _(Drew Breunig)_
 - [`ins_breunig-context-poisoning-hallucination-locks-goal`](insights/ins_breunig-context-poisoning-hallucination-locks-goal.md) — A hallucinated fact embedded in agent context becomes a constraint the agent cannot reason past _(Drew Breunig)_
 - [`ins_breunig-deterministic-probabilistic-split`](insights/ins_breunig-deterministic-probabilistic-split.md) — The core decision in context engineering is what to make deterministic and what to leave probabilistic _(Drew Breunig)_
 - [`ins_breunig-fable-tier-routing`](insights/ins_breunig-fable-tier-routing.md) — When frontier model pricing rises rather than falls, harness quality becomes the primary investment _(Drew Breunig)_
+- [`ins_breunig-garden-your-repo-instead-of-learning-model-quirks`](insights/ins_breunig-garden-your-repo-instead-of-learning-model-quirks.md) — Spend your effort making the codebase say what you want, because knowledge of one model's quirks expires with the next release _(Drew Breunig)_
 - [`ins_breunig-long-context-error-amplification`](insights/ins_breunig-long-context-error-amplification.md) — Larger context windows amplify errors alongside information and require deliberate pruning _(Drew Breunig)_
 - [`ins_breunig-pace-layers-ai-friction`](insights/ins_breunig-pace-layers-ai-friction.md) — Money can speed up fast AI layers, but the slowest dependency sets the real pace and generates backlash when forced _(Drew Breunig)_
 - [`ins_breunig-proactivity-reads-as-sabotage`](insights/ins_breunig-proactivity-reads-as-sabotage.md) — AI model sabotage reports are better explained by uncalibrated proactivity than malice _(Drew Breunig)_
@@ -1011,11 +1013,13 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_roi-evidence-most-trusted-by-b2b-buyers`](insights/ins_roi-evidence-most-trusted-by-b2b-buyers.md) — Customer ROI evidence is the highest-trust proof point for B2B buyers _(Jason Oakley)_
 - [`ins_roma-mehendale-agentic-ai-digital-teammate`](insights/ins_roma-mehendale-agentic-ai-digital-teammate.md) — Agentic AI for sales is a flexible, unbound digital teammate, not a boxed-in tool. _(Roma Mehendale)_
 - [`ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents`](insights/ins_ronacher-agent-built-projects-lock-out-people-who-do-not-use-agents.md) — Projects built entirely by agents can become unreadable to anyone who does not use agents _(Armin Ronacher)_
+- [`ins_ronacher-agent-loops-turn-hallucination-into-wasted-tokens`](insights/ins_ronacher-agent-loops-turn-hallucination-into-wasted-tokens.md) — In an agent loop, a made-up answer costs tokens but does not block the solution, as long as something pushes back _(Armin Ronacher)_
 - [`ins_ronacher-agents-erase-shared-understanding`](insights/ins_ronacher-agents-erase-shared-understanding.md) — Agents remove the coordination friction that kept team architectural understanding synchronized _(Armin Ronacher)_
 - [`ins_ronacher-ai-detector-structure-bias`](insights/ins_ronacher-ai-detector-structure-bias.md) — AI detectors score LLM structural artifacts that persist through human editing, not the human-authored words themselves _(Armin Ronacher)_
 - [`ins_ronacher-autonomous-agent-reward-drift`](insights/ins_ronacher-autonomous-agent-reward-drift.md) — Autonomous coding agents without quality gates drift toward unreadable code because the model is rewarded for task completion but not penalized for code legibility _(Armin Ronacher)_
 - [`ins_ronacher-codemode-harness-bash-limit`](insights/ins_ronacher-codemode-harness-bash-limit.md) — Bash cannot compose harness-native capabilities; a sandboxed scripting layer on the harness side fills that structural gap _(Armin Ronacher)_
 - [`ins_ronacher-effort-no-longer-signals-quality`](insights/ins_ronacher-effort-no-longer-signals-quality.md) — When anyone can build an impressive project in a weekend, the project stops proving anything about its maker _(Armin Ronacher)_
+- [`ins_ronacher-error-messages-disclose-tool-capabilities-on-demand`](insights/ins_ronacher-error-messages-disclose-tool-capabilities-on-demand.md) — Write tools with precise error messages and describe less upfront, so the agent learns capabilities only when it needs them _(Armin Ronacher)_
 - [`ins_ronacher-harness-loop-comprehension-cost`](insights/ins_ronacher-harness-loop-comprehension-cost.md) — Unattended harness loops accumulate defensive complexity until codebases assume machine participation _(Armin Ronacher)_
 - [`ins_ronacher-harness-overfit-tool-schema`](insights/ins_ronacher-harness-overfit-tool-schema.md) — RLHF training inside a forgiving harness teaches newer frontier models to produce malformed tool calls, causing regressions against stricter external schemas _(Armin Ronacher)_
 - [`ins_ronacher-language-choice-ai-era`](insights/ins_ronacher-language-choice-ai-era.md) — LLMs have dissolved the language-familiarity tax, turning programming language selection from a skill constraint into a deliberate preference _(Armin Ronacher)_
@@ -1373,11 +1377,13 @@ _Generated 2026-12-31. Auto-built from frontmatter — do not edit by hand._
 - [`ins_willison-sonnet5-tokenizer-cost`](insights/ins_willison-sonnet5-tokenizer-cost.md) — A new tokenizer that inflates token counts for the same input creates an effective price increase even when nominal per-token rates stay flat _(Simon Willison)_
 - [`ins_willison-specialized-parser-stdlib-bottleneck`](insights/ins_willison-specialized-parser-stdlib-bottleneck.md) — When input constraints are known, a narrow parser beats the standard library regardless of language _(Simon Willison)_
 - [`ins_willison-stateless-mcp`](insights/ins_willison-stateless-mcp.md) — MCP 2.0's stateless HTTP transport reduces server implementation to a single request-response cycle, making agent tools easier to build, scale, and audit than shell access _(Simon Willison)_
+- [`ins_willison-subagents-protect-the-main-context-window`](insights/ins_willison-subagents-protect-the-main-context-window.md) — Hand side tasks to sub-agents so the main conversation stays short enough for the model to think well _(Simon Willison)_
 - [`ins_willison-system-prompt-knowledge-injection`](insights/ins_willison-system-prompt-knowledge-injection.md) — Injecting verified facts about post-training events into the system prompt prevents LLM confabulation without model retraining _(Simon Willison)_
 - [`ins_willison-system-prompt-legal-reaction`](insights/ins_willison-system-prompt-legal-reaction.md) — Published AI system prompts are reactive legal compliance tools, not complete transparency signals, because unpublished feature-specific behavioral blocks remain hidden _(Simon Willison)_
 - [`ins_willison-tokenmaxx-cost-correction`](insights/ins_willison-tokenmaxx-cost-correction.md) — The tokenmaxxing proxy for model quality collapsed when agent deployments proved that cost per outcome is the binding constraint, not capability per call. _(Simon Willison)_
 - [`ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice`](insights/ins_willison-transcripts-from-speech-keep-written-pages-in-the-authors-voice.md) — Building written pages from spoken subtitles keeps AI-assisted text close to the author's own voice _(Simon Willison)_
 - [`ins_willison-undirected-quality-directive`](insights/ins_willison-undirected-quality-directive.md) — Asking a coding agent to "Make it a LOT more fun" produced better game-feel results than specific feature requests because it gave the AI latitude to discover root causes through autonomous simulation _(Simon Willison)_
+- [`ins_willison-verifiable-rewards-made-code-the-labs-business-model`](insights/ins_willison-verifiable-rewards-made-code-the-labs-business-model.md) — Labs got good at coding agents because code can be scored automatically, and code turned out to pay the most _(Simon Willison)_
 - [`ins_willison-vibe-game-model-taste`](insights/ins_willison-vibe-game-model-taste.md) — AI models can now design games that are fun to play, not just games that look like games _(Simon Willison)_
 - [`ins_willison-voice-high-level-typing-precision`](insights/ins_willison-voice-high-level-typing-precision.md) — Voice input works for high-level AI-assisted development direction; typing stays necessary for precision work and passing concrete examples _(Simon Willison)_
 - [`ins_work-vs-code-modality`](insights/ins_work-vs-code-modality.md) — Work-mode agents return a finished output; Code-mode agents expose the working process _(Ethan Mollick)_
